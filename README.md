@@ -5,7 +5,7 @@
 
 [![Validate](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/validate.yml/badge.svg)](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/validate.yml)
 [![Link check](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/link-check.yml/badge.svg)](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/link-check.yml)
-[![Entries](https://img.shields.io/badge/entries-282-0B5FFF)](#contents)
+[![Entries](https://img.shields.io/badge/entries-283-0B5FFF)](#contents)
 [![Countries](https://img.shields.io/badge/countries%20%26%20bodies-25-0B5FFF)](#coverage)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE)
 
@@ -108,8 +108,8 @@ Worth a second look before you rely on it.
   - [Open RAN and 6G Security](#open-ran-and-6g-security) (6)
   - [Fixed and Submarine Cable Infrastructure Security](#fixed-and-submarine-cable-infrastructure-security) (6)
   - [Telecom Incident Reporting and Regulation](#telecom-incident-reporting-and-regulation) (5)
-- [🔐 Cryptography, Certification & Post-Quantum Readiness](#-cryptography-certification--post-quantum-readiness) (19)
-  - [Post-Quantum Transition Policy](#post-quantum-transition-policy) (5)
+- [🔐 Cryptography, Certification & Post-Quantum Readiness](#-cryptography-certification--post-quantum-readiness) (20)
+  - [Post-Quantum Transition Policy](#post-quantum-transition-policy) (6)
   - [European Cryptographic Recommendations](#european-cryptographic-recommendations) (5)
   - [Common Criteria and EUCC Certification](#common-criteria-and-eucc-certification) (2)
   - [Open-Source Cryptographic Implementations](#open-source-cryptographic-implementations) (7)
@@ -462,6 +462,8 @@ European cryptographic recommendations (BSI TR-02102, ANSSI, SOG-IS), the EUCC c
 
 - [ENISA Post-Quantum Cryptography Report](https://www.enisa.europa.eu/publications/post-quantum-cryptography-current-state-and-quantum-mitigation) - ENISA technical report assessing the standardisation status of post-quantum algorithms and proposing hybrid mitigation strategies for EU organisations. 🇪🇺 `EU/ENISA` `Report`
 - [EuroQCI](https://digital-strategy.ec.europa.eu/en/policies/quantum) - European Commission and ESA initiative, signed by all 27 Member States, to build an EU-wide quantum key distribution communication infrastructure. 🇪🇺 `EU/European Commission` `Framework`
+- [Hoja de ruta de la transición a criptografía postcuántica en España](https://www.ccn.cni.es/index.php/es/docman/documentos-publicos/boletines-pytec/531-hoja-de-ruta-de-la-transicion-a-criptografia-postcuantica-en-espana/file) - Spain's initial national post-quantum migration roadmap, aligned with Recommendation (EU) 2024/1101 and the NIS Cooperation Group roadmap, setting risk-based planning milestones for 2027, 2030 and 2035. 🇪🇸 `Spain/CCN` `Framework`
+  <br><sub>The document states that it creates no legal obligations by itself and that its calendar is transitional until any national legislation sets the governance of the transition.</sub>
 - [PQC Coordinated Implementation Roadmap](https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography) - First deliverable of the NIS Cooperation Group's post-quantum work stream, setting milestones from 2026 to 2035 for Member States to migrate critical infrastructure. 🇪🇺 `EU/NIS Cooperation Group` `Framework`
 - [PQCRYPTO](https://pqcrypto.eu.org/) - EU Horizon 2020 project coordinated by TU Eindhoven that designed and benchmarked the post-quantum public-key systems underpinning much of the European PQC tooling ecosystem. 🇳🇱 `Netherlands/TU Eindhoven` `Framework`
 - [Recommendation (EU) 2024/1101 on Post-Quantum Cryptography](https://digital-strategy.ec.europa.eu/en/library/recommendation-coordinated-implementation-roadmap-transition-post-quantum-cryptography) - European Commission recommendation calling on Member States to adopt a coordinated roadmap for moving public administration and critical infrastructure to post-quantum cryptography. 🇪🇺 `EU/European Commission` `Guideline`
@@ -701,7 +703,7 @@ One section per national authority, listing its flagship standards, frameworks a
 
 ## Coverage
 
-282 verified entries spanning 25 countries and EU bodies, 83 of them open-source tooling. The uneven distribution is real: some sectors have a mature European toolchain, others have a regulation and not much else yet.
+283 verified entries spanning 25 countries and EU bodies, 83 of them open-source tooling. The uneven distribution is real: some sectors have a mature European toolchain, others have a regulation and not much else yet.
 
 | Category | Entries |
 | --- | ---: |
@@ -712,7 +714,7 @@ One section per national authority, listing its flagship standards, frameworks a
 | Sovereign Cloud & DevSecOps | 25 |
 | Cyber-Physical Security | 36 |
 | Telecom, 5G & Network Infrastructure Security | 28 |
-| Cryptography, Certification & Post-Quantum Readiness | 19 |
+| Cryptography, Certification & Post-Quantum Readiness | 20 |
 | Threat Intelligence | 29 |
 | Training & Cyber Ranges | 28 |
 | National Cybersecurity Authorities & Standards | 33 |
@@ -727,7 +729,7 @@ One section per national authority, listing its flagship standards, frameworks a
 | 🇵🇱 Poland | 9 |
 | 🇮🇹 Italy | 8 |
 | 🇮🇪 Ireland | 7 |
-| 🇪🇸 Spain | 5 |
+| 🇪🇸 Spain | 6 |
 | 🇧🇪 Belgium | 5 |
 | 🇨🇿 Czechia | 4 |
 | 🇦🇹 Austria | 3 |
@@ -749,7 +751,7 @@ One section per national authority, listing its flagship standards, frameworks a
 | --- | ---: |
 | Tool | 93 |
 | Guideline | 60 |
-| Framework | 47 |
+| Framework | 48 |
 | Standard | 36 |
 | Report | 13 |
 | Certification Scheme | 9 |
