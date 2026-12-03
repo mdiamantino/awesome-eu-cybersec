@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 282,
+  "count": 283,
   "entries": [
     {
       "category": "Governance, Risk & Policy Mapping",
@@ -3153,6 +3153,24 @@
       "country_or_body": "EU/European Commission",
       "confidence": "high",
       "last_verified": "2026-09-16"
+    },
+    {
+      "category": "Cryptography, Certification & Post-Quantum Readiness",
+      "name": "Hoja de ruta de la transición a criptografía postcuántica en España",
+      "url": "https://www.ccn.cni.es/index.php/es/docman/documentos-publicos/boletines-pytec/531-hoja-de-ruta-de-la-transicion-a-criptografia-postcuantica-en-espana/file",
+      "description": "Spain's initial national post-quantum migration roadmap, aligned with Recommendation (EU) 2024/1101 and the NIS Cooperation Group roadmap, setting risk-based planning milestones for 2027, 2030 and 2035.",
+      "subcategory": "Post-Quantum Transition Policy",
+      "tags": [
+        "ccn",
+        "pqc",
+        "roadmap",
+        "spanish-language"
+      ],
+      "entry_type": "Framework",
+      "country_or_body": "Spain/CCN",
+      "confidence": "high",
+      "last_verified": "2026-12-03",
+      "notes": "The document states that it creates no legal obligations by itself and that its calendar is transitional until any national legislation sets the governance of the transition."
     },
     {
       "category": "Cryptography, Certification & Post-Quantum Readiness",
