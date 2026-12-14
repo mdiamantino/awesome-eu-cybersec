@@ -189,6 +189,17 @@ entries:
     remains the published implementation.
   confidence: medium
   last_verified: '2026-09-16'
+- name: GRCompliance Core
+  url: https://github.com/Sectutor/GRCompliance-Core
+  description: Dutch open-source, self-hosted GRC platform with ISO 27001, NIS2 and SOC 2 (partial) as starting frameworks, keeping controls, risks, policies, evidence and audits in one place.
+  subcategory: NIS2
+  tags: [nis2, iso27001, grc, self-hosted]
+  entry_type: Tool
+  country_or_body: Netherlands/Intellfence BV
+  hosting_note: '[Open Source]'
+  license: AGPL-3.0
+  confidence: high
+  last_verified: '2026-12-14'
 - name: NIS2 Scope and Awareness Resources
   url: https://www.enisa.europa.eu/topics/awareness-and-cyber-hygiene/raising-awareness-campaigns/network-and-information-systems-directive-2-nis2
   description: ENISA provides implementation-oriented NIS2 scope, obligations, and awareness resources

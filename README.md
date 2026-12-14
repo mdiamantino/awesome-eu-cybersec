@@ -5,7 +5,7 @@
 
 [![Validate](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/validate.yml/badge.svg)](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/validate.yml)
 [![Link check](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/link-check.yml/badge.svg)](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/link-check.yml)
-[![Entries](https://img.shields.io/badge/entries-282-0B5FFF)](#contents)
+[![Entries](https://img.shields.io/badge/entries-283-0B5FFF)](#contents)
 [![Countries](https://img.shields.io/badge/countries%20%26%20bodies-25-0B5FFF)](#coverage)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE)
 
@@ -72,8 +72,8 @@ Worth a second look before you rely on it.
 
 ## Contents
 
-- [🧭 Governance, Risk & Policy Mapping](#-governance-risk--policy-mapping) (16)
-  - [NIS2](#nis2) (4)
+- [🧭 Governance, Risk & Policy Mapping](#-governance-risk--policy-mapping) (17)
+  - [NIS2](#nis2) (5)
   - [GDPR and PETs](#gdpr-and-pets) (5)
   - [EU AI Act](#eu-ai-act) (4)
   - [EU Certification and Governance Schemes](#eu-certification-and-governance-schemes) (3)
@@ -159,6 +159,7 @@ Horizontal EU regulation: NIS2, GDPR and privacy-enhancing technologies, the EU 
 
 - [anssi-nis2](https://github.com/betagouv/anssi-nis2) - Source code behind ANSSI's public platform guiding French entities through NIS2 Directive applicability and their resulting obligations. 🇫🇷 `France/ANSSI` `Tool` `[Open Source]` `Apache-2.0` ⚠️
   <br><sub>The public service has since been consolidated into the MesServicesCyber platform; the repository remains the published implementation.</sub>
+- [GRCompliance Core](https://github.com/Sectutor/GRCompliance-Core) - Dutch open-source, self-hosted GRC platform with ISO 27001, NIS2 and SOC 2 (partial) as starting frameworks, keeping controls, risks, policies, evidence and audits in one place. 🇳🇱 `Netherlands/Intellfence BV` `Tool` `[Open Source]` `AGPL-3.0`
 - [NIS2 Scope and Awareness Resources](https://www.enisa.europa.eu/topics/awareness-and-cyber-hygiene/raising-awareness-campaigns/network-and-information-systems-directive-2-nis2) - ENISA provides implementation-oriented NIS2 scope, obligations, and awareness resources for covered entities. 🇪🇺 `EU/ENISA` `Guideline`
 - [NIS2 Technical Implementation Guidance](https://www.enisa.europa.eu/publications/nis2-technical-implementation-guidance) - ENISA guidance translates the NIS2 implementing act into technical cybersecurity risk-management measures. 🇪🇺 `EU/ENISA` `Guideline`
 - [nis2-public](https://github.com/fabriziosalmi/nis2-public) - This open-source repository provides NIS2-oriented posture-management controls and reporting. 🇮🇹 `Italy/Community` `Tool` `[Open Source]` `AGPL-3.0` ⚠️
@@ -701,11 +702,11 @@ One section per national authority, listing its flagship standards, frameworks a
 
 ## Coverage
 
-282 verified entries spanning 25 countries and EU bodies, 83 of them open-source tooling. The uneven distribution is real: some sectors have a mature European toolchain, others have a regulation and not much else yet.
+283 verified entries spanning 25 countries and EU bodies, 84 of them open-source tooling. The uneven distribution is real: some sectors have a mature European toolchain, others have a regulation and not much else yet.
 
 | Category | Entries |
 | --- | ---: |
-| Governance, Risk & Policy Mapping | 16 |
+| Governance, Risk & Policy Mapping | 17 |
 | Financial Sector Resilience (DORA) | 22 |
 | Software Supply Chain & Product Security (CRA) | 20 |
 | Sovereign Identity & Trust (eIDAS) | 26 |
@@ -723,7 +724,7 @@ One section per national authority, listing its flagship standards, frameworks a
 | 🇩🇪 Germany | 33 |
 | 🇫🇷 France | 28 |
 | 🇱🇺 Luxembourg | 16 |
-| 🇳🇱 Netherlands | 13 |
+| 🇳🇱 Netherlands | 14 |
 | 🇵🇱 Poland | 9 |
 | 🇮🇹 Italy | 8 |
 | 🇮🇪 Ireland | 7 |
@@ -747,7 +748,7 @@ One section per national authority, listing its flagship standards, frameworks a
 
 | Resource type | Entries |
 | --- | ---: |
-| Tool | 93 |
+| Tool | 94 |
 | Guideline | 60 |
 | Framework | 47 |
 | Standard | 36 |
