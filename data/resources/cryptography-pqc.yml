@@ -106,7 +106,10 @@ entries:
   country_or_body: Germany/Universität der Bundeswehr München
   hosting_note: '[Open Source]'
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
+  license: Apache-2.0
+  repo: https://github.com/CrypToolProject/CrypTool-2
+  notes: Licence shown is for CrypTool 2; the other CrypTool applications are published separately.
 - name: CRYSTALS
   url: https://pq-crystals.org/
   description: Reference implementations of the Kyber KEM and Dilithium signature scheme from a largely
@@ -200,7 +203,9 @@ entries:
   country_or_body: Netherlands/TU Eindhoven
   hosting_note: '[Open Source]'
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
+  repo: https://github.com/sphincs/sphincsplus
+  license: (CC0-1.0 OR 0BSD OR MIT-0) AND MIT
 - name: ENISA Post-Quantum Cryptography Report
   url: https://www.enisa.europa.eu/publications/post-quantum-cryptography-current-state-and-quantum-mitigation
   description: ENISA technical report assessing the standardisation status of post-quantum algorithms

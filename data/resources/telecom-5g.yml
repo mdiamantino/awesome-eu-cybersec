@@ -275,7 +275,9 @@ entries:
   country_or_body: France/EURECOM
   hosting_note: '[Open Source]'
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
+  notes: The RAN code uses the Collaborative Standards Software License (CSSL), a licence of its own;
+    check its terms before reuse.
 - name: ROBUST-6G
   url: https://robust-6g.eu/
   description: Project funded by the EU Smart Networks and Services Joint Undertaking building an AI-driven

@@ -301,8 +301,9 @@ entries:
   entry_type: Tool
   country_or_body: Czechia/Masaryk University
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
   hosting_note: '[Open Source]'
+  notes: Active development has ended; the maintained successor is the CyberRangeCZ Platform, listed separately.
 - name: Luxembourg Cyber Range
   url: https://www.cyber-range.lu/
   description: Luxembourg's national cyber range provides hosted environments for cybersecurity training
@@ -358,7 +359,7 @@ entries:
   confidence: high
   last_verified: '2026-09-16'
 - name: European Cybersecurity Skills Academy
-  url: https://digital-skills-jobs.europa.eu/en/cyber-skills-academy-knowledge-and-training
+  url: https://digital-skills-jobs.europa.eu/en/cybersecurity-skills-academy
   description: European Commission initiative consolidating cybersecurity training, national academies
     and skills-framework guidance across Member States to close the workforce gap.
   subcategory: Skills and Competency Frameworks
@@ -369,7 +370,7 @@ entries:
   entry_type: Framework
   country_or_body: EU/European Commission
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
 - name: European Cybersecurity Skills Framework
   url: https://www.enisa.europa.eu/topics/skills-and-competences/skills-development/european-cybersecurity-skills-framework-ecsf
   description: ENISA's ECSF defines a common EU vocabulary of cybersecurity roles, skills, and competencies.

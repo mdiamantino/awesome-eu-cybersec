@@ -5,7 +5,7 @@
 
 [![Validate](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/validate.yml/badge.svg)](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/validate.yml)
 [![Link check](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/link-check.yml/badge.svg)](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/link-check.yml)
-[![Entries](https://img.shields.io/badge/entries-315-0B5FFF)](#contents)
+[![Entries](https://img.shields.io/badge/entries-318-0B5FFF)](#contents)
 [![Countries](https://img.shields.io/badge/countries%20%26%20bodies-29-0B5FFF)](#coverage)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE)
 
@@ -87,11 +87,11 @@ Worth a second look before you rely on it.
   - [Conformity Assessment](#conformity-assessment) (3)
   - [SBOM and Vulnerability Handling](#sbom-and-vulnerability-handling) (8)
   - [Coordinated Vulnerability Disclosure](#coordinated-vulnerability-disclosure) (6)
-- [🪪 Sovereign Identity & Trust (eIDAS)](#-sovereign-identity--trust-eidas) (26)
+- [🪪 Sovereign Identity & Trust (eIDAS)](#-sovereign-identity--trust-eidas) (29)
   - [Signature and Trust-Service Tooling](#signature-and-trust-service-tooling) (8)
   - [EUDI Wallet Implementations and Testing](#eudi-wallet-implementations-and-testing) (10)
   - [eIDAS Technical Standards](#eidas-technical-standards) (6)
-  - [Trusted Lists and Conformity](#trusted-lists-and-conformity) (2)
+  - [Trusted Lists and Conformity](#trusted-lists-and-conformity) (5)
 - [☁️ Sovereign Cloud & DevSecOps](#-sovereign-cloud--devsecops) (25)
   - [Gaia-X Specifications and Architecture](#gaia-x-specifications-and-architecture) (8)
   - [National Sovereign Cloud Certification Schemes](#national-sovereign-cloud-certification-schemes) (7)
@@ -325,8 +325,13 @@ Regulation (EU) 910/2014 as amended by 2024/1183: qualified trust services, the 
 
 ### Trusted Lists and Conformity
 
+- [ETSI EN 319 403-1 Trust Service Provider Conformity Assessment](https://www.etsi.org/deliver/etsi_en/319400_319499/31940301/02.03.01_60/en_31940301v020301p.pdf) - ETSI standard setting requirements for the conformity assessment bodies that audit trust service providers under eIDAS. 🇪🇺 `EU/ETSI` `Standard`
+  <br><sub>Published version 2.3.1. A draft revision, V2.4.0, was issued in November 2026.</sub>
 - [ETSI EN 319 411-1 Trust Service Provider Policy Requirements](https://www.etsi.org/deliver/etsi_en/319400_319499/31941101/01.04.01_60/en_31941101v010401p.pdf) - ETSI European Standard setting policy and security requirements for trust service providers issuing certificates under eIDAS, used in QTSP conformity assessment. 🇪🇺 `EU/ETSI` `Standard`
+- [EU List of Trusted Lists](https://ec.europa.eu/tools/lotl/eu-lotl.xml) - Machine-readable XML list published by the European Commission that points to every national eIDAS Trusted List, the starting point for automated signature validation. 🇪🇺 `EU/European Commission` `Dataset`
 - [EU Trusted List Browser](https://eidas.ec.europa.eu/efda/tl-browser/) - European Commission service for browsing EU and EEA national Trusted Lists and the List of Trusted Lists of qualified trust service providers under eIDAS. 🇪🇺 `EU/European Commission` `Tool` `[EU-Hosted]`
+- [EUDI Wallet Certification Draft Candidate Scheme](https://certification.enisa.europa.eu/document/download/1ef8bf92-eaf4-42e1-8e9c-8ec5924db676_en?filename=Draft-Candidate-EUDIW-0.4.614-Clean.pdf) - ENISA draft of a European cybersecurity certification scheme for European Digital Identity Wallets, developed under the Cybersecurity Act. 🇪🇺 `EU/ENISA` `Certification Scheme`
+  <br><sub>Draft 0.4.614 of March 2026, opened for public consultation; not an adopted scheme.</sub>
 
 ## ☁️ Sovereign Cloud & DevSecOps
 
@@ -426,7 +431,7 @@ NIS2 Annex I and II operational technology: energy and ICS, transport and automo
 - [ASCAD](https://github.com/ANSSI-FR/ASCAD) - ANSSI and CEA publish ASCAD datasets, scripts, and models for benchmarking side-channel analysis of cryptographic implementations. 🇫🇷 `France/ANSSI and CEA` `Tool` `[Open Source]` `BSD-2-Clause`
   <br><sub>The repository is archived and read-only.</sub>
 - [FAIL*](https://github.com/danceos/fail) - FAIL* is an open-source fault-injection framework originating at TU Dortmund for assessing software-implemented hardware fault tolerance. 🇩🇪 `Germany/TU Dortmund` `Tool` `[Open Source]` `GPL-3.0`
-- [FISSC](https://lazart.gricad-pages.univ-grenoble-alpes.fr/fissc/) - Collection of hardened secure-application implementations from Verimag at Université Grenoble Alpes, used to evaluate robustness against fault-injection attacks. 🇫🇷 `France/Université Grenoble Alpes` `Tool` `[Open Source]`
+- [FISSC](https://lazart.gricad-pages.univ-grenoble-alpes.fr/fissc/) - Collection of hardened secure-application implementations from Verimag at Université Grenoble Alpes, used to evaluate robustness against fault-injection attacks. 🇫🇷 `France/Université Grenoble Alpes` `Tool` `[Open Source]` `LGPL-3.0-only`
 - [lascar](https://github.com/Ledger-Donjon/lascar) - Python library from Ledger's Donjon security lab in Paris for running and visualising power and electromagnetic side-channel analysis on embedded devices. 🇫🇷 `France/Ledger Donjon` `Tool` `[Open Source]` `LGPL-3.0`
 - [pyecsca](https://github.com/J08nY/pyecsca) - Masaryk University-supported pyecsca is an open-source toolkit for side-channel analysis of elliptic-curve implementations. 🇨🇿 `Czechia/Masaryk University` `Tool` `[Open Source]` `MIT`
 - [rainbow](https://github.com/Ledger-Donjon/rainbow) - Unicorn-based simulator from Ledger's Donjon lab in Paris that traces embedded binary execution to model side-channel leakage and fault injection without physical hardware. 🇫🇷 `France/Ledger Donjon` `Tool` `[Open Source]` `LGPL-3.0`
@@ -463,6 +468,7 @@ The EU 5G Security Toolbox, EECC security obligations, Open RAN and 6G research 
 - [OCUDU (formerly srsRAN Project)](https://gitlab.com/ocudu/ocudu) - Open-source O-RAN 5G CU and DU software originally developed by Software Radio Systems in Ireland as srsRAN Project, used in European Open RAN research testbeds. 🇮🇪 `Ireland/Software Radio Systems` `Tool` `[Open Source]` `BSD-3-Clause-Open-MPI`
   <br><sub>The srsRAN Project repository is archived; development moved here in December 2025, under Linux Foundation governance and a BSD licence instead of AGPL-3.0.</sub>
 - [OpenAirInterface](https://openairinterface.eurecom.fr/) - Open-source 4G and 5G RAN and core network stack originated at EURECOM in France, used as the reference implementation in European Open RAN and 6G security research. 🇫🇷 `France/EURECOM` `Tool` `[Open Source]`
+  <br><sub>The RAN code uses the Collaborative Standards Software License (CSSL), a licence of its own; check its terms before reuse.</sub>
 - [ROBUST-6G](https://robust-6g.eu/) - Project funded by the EU Smart Networks and Services Joint Undertaking building an AI-driven zero-touch security service platform for 6G networks. 🇪🇺 `EU/SNS JU` `Framework`
 
 ### Fixed and Submarine Cable Infrastructure Security
@@ -513,7 +519,8 @@ European cryptographic recommendations (BSI TR-02102, ANSSI, SOG-IS), the EUCC c
 
 ### Open-Source Cryptographic Implementations
 
-- [CrypTool](https://www.cryptool.org/en/) - Open-source e-learning platform for cryptography and cryptanalysis hosted by the Research Institute CODE at the Bundeswehr University Munich. 🇩🇪 `Germany/Universität der Bundeswehr München` `Tool` `[Open Source]`
+- [CrypTool](https://www.cryptool.org/en/) - Open-source e-learning platform for cryptography and cryptanalysis hosted by the Research Institute CODE at the Bundeswehr University Munich. 🇩🇪 `Germany/Universität der Bundeswehr München` `Tool` `[Open Source]` `Apache-2.0` ([source](https://github.com/CrypToolProject/CrypTool-2))
+  <br><sub>Licence shown is for CrypTool 2; the other CrypTool applications are published separately.</sub>
 - [CRYSTALS](https://pq-crystals.org/) - Reference implementations of the Kyber KEM and Dilithium signature scheme from a largely European team spanning CWI, ENS Lyon, Radboud University, Ruhr University Bochum and IBM Research Zurich. 🇳🇱 `Netherlands/Radboud University` `Tool` `[Open Source]` `CC0-1.0 OR Apache-2.0` ([source](https://github.com/pq-crystals/kyber))
   <br><sub>Licence shown is for the Kyber repository; Dilithium is published separately and also offers GPL-2.0.</sub>
 - [eBACS](https://bench.cr.yp.to/results-sign.html) - Benchmarking site originating in the EU ECRYPT and VAMPIRE projects and run from TU Eindhoven, comparing public-key and post-quantum signature implementations. 🇳🇱 `Netherlands/TU Eindhoven` `Tool` `[Open Source]`
@@ -522,7 +529,7 @@ European cryptographic recommendations (BSI TR-02102, ANSSI, SOG-IS), the EUCC c
 - [HACL*](https://github.com/hacl-star/hacl-star) - Formally verified cryptographic library from Inria's Project Everest providing memory-safe and side-channel resistant implementations of modern primitives. 🇫🇷 `France/Inria` `Tool` `[Open Source]` `Apache-2.0`
 - [pqm4](https://github.com/mupq/pqm4) - Benchmarking and testing suite from Radboud University, descended from the EU Horizon 2020 PQCRYPTO project, for post-quantum algorithms on ARM Cortex-M4 microcontrollers. 🇳🇱 `Netherlands/Radboud University` `Tool` `[Open Source]`
   <br><sub>The repository publishes no licence file, so reuse terms are undefined; the code is public but not formally open source.</sub>
-- [SPHINCS+](https://sphincs.org/) - Stateless hash-based signature scheme led by researchers at TU Eindhoven, Radboud University, MPI-SP and Graz University of Technology, now part of the post-quantum standard set. 🇳🇱 `Netherlands/TU Eindhoven` `Tool` `[Open Source]`
+- [SPHINCS+](https://sphincs.org/) - Stateless hash-based signature scheme led by researchers at TU Eindhoven, Radboud University, MPI-SP and Graz University of Technology, now part of the post-quantum standard set. 🇳🇱 `Netherlands/TU Eindhoven` `Tool` `[Open Source]` `(CC0-1.0 OR 0BSD OR MIT-0) AND MIT` ([source](https://github.com/sphincs/sphincsplus))
 
 ## 🛰️ Threat Intelligence
 
@@ -589,6 +596,7 @@ Open-source range and CTF infrastructure from European universities, the Europea
 - [Cyber Sandbox Creator](https://gitlab.ics.muni.cz/muni-kypo-csc/cyber-sandbox-creator) - Tool from Masaryk University's CSIRT-MU for building lightweight local virtual labs for cybersecurity training without deploying a full EU cyber range. 🇨🇿 `Czechia/Masaryk University` `Tool` `[Open Source]` `MIT`
 - [CyberRangeCZ Platform](https://docs.platform.cyberrange.cz/) - Container-based open-source cyber range platform from Masaryk University, the maintained successor to KYPO used for hands-on training in the EU. 🇨🇿 `Czechia/Masaryk University` `Tool` `[Open Source]` `MIT` ([source](https://github.com/cyberrangecz))
 - [KYPO Cyber Range Platform](https://crp.kypo.muni.cz/) - Masaryk University's open-source KYPO platform provides reproducible cybersecurity training ranges. 🇨🇿 `Czechia/Masaryk University` `Tool` `[Open Source]`
+  <br><sub>Active development has ended; the maintained successor is the CyberRangeCZ Platform, listed separately.</sub>
 - [Luxembourg Cyber Range](https://www.cyber-range.lu/) - Luxembourg's national cyber range provides hosted environments for cybersecurity training and exercises. 🇱🇺 `Luxembourg/Cyber Range` `Framework` `[EU-Hosted]` ⚠️
 
 ### Competitions and CTF Infrastructure
@@ -608,7 +616,7 @@ Open-source range and CTF infrastructure from European universities, the Europea
 - [CyberHEAD](https://www.enisa.europa.eu/tools/cyberhead-cybersecurity-higher-education-database) - ENISA-maintained database of cybersecurity higher-education programmes offered by academic institutions across EU and EFTA countries. 🇪🇺 `EU/ENISA` `Tool` `[EU-Hosted]`
 - [ECSF Role Profiles](https://www.enisa.europa.eu/publications/european-cybersecurity-skills-framework-role-profiles) - ENISA specifies twelve cybersecurity role profiles and associated competencies for the EU labour market. 🇪🇺 `EU/ENISA` `Framework`
 - [ECSF User Manual](https://www.enisa.europa.eu/publications/european-cybersecurity-skills-framework-ecsf) - The ENISA user manual provides implementation guidance for applying ECSF in organisations and education. 🇪🇺 `EU/ENISA` `Guideline`
-- [European Cybersecurity Skills Academy](https://digital-skills-jobs.europa.eu/en/cyber-skills-academy-knowledge-and-training) - European Commission initiative consolidating cybersecurity training, national academies and skills-framework guidance across Member States to close the workforce gap. 🇪🇺 `EU/European Commission` `Framework`
+- [European Cybersecurity Skills Academy](https://digital-skills-jobs.europa.eu/en/cybersecurity-skills-academy) - European Commission initiative consolidating cybersecurity training, national academies and skills-framework guidance across Member States to close the workforce gap. 🇪🇺 `EU/European Commission` `Framework`
 - [European Cybersecurity Skills Framework](https://www.enisa.europa.eu/topics/skills-and-competences/skills-development/european-cybersecurity-skills-framework-ecsf) - ENISA's ECSF defines a common EU vocabulary of cybersecurity roles, skills, and competencies. 🇪🇺 `EU/ENISA` `Framework`
 
 ### Awareness and Workforce Training
@@ -781,14 +789,14 @@ One section per national authority, listing its flagship standards, frameworks a
 
 ## Coverage
 
-315 verified entries spanning 29 countries and EU bodies, 83 of them open-source tooling. The uneven distribution is real: some sectors have a mature European toolchain, others have a regulation and not much else yet.
+318 verified entries spanning 29 countries and EU bodies, 83 of them open-source tooling. The uneven distribution is real: some sectors have a mature European toolchain, others have a regulation and not much else yet.
 
 | Category | Entries |
 | --- | ---: |
 | Governance, Risk & Policy Mapping | 21 |
 | Financial Sector Resilience (DORA) | 23 |
 | Software Supply Chain & Product Security (CRA) | 25 |
-| Sovereign Identity & Trust (eIDAS) | 26 |
+| Sovereign Identity & Trust (eIDAS) | 29 |
 | Sovereign Cloud & DevSecOps | 25 |
 | Cyber-Physical Security | 38 |
 | Telecom, 5G & Network Infrastructure Security | 28 |
@@ -799,7 +807,7 @@ One section per national authority, listing its flagship standards, frameworks a
 
 | Country or body | Entries |
 | --- | ---: |
-| 🇪🇺 EU | 142 |
+| 🇪🇺 EU | 145 |
 | 🇩🇪 Germany | 34 |
 | 🇫🇷 France | 28 |
 | 🇱🇺 Luxembourg | 17 |
@@ -834,13 +842,13 @@ One section per national authority, listing its flagship standards, frameworks a
 | Tool | 93 |
 | Guideline | 83 |
 | Framework | 50 |
-| Standard | 36 |
+| Standard | 37 |
 | Report | 14 |
 | Feed | 12 |
-| Certification Scheme | 9 |
+| Certification Scheme | 10 |
 | Organisation | 8 |
 | Training | 8 |
-| Dataset | 2 |
+| Dataset | 3 |
 
 ## Contributing
 

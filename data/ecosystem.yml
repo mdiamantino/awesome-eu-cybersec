@@ -1400,6 +1400,52 @@
   license: CC-BY-4.0
   confidence: high
   last_verified: '2026-09-16'
+- category: Sovereign Identity & Trust (eIDAS)
+  name: EU List of Trusted Lists
+  url: https://ec.europa.eu/tools/lotl/eu-lotl.xml
+  description: Machine-readable XML list published by the European Commission that points to every national
+    eIDAS Trusted List, the starting point for automated signature validation.
+  subcategory: Trusted Lists and Conformity
+  tags:
+  - trusted-list
+  - lotl
+  - xml
+  - eidas
+  entry_type: Dataset
+  country_or_body: EU/European Commission
+  confidence: high
+  last_verified: '2026-12-22'
+- category: Sovereign Identity & Trust (eIDAS)
+  name: ETSI EN 319 403-1 Trust Service Provider Conformity Assessment
+  url: https://www.etsi.org/deliver/etsi_en/319400_319499/31940301/02.03.01_60/en_31940301v020301p.pdf
+  description: ETSI standard setting requirements for the conformity assessment bodies that audit trust
+    service providers under eIDAS.
+  subcategory: Trusted Lists and Conformity
+  tags:
+  - etsi
+  - conformity
+  - eidas
+  - qtsp
+  entry_type: Standard
+  country_or_body: EU/ETSI
+  notes: Published version 2.3.1. A draft revision, V2.4.0, was issued in November 2026.
+  confidence: high
+  last_verified: '2026-12-22'
+- category: Sovereign Identity & Trust (eIDAS)
+  name: EUDI Wallet Certification Draft Candidate Scheme
+  url: https://certification.enisa.europa.eu/document/download/1ef8bf92-eaf4-42e1-8e9c-8ec5924db676_en?filename=Draft-Candidate-EUDIW-0.4.614-Clean.pdf
+  description: ENISA draft of a European cybersecurity certification scheme for European Digital Identity
+    Wallets, developed under the Cybersecurity Act.
+  subcategory: Trusted Lists and Conformity
+  tags:
+  - eudi-wallet
+  - certification
+  - enisa
+  entry_type: Certification Scheme
+  country_or_body: EU/ENISA
+  notes: Draft 0.4.614 of March 2026, opened for public consultation; not an adopted scheme.
+  confidence: high
+  last_verified: '2026-12-22'
 - category: Sovereign Cloud & DevSecOps
   name: ANSSI Docker Container Security Recommendations
   url: https://messervices.cyber.gouv.fr/guides/recommandations-de-securite-relatives-au-deploiement-de-conteneurs-docker
@@ -2055,7 +2101,8 @@
   country_or_body: France/Université Grenoble Alpes
   hosting_note: '[Open Source]'
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
+  license: LGPL-3.0-only
 - category: Cyber-Physical Security
   name: lascar
   url: https://github.com/Ledger-Donjon/lascar
@@ -2629,7 +2676,9 @@
   country_or_body: France/EURECOM
   hosting_note: '[Open Source]'
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
+  notes: The RAN code uses the Collaborative Standards Software License (CSSL), a licence of its own;
+    check its terms before reuse.
 - category: Telecom, 5G & Network Infrastructure Security
   name: ROBUST-6G
   url: https://robust-6g.eu/
@@ -2846,7 +2895,10 @@
   country_or_body: Germany/Universität der Bundeswehr München
   hosting_note: '[Open Source]'
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
+  license: Apache-2.0
+  repo: https://github.com/CrypToolProject/CrypTool-2
+  notes: Licence shown is for CrypTool 2; the other CrypTool applications are published separately.
 - category: Cryptography, Certification & Post-Quantum Readiness
   name: CRYSTALS
   url: https://pq-crystals.org/
@@ -2946,7 +2998,9 @@
   country_or_body: Netherlands/TU Eindhoven
   hosting_note: '[Open Source]'
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
+  repo: https://github.com/sphincs/sphincsplus
+  license: (CC0-1.0 OR 0BSD OR MIT-0) AND MIT
 - category: Cryptography, Certification & Post-Quantum Readiness
   name: ENISA Post-Quantum Cryptography Report
   url: https://www.enisa.europa.eu/publications/post-quantum-cryptography-current-state-and-quantum-mitigation
@@ -3880,8 +3934,9 @@
   entry_type: Tool
   country_or_body: Czechia/Masaryk University
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
   hosting_note: '[Open Source]'
+  notes: Active development has ended; the maintained successor is the CyberRangeCZ Platform, listed separately.
 - category: Training & Cyber Ranges
   name: Luxembourg Cyber Range
   url: https://www.cyber-range.lu/
@@ -3942,7 +3997,7 @@
   last_verified: '2026-09-16'
 - category: Training & Cyber Ranges
   name: European Cybersecurity Skills Academy
-  url: https://digital-skills-jobs.europa.eu/en/cyber-skills-academy-knowledge-and-training
+  url: https://digital-skills-jobs.europa.eu/en/cybersecurity-skills-academy
   description: European Commission initiative consolidating cybersecurity training, national academies
     and skills-framework guidance across Member States to close the workforce gap.
   subcategory: Skills and Competency Frameworks
@@ -3953,7 +4008,7 @@
   entry_type: Framework
   country_or_body: EU/European Commission
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
 - category: Training & Cyber Ranges
   name: European Cybersecurity Skills Framework
   url: https://www.enisa.europa.eu/topics/skills-and-competences/skills-development/european-cybersecurity-skills-framework-ecsf

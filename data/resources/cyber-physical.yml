@@ -263,7 +263,8 @@ entries:
   country_or_body: France/Université Grenoble Alpes
   hosting_note: '[Open Source]'
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
+  license: LGPL-3.0-only
 - name: lascar
   url: https://github.com/Ledger-Donjon/lascar
   description: Python library from Ledger's Donjon security lab in Paris for running and visualising power
