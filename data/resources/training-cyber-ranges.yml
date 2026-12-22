@@ -318,7 +318,7 @@ entries:
   last_verified: '2026-09-16'
   hosting_note: '[EU-Hosted]'
 - name: CyberHEAD
-  url: https://tools.enisa.europa.eu/topics/education/cyberhead
+  url: https://www.enisa.europa.eu/tools/cyberhead-cybersecurity-higher-education-database
   description: ENISA-maintained database of cybersecurity higher-education programmes offered by academic
     institutions across EU and EFTA countries.
   subcategory: Skills and Competency Frameworks
@@ -329,8 +329,8 @@ entries:
   entry_type: Tool
   country_or_body: EU/ENISA
   hosting_note: '[EU-Hosted]'
-  confidence: medium
-  last_verified: '2026-09-16'
+  confidence: high
+  last_verified: '2026-12-22'
 - name: ECSF Role Profiles
   url: https://www.enisa.europa.eu/publications/european-cybersecurity-skills-framework-role-profiles
   description: ENISA specifies twelve cybersecurity role profiles and associated competencies for the

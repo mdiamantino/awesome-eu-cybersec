@@ -5,8 +5,8 @@
 
 [![Validate](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/validate.yml/badge.svg)](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/validate.yml)
 [![Link check](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/link-check.yml/badge.svg)](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/link-check.yml)
-[![Entries](https://img.shields.io/badge/entries-282-0B5FFF)](#contents)
-[![Countries](https://img.shields.io/badge/countries%20%26%20bodies-25-0B5FFF)](#coverage)
+[![Entries](https://img.shields.io/badge/entries-315-0B5FFF)](#contents)
+[![Countries](https://img.shields.io/badge/countries%20%26%20bodies-29-0B5FFF)](#coverage)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE)
 
 Europe has spent the last few years turning cybersecurity into law. NIS2 for
@@ -72,20 +72,20 @@ Worth a second look before you rely on it.
 
 ## Contents
 
-- [🧭 Governance, Risk & Policy Mapping](#-governance-risk--policy-mapping) (16)
-  - [NIS2](#nis2) (4)
+- [🧭 Governance, Risk & Policy Mapping](#-governance-risk--policy-mapping) (21)
+  - [NIS2](#nis2) (7)
   - [GDPR and PETs](#gdpr-and-pets) (5)
-  - [EU AI Act](#eu-ai-act) (4)
+  - [EU AI Act](#eu-ai-act) (6)
   - [EU Certification and Governance Schemes](#eu-certification-and-governance-schemes) (3)
-- [🏦 Financial Sector Resilience (DORA)](#-financial-sector-resilience-dora) (22)
-  - [ICT Third-Party Risk Registers](#ict-third-party-risk-registers) (5)
+- [🏦 Financial Sector Resilience (DORA)](#-financial-sector-resilience-dora) (23)
+  - [ICT Third-Party Risk Registers](#ict-third-party-risk-registers) (6)
   - [Threat-Led Penetration Testing](#threat-led-penetration-testing) (8)
   - [Incident Classification and Reporting](#incident-classification-and-reporting) (5)
   - [DORA Implementation Guidance](#dora-implementation-guidance) (4)
-- [📦 Software Supply Chain & Product Security (CRA)](#-software-supply-chain--product-security-cra) (20)
-  - [CRA Implementation Guidance](#cra-implementation-guidance) (6)
+- [📦 Software Supply Chain & Product Security (CRA)](#-software-supply-chain--product-security-cra) (25)
+  - [CRA Implementation Guidance](#cra-implementation-guidance) (8)
   - [Conformity Assessment](#conformity-assessment) (3)
-  - [SBOM and Vulnerability Handling](#sbom-and-vulnerability-handling) (5)
+  - [SBOM and Vulnerability Handling](#sbom-and-vulnerability-handling) (8)
   - [Coordinated Vulnerability Disclosure](#coordinated-vulnerability-disclosure) (6)
 - [🪪 Sovereign Identity & Trust (eIDAS)](#-sovereign-identity--trust-eidas) (26)
   - [Signature and Trust-Service Tooling](#signature-and-trust-service-tooling) (8)
@@ -97,46 +97,50 @@ Worth a second look before you rely on it.
   - [National Sovereign Cloud Certification Schemes](#national-sovereign-cloud-certification-schemes) (7)
   - [EU-Hosted DevSecOps Tooling](#eu-hosted-devsecops-tooling) (5)
   - [Sovereign Infrastructure and Public Code](#sovereign-infrastructure-and-public-code) (5)
-- [⚙️ Cyber-Physical Security](#-cyber-physical-security) (36)
+- [⚙️ Cyber-Physical Security](#-cyber-physical-security) (38)
   - [Energy and Industrial Control Systems](#energy-and-industrial-control-systems) (7)
   - [Transport and Automotive](#transport-and-automotive) (6)
   - [Maritime and Port Security](#maritime-and-port-security) (4)
   - [Aerospace and Space Telemetry](#aerospace-and-space-telemetry) (9)
+  - [Health Sector](#health-sector) (2)
   - [Hardware and Embedded Security Auditing](#hardware-and-embedded-security-auditing) (10)
 - [📡 Telecom, 5G & Network Infrastructure Security](#-telecom-5g--network-infrastructure-security) (28)
   - [5G and Mobile Network Security](#5g-and-mobile-network-security) (11)
   - [Open RAN and 6G Security](#open-ran-and-6g-security) (6)
   - [Fixed and Submarine Cable Infrastructure Security](#fixed-and-submarine-cable-infrastructure-security) (6)
   - [Telecom Incident Reporting and Regulation](#telecom-incident-reporting-and-regulation) (5)
-- [🔐 Cryptography, Certification & Post-Quantum Readiness](#-cryptography-certification--post-quantum-readiness) (19)
-  - [Post-Quantum Transition Policy](#post-quantum-transition-policy) (5)
+- [🔐 Cryptography, Certification & Post-Quantum Readiness](#-cryptography-certification--post-quantum-readiness) (21)
+  - [Post-Quantum Transition Policy](#post-quantum-transition-policy) (6)
   - [European Cryptographic Recommendations](#european-cryptographic-recommendations) (5)
-  - [Common Criteria and EUCC Certification](#common-criteria-and-eucc-certification) (2)
+  - [Common Criteria and EUCC Certification](#common-criteria-and-eucc-certification) (3)
   - [Open-Source Cryptographic Implementations](#open-source-cryptographic-implementations) (7)
-- [🛰️ Threat Intelligence](#-threat-intelligence) (29)
+- [🛰️ Threat Intelligence](#-threat-intelligence) (34)
   - [Sharing Platforms and Standards](#sharing-platforms-and-standards) (7)
   - [Malware Analysis and Sandboxes](#malware-analysis-and-sandboxes) (6)
   - [Vulnerability Intelligence](#vulnerability-intelligence) (4)
-  - [Advisory Feeds and Reports](#advisory-feeds-and-reports) (6)
+  - [Advisory Feeds and Reports](#advisory-feeds-and-reports) (11)
   - [Incident Response and Forensics](#incident-response-and-forensics) (6)
 - [🎓 Training & Cyber Ranges](#-training--cyber-ranges) (28)
   - [Cyber Range Platforms](#cyber-range-platforms) (5)
   - [Competitions and CTF Infrastructure](#competitions-and-ctf-infrastructure) (9)
   - [Skills and Competency Frameworks](#skills-and-competency-frameworks) (5)
   - [Awareness and Workforce Training](#awareness-and-workforce-training) (9)
-- [🇪🇺 National Cybersecurity Authorities & Standards](#-national-cybersecurity-authorities--standards) (33)
+- [🇪🇺 National Cybersecurity Authorities & Standards](#-national-cybersecurity-authorities--standards) (46)
   - [Austria/A-SIT](#austriaa-sit) (1)
-  - [Denmark/CFCS](#denmarkcfcs) (1)
+  - [Croatia/ZSIS](#croatiazsis) (1)
+  - [Cyprus/DSA](#cyprusdsa) (1)
+  - [Czechia/NÚKIB](#czechianúkib) (2)
+  - [Denmark/SAMSIK](#denmarksamsik) (2)
   - [EU/CERT-EU](#eucert-eu) (1)
   - [EU/ENISA](#euenisa) (1)
   - [Estonia/RIA](#estoniaria) (1)
   - [Finland/NCSC-FI](#finlandncsc-fi) (2)
   - [France/ANSSI](#franceanssi) (4)
   - [Germany/BSI](#germanybsi) (3)
-  - [Greece/NCSA](#greecencsa) (1)
+  - [Greece/NCSA](#greecencsa) (2)
   - [Hungary/NKI](#hungarynki) (1)
   - [Ireland/NCSC](#irelandncsc) (3)
-  - [Italy/ACN](#italyacn) (1)
+  - [Italy/ACN](#italyacn) (3)
   - [Latvia/CERT.LV](#latviacertlv) (1)
   - [Luxembourg/CIRCL](#luxembourgcircl) (1)
   - [Luxembourg/NC3](#luxembourgnc3) (1)
@@ -144,8 +148,12 @@ Worth a second look before you rely on it.
   - [Netherlands/NCSC-NL](#netherlandsncsc-nl) (1)
   - [Norway/NSM](#norwaynsm) (1)
   - [Poland/CERT Polska](#polandcert-polska) (2)
+  - [Portugal/CNCS](#portugalcncs) (1)
+  - [Slovakia/NBÚ](#slovakianbú) (1)
+  - [Slovenia/URSIV](#sloveniaursiv) (2)
   - [Spain/CCN](#spainccn) (1)
-  - [Sweden/MSB](#swedenmsb) (1)
+  - [Sweden/MCF](#swedenmcf) (1)
+  - [Sweden/NCSC-SE](#swedenncsc-se) (1)
   - [Switzerland/NCSC-CH](#switzerlandncsc-ch) (1)
   - [United Kingdom/NCSC](#united-kingdomncsc) (2)
 - [Coverage](#coverage)
@@ -159,13 +167,17 @@ Horizontal EU regulation: NIS2, GDPR and privacy-enhancing technologies, the EU 
 
 - [anssi-nis2](https://github.com/betagouv/anssi-nis2) - Source code behind ANSSI's public platform guiding French entities through NIS2 Directive applicability and their resulting obligations. 🇫🇷 `France/ANSSI` `Tool` `[Open Source]` `Apache-2.0` ⚠️
   <br><sub>The public service has since been consolidated into the MesServicesCyber platform; the repository remains the published implementation.</sub>
+- [CyberFundamentals (CyFun) in Ireland](https://www.ncsc.gov.ie/CyFun/) - Irish NCSC page for the CyberFundamentals scheme, a tiered framework developed in Belgium that entities can use to organise and evidence NIS2 security measures. 🇮🇪 `Ireland/NCSC` `Framework`
+  <br><sub>Voluntary and not a presumption of NIS2 compliance. Ireland is a co-owner of the scheme; the Belgian originals are published by the CCB.</sub>
+- [Cybersecurity Roles and Skills for NIS2 Entities](https://www.enisa.europa.eu/publications/cybersecurity-roles-and-skills-for-nis2-essential-and-important-entities) - ENISA guidance mapping the obligations of NIS2 essential and important entities to professional roles in the European Cybersecurity Skills Framework. 🇪🇺 `EU/ENISA` `Guideline`
+- [ENISA Handbook for Cyber Stress Tests](https://www.enisa.europa.eu/publications/handbook-for-cyber-stress-tests) - ENISA handbook for national and sectoral authorities running cyber stress tests of critical sectors under NIS2, also usable under DORA and the CER Directive. 🇪🇺 `EU/ENISA` `Guideline`
 - [NIS2 Scope and Awareness Resources](https://www.enisa.europa.eu/topics/awareness-and-cyber-hygiene/raising-awareness-campaigns/network-and-information-systems-directive-2-nis2) - ENISA provides implementation-oriented NIS2 scope, obligations, and awareness resources for covered entities. 🇪🇺 `EU/ENISA` `Guideline`
 - [NIS2 Technical Implementation Guidance](https://www.enisa.europa.eu/publications/nis2-technical-implementation-guidance) - ENISA guidance translates the NIS2 implementing act into technical cybersecurity risk-management measures. 🇪🇺 `EU/ENISA` `Guideline`
 - [nis2-public](https://github.com/fabriziosalmi/nis2-public) - This open-source repository provides NIS2-oriented posture-management controls and reporting. 🇮🇹 `Italy/Community` `Tool` `[Open Source]` `AGPL-3.0` ⚠️
 
 ### GDPR and PETs
 
-- [ARX Data Anonymization Tool](https://arx.deidentifier.org/) - Open-source anonymisation tool from the Berlin Institute of Health implementing statistical disclosure control methods used for GDPR anonymisation and pseudonymisation. 🇩🇪 `Germany/Berlin Institute of Health` `Tool` `[Open Source]`
+- [ARX Data Anonymization Tool](https://arx.deidentifier.org/) - Open-source anonymisation tool from the Berlin Institute of Health implementing statistical disclosure control methods used for GDPR anonymisation and pseudonymisation. 🇩🇪 `Germany/Berlin Institute of Health` `Tool` `[Open Source]` `Apache-2.0` ([source](https://github.com/arx-deidentifier/arx))
 - [LINDDUN](https://linddun.org/) - Privacy threat modelling framework from KU Leuven that operationalises GDPR privacy-by-design through structured threat categories and mitigation tooling. 🇧🇪 `Belgium/KU Leuven` `Framework`
 - [PDP4E Privacy Engineering Toolkit](https://cordis.europa.eu/project/id/787034/results) - The EU-funded PDP4E project publishes privacy-engineering methods and tools for implementing GDPR requirements. 🇪🇺 `EU/European Commission` `Framework`
 - [PIA](https://github.com/LINCnil/pia) - Open-source software from the French data protection authority CNIL for conducting GDPR Data Protection Impact Assessments. 🇫🇷 `France/CNIL` `Tool` `[Open Source]` `GPL-3.0-only`
@@ -177,14 +189,16 @@ Horizontal EU regulation: NIS2, GDPR and privacy-enhancing technologies, the EU 
 - [capAI](https://www.oii.ox.ac.uk/a-report-from-the-universities-of-oxford-and-bologna-will-help-protect-society-from-unethical-ai-with-a-world-first-approach-to-support-organisations-to-meet-future-eu-regulations/) - University of Oxford announcement of capAI, a conformity assessment procedure for the EU AI Act developed with the University of Bologna. 🇮🇹 `Italy/University of Bologna` `Report` ⚠️
   <br><sub>The page is the announcement; the procedure itself is published as an SSRN working paper, which sits behind bot protection and cannot be link-checked.</sub>
 - [COMPL-AI](https://github.com/compl-ai/compl-ai) - Open-source evaluation framework mapping generative AI model benchmarks to EU AI Act requirements, built by ETH Zurich, INSAIT and LatticeFlow AI. 🇨🇭 `Switzerland/ETH Zurich` `Tool` `[Open Source]` `Apache-2.0`
+- [Draft Guidelines on High-Risk AI Classification](https://digital-strategy.ec.europa.eu/en/library/draft-commission-guidelines-classification-high-risk-ai-systems) - Draft Commission guidelines with practical examples for deciding whether an AI system is high-risk under Article 6 of the AI Act. 🇪🇺 `EU/European Commission` `Guideline`
+  <br><sub>Draft issued for consultation in 2026; check for the adopted version before relying on it.</sub>
 - [EuConform](https://github.com/Hiepler/EuConform) - EuConform is an open-source tool for documenting and mapping conformity obligations under the EU AI Act. 🇪🇺 `EU/Community` `Tool` `[Open Source]` `MIT` ⚠️
+- [Standardisation of the AI Act](https://digital-strategy.ec.europa.eu/en/policies/ai-act-standardisation) - European Commission page explaining the role of harmonised standards in meeting the AI Act requirements for high-risk systems. 🇪🇺 `EU/European Commission` `Guideline`
 
 ### EU Certification and Governance Schemes
 
-- [Esquema Nacional de Seguridad](https://ens.ccn.cni.es/es/) - Spain's national security governance and certification scheme for public and private information systems, administered by the Centro Criptológico Nacional. 🇪🇸 `Spain/CCN` `Certification Scheme`
+- [Esquema Nacional de Seguridad](https://ens.ccn.cni.es/) - Spain's national security governance and certification scheme for public and private information systems, administered by the Centro Criptológico Nacional. 🇪🇸 `Spain/CCN` `Certification Scheme`
 - [EUCC Certification Scheme](https://certification.enisa.europa.eu/certification-library/eucc-certification-scheme_en) - EU-wide Common Criteria-based cybersecurity certification scheme for ICT products, established under the Cybersecurity Act by Implementing Regulation (EU) 2024/482. 🇪🇺 `EU/ENISA` `Certification Scheme`
-- [verinice](https://github.com/SerNet/verinice) - Open-source ISMS and GRC platform implementing BSI IT-Grundschutz and ISO 27001, with modules covering NIS2 and GDPR compliance. 🇩🇪 `Germany/SerNet` `Tool` `[Open Source]`
-  <br><sub>Ships a licence file that GitHub does not map to an SPDX identifier; check the repository for exact terms.</sub>
+- [verinice](https://github.com/SerNet/verinice) - Open-source ISMS and GRC platform implementing BSI IT-Grundschutz and ISO 27001, with modules covering NIS2 and GDPR compliance. 🇩🇪 `Germany/SerNet` `Tool` `[Open Source]` `Apache-2.0`
 
 ## 🏦 Financial Sector Resilience (DORA)
 
@@ -192,6 +206,8 @@ Regulation (EU) 2022/2554 implementation: registers of information for ICT third
 
 ### ICT Third-Party Risk Registers
 
+- [CSSF Guidance on ESA Error Messages for the DORA Register](https://www.cssf.lu/wp-content/uploads/Guidance-for-interpretation-and-resolution-of-ESA-error-messages-related-to-the-DORA-register.pdf) - Guidance from Luxembourg's financial supervisor explaining the ESAs' error and warning codes for DORA registers of information and how to resolve them. 🇱🇺 `Luxembourg/CSSF` `Guideline`
+  <br><sub>Version 1.0, dated 15 May 2025.</sub>
 - [DORA Register of Information ITS](https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/operational-resilience/implementing-technical-standards-establish-templates-register-information) - The EBA page publishes implementing technical standards for DORA registers of contractual ICT arrangements. 🇪🇺 `EU/EBA` `Standard`
 - [DORA Registers of Information Templates](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act/preparation-dora-application) - The European Supervisory Authorities provide templates for DORA ICT third-party registers of information. 🇪🇺 `EU/ESAs` `Standard`
 - [EBA Reporting Framework 3.5](https://www.eba.europa.eu/risk-and-data-analysis/reporting/reporting-frameworks/reporting-framework-35) - EBA technical package of data point model, XBRL taxonomy and validation rules implementing the cross-sectoral DORA register-of-information reporting requirements. 🇪🇺 `EU/EBA` `Standard`
@@ -201,7 +217,7 @@ Regulation (EU) 2022/2554 implementation: registers of information for ICT third
 ### Threat-Led Penetration Testing
 
 - [DORA TLPT Regulatory Technical Standards](https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/operational-resilience/joint-regulatory-technical-standards-specifying-elements-related-threat-led-penetration-tests) - The joint ESA standard specifies DORA requirements for threat-led penetration testing. 🇪🇺 `EU/ESAs` `Standard`
-- [TIBER-BE](https://www.nbb.be/en/financial-supervision-and-resolution/digital-resilience-and-cyber-risk/tiber-be-team) - National Bank of Belgium's TIBER-EU implementation, coordinating controlled threat-led red-team tests for Belgian financial institutions under DORA. 🇧🇪 `Belgium/NBB` `Framework`
+- [TIBER-BE](https://www.nbb.be/en/financial-supervision/digital-resilience-and-cyber-risk/tiber-be-team) - National Bank of Belgium's TIBER-EU implementation, coordinating controlled threat-led red-team tests for Belgian financial institutions under DORA. 🇧🇪 `Belgium/NBB` `Framework`
 - [TIBER-DE](https://www.bundesbank.de/en/tasks/payment-systems/tiber-de/tiber-de-817014) - Deutsche Bundesbank's national TIBER-EU implementation, run with BaFin, used by German financial entities for DORA-mandated threat-led penetration tests. 🇩🇪 `Germany/Bundesbank` `Framework`
 - [TIBER-EU Framework 2025](https://www.ecb.europa.eu/pub/pdf/other/ecb.tiber_eu_framework_2025~b32eff9a10.en.pdf) - The ECB framework defines intelligence-led red-team testing aligned with DORA TLPT requirements. 🇪🇺 `EU/ECB` `Framework`
 - [TIBER-EU Purple Teaming Guidance](https://www.ecb.europa.eu/pub/pdf/annex/ecb.tiber_eu_purple_best_practices_2025.en.pdf) - ECB guidance on structuring purple-teaming activity inside TIBER-EU and DORA threat-led penetration tests, replacing the 2022 edition. 🇪🇺 `EU/ECB` `Guideline`
@@ -234,6 +250,8 @@ Regulation (EU) 2024/2847 implementation: conformity assessment, SBOM and vulner
 - [BSI Cyber Resilience Act Guidance](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Cyber_Resilience_Act/cyber_resilience_act.html) - BSI guidance explains operational product-security obligations under the EU Cyber Resilience Act. 🇩🇪 `Germany/BSI` `Guideline`
 - [BSI TR-03183 Cyber Resilience Requirements](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/Technische-Richtlinien/TR-nach-Thema-sortiert/tr03183/tr-03183.html) - BSI technical guideline specifying the SBOM, vulnerability-reporting and conformity requirements that operationalise the EU Cyber Resilience Act for manufacturers. 🇩🇪 `Germany/BSI` `Guideline`
 - [CRA Brief Guide for Open Source Developers](https://best.openssf.org/CRA-Brief-Guide-for-OSS-Developers.html) - OpenSSF guide explaining, against the EU Cyber Resilience Act text, when individual open-source contributors rather than commercial manufacturers fall under the Regulation. 🇪🇺 `International/OpenSSF` `Guideline`
+- [ENISA Secure by Design and Default Playbook](https://www.enisa.europa.eu/publications/enisa-secure-by-design-and-default-playbook) - ENISA playbook turning secure by design and secure by default principles into repeatable actions for SMEs that make products with digital elements. 🇪🇺 `EU/ENISA` `Guideline`
+- [ENISA Technical Advisory on Secure Update Mechanisms](https://www.enisa.europa.eu/publications/enisa-technical-advisory-on-secure-update-mechanisms) - ENISA guidance for manufacturers of products with digital elements on designing and operating update mechanisms, including threats and mitigating controls. 🇪🇺 `EU/ENISA` `Guideline`
 - [European Commission CRA Implementation Portal](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act) - The Commission portal consolidates implementation material for the EU Cyber Resilience Act, including open-source software considerations. 🇪🇺 `EU/European Commission` `Guideline`
 - [Open Regulatory Compliance Working Group](https://orcwg.org/) - Eclipse Foundation working group producing community guidance, FAQs and a resource hub to help open-source maintainers meet EU Cyber Resilience Act obligations. 🇪🇺 `EU/Eclipse Foundation` `Framework`
 - [OSS Stewards Obligations Checklist](https://policy.openssf.org/CRA/checklists/OSS_Stewards_Obligations_Checklist.html) - OpenSSF checklist translating the EU Cyber Resilience Act Article 24 open-source steward duties into concrete verifiable compliance steps. 🇪🇺 `International/OpenSSF` `Guideline`
@@ -248,10 +266,13 @@ Regulation (EU) 2024/2847 implementation: conformity assessment, SBOM and vulner
 
 - [CRA Article 14 Reporting Kit](https://github.com/stavenor-hq/cra-article-14-reporting-kit) - Openly licensed reference files for the EU Cyber Resilience Act reporting obligations of Article 14, covering the filing deadlines, the fields of ENISA's Single Reporting Platform and a coordinated vulnerability disclosure policy template. 🇮🇹 `Italy/Stavenor` `Guideline` `CC-BY-4.0` ⚠️
   <br><sub>Published by Stavenor, which also sells a paid CRA documentation pack; everything in this repository is free to use on its own.</sub>
+- [ENISA Technical Advisory for Secure Use of Package Managers](https://www.enisa.europa.eu/publications/enisa-technical-advisory-for-secure-use-of-package-managers) - ENISA guidance for developers on selecting, integrating and monitoring third-party packages and on handling vulnerabilities found in dependencies. 🇪🇺 `EU/ENISA` `Guideline`
+- [ENISA Technical Advisory for Software Bill of Materials](https://www.enisa.europa.eu/publications/enisa-technical-advisory-for-software-bill-of-materials) - ENISA guidance for SMEs and open-source stewards on adopting SBOMs, covering a lifecycle-based architecture, an indicative threat model and security measures. 🇪🇺 `EU/ENISA` `Guideline`
 - [European Commission CRA Open Source Guidance](https://digital-strategy.ec.europa.eu/en/policies/cra-open-source) - The Commission guidance explains how the CRA applies to free and open-source software and software stewards. 🇪🇺 `EU/European Commission` `Guideline`
 - [OCCTET](https://occtet.eu/) - Digital Europe Programme project coordinated by the Eclipse Foundation building free SBOM, dependency-analysis and compliance-documentation tooling for CRA conformity. 🇪🇺 `EU/European Commission` `Tool` `[Open Source]`
 - [REUSE](https://reuse.software/) - Tool and specification from the Free Software Foundation Europe for machine-readable SPDX licensing metadata, feeding the bill-of-materials data CRA technical documentation requires. 🇪🇺 `EU/FSFE` `Tool` `[Open Source]` ⚠️
   <br><sub>Licence and copyright compliance is its primary purpose; the CRA link is indirect, through SPDX-based bill-of-materials generation.</sub>
+- [SBOM Adoption State of Play 2026](https://www.enisa.europa.eu/publications/sbom-adoption-state-of-play-2026) - ENISA report on how organisations are adopting software bills of materials ahead of the Cyber Resilience Act obligations. 🇪🇺 `EU/ENISA` `Report`
 - [SBOM for Artificial Intelligence](https://cyber.gouv.fr/nous-connaitre/publications/publications-internationales/software-bill-of-materials-sbom-for-artificial-intelligence/) - ANSSI-published guidance, co-signed with Germany's BSI, defining minimum SBOM elements for AI systems as part of a supply-chain transparency recommendation. 🇫🇷 `France/ANSSI` `Guideline`
 
 ### Coordinated Vulnerability Disclosure
@@ -259,10 +280,11 @@ Regulation (EU) 2024/2847 implementation: conformity assessment, SBOM and vulner
 - [CERT-EU Coordinated Vulnerability Disclosure Policy](https://cert.europa.eu/coordinated-vulnerability-disclosure-policy) - CERT-EU's published disclosure timeline and process for vulnerabilities found in software used by EU institutions, bodies and agencies. 🇪🇺 `EU/CERT-EU` `Guideline`
 - [CSAF Distribution Toolset](https://github.com/gocsaf/csaf) - Go toolset originally built for Germany's BSI implementing a CSAF trusted provider, downloader, validator and aggregator for publishing vulnerability advisories. 🇩🇪 `Germany/BSI` `Tool` `[Open Source]` `Apache-2.0`
   <br><sub>Moved from the csaf-poc organisation; powers BSI's ISDuBA and the Online CSAF Provider Check.</sub>
-- [CSAF Validator Service](https://github.com/secvisogram/csaf-validator-service) - REST validation service built alongside BSI's Secvisogram that checks CSAF 2.0 documents against the schema used for EU vulnerability advisory publication. 🇩🇪 `Germany/BSI` `Tool` `[Open Source]` `MIT` ⚠️
+- [CSAF Validator Service](https://github.com/secvisogram/csaf-validator-service) - REST validation service built alongside BSI's Secvisogram that checks CSAF 2.0 documents against the schema used for EU vulnerability advisory publication. 🇩🇪 `Germany/BSI` `Tool` `[Open Source]` `Apache-2.0` ⚠️
 - [ENISA Coordinated Vulnerability Disclosure Policies in the EU](https://www.enisa.europa.eu/publications/coordinated-vulnerability-disclosure-policies-in-the-eu) - ENISA study mapping national coordinated vulnerability disclosure policies across Member States, with recommendations later reflected in NIS2 and CRA disclosure duties. 🇪🇺 `EU/ENISA` `Report`
-- [ENISA Single Reporting Platform](https://www.enisa.europa.eu/topics/product-security/single-reporting-platform-srp) - ENISA-operated platform through which manufacturers and open-source stewards submit the Cyber Resilience Act Article 14 vulnerability and incident notifications to CSIRTs. 🇪🇺 `EU/ENISA` `Tool` `[EU-Hosted]`
-- [Secvisogram](https://github.com/BSI-Bund/secvisogram) - BSI-maintained web editor for creating and validating CSAF 2.0 and 2.1 security advisories used for coordinated vulnerability disclosure in the EU. 🇩🇪 `Germany/BSI` `Tool` `[Open Source]` `MIT`
+- [ENISA Single Reporting Platform](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp) - ENISA-operated platform through which manufacturers and open-source stewards submit the Cyber Resilience Act Article 14 vulnerability and incident notifications to CSIRTs. 🇪🇺 `EU/ENISA` `Tool` `[EU-Hosted]`
+  <br><sub>In initial operation since 11 September 2026, when the CRA reporting obligations began to apply.</sub>
+- [Secvisogram](https://github.com/BSI-Bund/secvisogram) - BSI-maintained web editor for creating and validating CSAF 2.0 and 2.1 security advisories used for coordinated vulnerability disclosure in the EU. 🇩🇪 `Germany/BSI` `Tool` `[Open Source]` `Apache-2.0`
 
 ## 🪪 Sovereign Identity & Trust (eIDAS)
 
@@ -338,7 +360,8 @@ Gaia-X and dataspace architecture, national cloud qualification schemes (SecNumC
 - [CLIP OS](https://clip-os.org/en/) - Multi-level hardened Linux operating system developed and open-sourced by France's ANSSI, built on Gentoo Hardened for defence-in-depth workstation use. 🇫🇷 `France/ANSSI` `Tool` `[Open Source]` `LGPL-2.1-or-later`
   <br><sub>Development is archived; the published sources and hardening decisions remain a reference for sovereign workstation builds.</sub>
 - [code.europa.eu](https://about.code.europa.eu) - The European Commission-hosted GitLab service provides EU-hosted source control and CI/CD for public-sector open-source projects. 🇪🇺 `EU/European Commission` `Tool` `[EU-Hosted]`
-- [SCS Standards and Compliance Test Suite](https://github.com/SovereignCloudStack/standards) - Machine-readable Sovereign Cloud Stack standards and an automated compliance-check suite used to certify European providers as SCS-compatible IaaS or KaaS. 🇩🇪 `Germany/Sovereign Cloud Stack` `Tool` `[Open Source]` `AGPL-3.0-only`
+- [SCS Standards and Compliance Test Suite](https://github.com/SovereignCloudStack/standards) - Machine-readable Sovereign Cloud Stack standards and an automated compliance-check suite used to certify European providers as SCS-compatible IaaS or KaaS. 🇩🇪 `Germany/Sovereign Cloud Stack` `Tool` `[Open Source]` `CC-BY-SA-4.0 AND AGPL-3.0-only`
+  <br><sub>The standards documents are CC-BY-SA-4.0; the bundled scripts and test cases are AGPL-3.0.</sub>
 - [Sovereign Cloud Stack](https://sovereigncloudstack.org/) - German-originated open-source cloud stack built on OpenStack and Kubernetes with certifiable standards for federated, vendor-neutral sovereign cloud infrastructure in Europe. 🇩🇪 `Germany/Open Source Business Alliance` `Tool` `[Open Source]`
 
 ### Sovereign Infrastructure and Public Code
@@ -351,7 +374,7 @@ Gaia-X and dataspace architecture, national cloud qualification schemes (SecNumC
 
 ## ⚙️ Cyber-Physical Security
 
-NIS2 Annex I and II operational technology: energy and ICS, transport and automotive, maritime and ports, space, and the hardware auditing methods that cut across all of them.
+NIS2 Annex I and II operational technology: energy and ICS, transport and automotive, maritime and ports, space, and health, plus the hardware auditing methods that cut across all of them.
 
 ### Energy and Industrial Control Systems
 
@@ -393,10 +416,15 @@ NIS2 Annex I and II operational technology: energy and ICS, transport and automo
 - [OpenSatRange](https://ceur-ws.org/Vol-3978/regular-s3-04.pdf) - OpenSatRange is a European academic open-source cyber-range design for satellite-system security exercises. 🇪🇺 `Europe/Academia` `Report` ⚠️
   <br><sub>Published as a research paper; no public source repository was located.</sub>
 
+### Health Sector
+
+- [ENISA Cyber Hygiene in the Health Sector](https://www.enisa.europa.eu/publications/cyber-hygiene-in-the-health-sector) - ENISA booklet of practical security steps for hospitals and for smaller providers such as specialist clinics and general practitioners. 🇪🇺 `EU/ENISA` `Guideline`
+- [ENISA Procurement Guidelines for Hospitals and Healthcare Providers](https://www.enisa.europa.eu/publications/procurement-guidelines-for-the-cybersecurity-of-hospitals-and-healthcare-providers) - ENISA guidelines for building cybersecurity requirements into every phase of healthcare procurement, aligned with NIS2, medical device, GDPR and EHDS rules. 🇪🇺 `EU/ENISA` `Guideline`
+
 ### Hardware and Embedded Security Auditing
 
-- [ASCAD](https://github.com/ANSSI-FR/ASCAD) - ANSSI and CEA publish ASCAD datasets, scripts, and models for benchmarking side-channel analysis of cryptographic implementations. 🇫🇷 `France/ANSSI and CEA` `Tool` `[Open Source]`
-  <br><sub>Ships a licence file that GitHub does not map to an SPDX identifier; check the repository for exact terms.</sub>
+- [ASCAD](https://github.com/ANSSI-FR/ASCAD) - ANSSI and CEA publish ASCAD datasets, scripts, and models for benchmarking side-channel analysis of cryptographic implementations. 🇫🇷 `France/ANSSI and CEA` `Tool` `[Open Source]` `BSD-2-Clause`
+  <br><sub>The repository is archived and read-only.</sub>
 - [FAIL*](https://github.com/danceos/fail) - FAIL* is an open-source fault-injection framework originating at TU Dortmund for assessing software-implemented hardware fault tolerance. 🇩🇪 `Germany/TU Dortmund` `Tool` `[Open Source]` `GPL-3.0`
 - [FISSC](https://lazart.gricad-pages.univ-grenoble-alpes.fr/fissc/) - Collection of hardened secure-application implementations from Verimag at Université Grenoble Alpes, used to evaluate robustness against fault-injection attacks. 🇫🇷 `France/Université Grenoble Alpes` `Tool` `[Open Source]`
 - [lascar](https://github.com/Ledger-Donjon/lascar) - Python library from Ledger's Donjon security lab in Paris for running and visualising power and electromagnetic side-channel analysis on embedded devices. 🇫🇷 `France/Ledger Donjon` `Tool` `[Open Source]` `LGPL-3.0`
@@ -432,9 +460,10 @@ The EU 5G Security Toolbox, EECC security obligations, Open RAN and 6G research 
 - [INSPIRE-5Gplus](https://cordis.europa.eu/project/id/871808) - EU Horizon 2020 project that built automated security and trust management for 5G and beyond networks, with its deliverables published through CORDIS. 🇪🇺 `EU/Horizon 2020` `Framework`
 - [O-RAN ALLIANCE Security Work Group](https://www.o-ran.org/blog/the-o-ran-alliance-security-work-group-continues-defining-o-ran-security-solutions) - Overview of the threat modelling, requirements, protocol and testing specifications produced by WG11 of the German-registered O-RAN ALLIANCE for Open RAN interfaces. 🇩🇪 `Germany/O-RAN ALLIANCE` `Guideline` ⚠️
   <br><sub>The alliance is globally scoped but incorporated as a German association; this page summarises the WG11 work, and the specifications themselves are published on the O-RAN website.</sub>
+- [OCUDU (formerly srsRAN Project)](https://gitlab.com/ocudu/ocudu) - Open-source O-RAN 5G CU and DU software originally developed by Software Radio Systems in Ireland as srsRAN Project, used in European Open RAN research testbeds. 🇮🇪 `Ireland/Software Radio Systems` `Tool` `[Open Source]` `BSD-3-Clause-Open-MPI`
+  <br><sub>The srsRAN Project repository is archived; development moved here in December 2025, under Linux Foundation governance and a BSD licence instead of AGPL-3.0.</sub>
 - [OpenAirInterface](https://openairinterface.eurecom.fr/) - Open-source 4G and 5G RAN and core network stack originated at EURECOM in France, used as the reference implementation in European Open RAN and 6G security research. 🇫🇷 `France/EURECOM` `Tool` `[Open Source]`
 - [ROBUST-6G](https://robust-6g.eu/) - Project funded by the EU Smart Networks and Services Joint Undertaking building an AI-driven zero-touch security service platform for 6G networks. 🇪🇺 `EU/SNS JU` `Framework`
-- [srsRAN Project](https://github.com/srsran/srsRAN_Project) - O-RAN-compliant 5G CU and DU software from Software Radio Systems in Ireland, widely used in European Open RAN research testbeds. 🇮🇪 `Ireland/Software Radio Systems` `Tool` `[Open Source]` `AGPL-3.0-only`
 
 ### Fixed and Submarine Cable Infrastructure Security
 
@@ -465,6 +494,8 @@ European cryptographic recommendations (BSI TR-02102, ANSSI, SOG-IS), the EUCC c
 - [PQC Coordinated Implementation Roadmap](https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography) - First deliverable of the NIS Cooperation Group's post-quantum work stream, setting milestones from 2026 to 2035 for Member States to migrate critical infrastructure. 🇪🇺 `EU/NIS Cooperation Group` `Framework`
 - [PQCRYPTO](https://pqcrypto.eu.org/) - EU Horizon 2020 project coordinated by TU Eindhoven that designed and benchmarked the post-quantum public-key systems underpinning much of the European PQC tooling ecosystem. 🇳🇱 `Netherlands/TU Eindhoven` `Framework`
 - [Recommendation (EU) 2024/1101 on Post-Quantum Cryptography](https://digital-strategy.ec.europa.eu/en/library/recommendation-coordinated-implementation-roadmap-transition-post-quantum-cryptography) - European Commission recommendation calling on Member States to adopt a coordinated roadmap for moving public administration and critical infrastructure to post-quantum cryptography. 🇪🇺 `EU/European Commission` `Guideline`
+- [The PQC Migration Handbook](https://ir.cwi.nl/pub/34604) - Handbook from the Dutch AIVD, CWI and TNO with guidelines for organisations migrating to post-quantum cryptography. 🇳🇱 `Netherlands/AIVD, CWI and TNO` `Guideline`
+  <br><sub>Revised and extended second edition, December 2024.</sub>
 
 ### European Cryptographic Recommendations
 
@@ -476,13 +507,15 @@ European cryptographic recommendations (BSI TR-02102, ANSSI, SOG-IS), the EUCC c
 
 ### Common Criteria and EUCC Certification
 
+- [EU Cybersecurity Certificates Database](https://certification.enisa.europa.eu/certificates_en) - ENISA registry of certificates issued under EUCC, with certification reports and filters for assurance level, certification body, ITSEF, product type and validity. 🇪🇺 `EU/ENISA` `Dataset`
 - [EUCC Agreed Cryptographic Mechanisms](https://certification.enisa.europa.eu/document/download/f4657490-9757-4a97-8deb-fd4d6a1358ee_en?filename=EUCC_guidelines_Agreed+Cryptographic+Mechanisms+v2.pdf) - ENISA EUCC scheme document defining the cryptographic mechanisms accepted by all national certification authorities for EU Common Criteria certification. 🇪🇺 `EU/ENISA` `Standard`
 - [EUCC State-of-the-Art Documents](https://certification.enisa.europa.eu/publications/eucc-state-art-documents_en) - ENISA collection of technical documents harmonising EUCC evaluation methods for smart cards, integrated circuits and hardware security devices across the EU. 🇪🇺 `EU/ENISA` `Standard`
 
 ### Open-Source Cryptographic Implementations
 
 - [CrypTool](https://www.cryptool.org/en/) - Open-source e-learning platform for cryptography and cryptanalysis hosted by the Research Institute CODE at the Bundeswehr University Munich. 🇩🇪 `Germany/Universität der Bundeswehr München` `Tool` `[Open Source]`
-- [CRYSTALS](https://pq-crystals.org/) - Reference implementations of the Kyber KEM and Dilithium signature scheme from a largely European team spanning CWI, ENS Lyon, Radboud University, Ruhr University Bochum and IBM Research Zurich. 🇳🇱 `Netherlands/Radboud University` `Tool` `[Open Source]`
+- [CRYSTALS](https://pq-crystals.org/) - Reference implementations of the Kyber KEM and Dilithium signature scheme from a largely European team spanning CWI, ENS Lyon, Radboud University, Ruhr University Bochum and IBM Research Zurich. 🇳🇱 `Netherlands/Radboud University` `Tool` `[Open Source]` `CC0-1.0 OR Apache-2.0` ([source](https://github.com/pq-crystals/kyber))
+  <br><sub>Licence shown is for the Kyber repository; Dilithium is published separately and also offers GPL-2.0.</sub>
 - [eBACS](https://bench.cr.yp.to/results-sign.html) - Benchmarking site originating in the EU ECRYPT and VAMPIRE projects and run from TU Eindhoven, comparing public-key and post-quantum signature implementations. 🇳🇱 `Netherlands/TU Eindhoven` `Tool` `[Open Source]`
 - [FALCON](https://falcon-sign.info/) - Post-quantum signature scheme with a reference implementation from a design team including French researchers, selected for standardisation and tracked in EU migration guidance. 🇫🇷 `France/Multi-institution` `Tool` `[Open Source]` ⚠️
   <br><sub>Institutional affiliations are not listed on the project page; European involvement is established through the designer list.</sub>
@@ -498,12 +531,11 @@ Platforms, sandboxes, vulnerability sources and advisory feeds run by European C
 ### Sharing Platforms and Standards
 
 - [CERT-EU Cyber Threat Intelligence Framework](https://www.cert.europa.eu/publications/threat-intelligence/cyber-threat-intelligence-framework/) - CERT-EU defines a structured threat-intelligence process for EU institutions and peer CSIRTs. 🇪🇺 `EU/CERT-EU` `Framework`
-- [D4 Project](https://www.d4-project.org/) - Distributed sensor network operated by CIRCL Luxembourg for monitoring denial-of-service and other malicious internet activity, feeding EU threat intelligence sharing. 🇱🇺 `Luxembourg/CIRCL` `Tool` `[Open Source]`
+- [D4 Project](https://www.d4-project.org/) - Distributed sensor network operated by CIRCL Luxembourg for monitoring denial-of-service and other malicious internet activity, feeding EU threat intelligence sharing. 🇱🇺 `Luxembourg/CIRCL` `Tool` `[Open Source]` `AGPL-3.0` ([source](https://github.com/D4-project/d4-core))
 - [IntelMQ](https://github.com/certtools/intelmq) - Message-queue-based system maintained by CERT.at for CSIRTs across Europe to collect, normalise and process security event feeds at scale. 🇦🇹 `Austria/CERT.at` `Tool` `[Open Source]` `AGPL-3.0-only`
 - [MISP](https://www.misp-project.org/) - Open-source platform developed with support from CIRCL, Luxembourg's national CSIRT, for collecting, storing and sharing structured threat intelligence across the EU CSIRTs Network. 🇱🇺 `Luxembourg/CIRCL` `Tool` `[Open Source]` `AGPL-3.0-only`
 - [MISP Standard](https://www.misp-standard.org/) - Open specification for exchanging structured threat intelligence, maintained by the CIRCL-led MISP Project and used by EU CSIRTs and CERT-EU. 🇱🇺 `Luxembourg/CIRCL` `Standard`
-- [MISP Taxonomies](https://github.com/MISP/misp-taxonomies) - Repository of classification taxonomies used across the EU CSIRT community to tag and classify threat intelligence in MISP, maintained by the CIRCL-led MISP Project. 🇱🇺 `Luxembourg/CIRCL` `Standard` `[Open Source]`
-  <br><sub>Ships a licence file that GitHub does not map to an SPDX identifier; check the repository for exact terms.</sub>
+- [MISP Taxonomies](https://github.com/MISP/misp-taxonomies) - Repository of classification taxonomies used across the EU CSIRT community to tag and classify threat intelligence in MISP, maintained by the CIRCL-led MISP Project. 🇱🇺 `Luxembourg/CIRCL` `Standard` `[Open Source]` `CC0-1.0 OR BSD-2-Clause`
 - [n6](https://github.com/CERT-Polska/n6) - System from CERT Polska with a REST API and web portal for collecting, managing and distributing large-scale security incident and threat data to constituents. 🇵🇱 `Poland/CERT Polska` `Tool` `[Open Source]` `AGPL-3.0`
 
 ### Malware Analysis and Sandboxes
@@ -511,11 +543,10 @@ Platforms, sandboxes, vulnerability sources and advisory feeds run by European C
 - [DRAKVUF Sandbox](https://github.com/CERT-Polska/drakvuf-sandbox) - Agentless black-box malware analysis sandbox from CERT Polska built on the DRAKVUF hypervisor-based introspection engine. 🇵🇱 `Poland/CERT Polska` `Tool` `[Open Source]`
   <br><sub>Ships a licence file that GitHub does not map to an SPDX identifier; check the repository for exact terms.</sub>
 - [Karton](https://github.com/CERT-Polska/karton) - Distributed task-pipeline framework from CERT Polska used to chain malware analysis backends such as DRAKVUF Sandbox and MWDB Core. 🇵🇱 `Poland/CERT Polska` `Tool` `[Open Source]` `BSD-3-Clause`
-- [Lookyloo](https://github.com/Lookyloo/lookyloo) - Web capture tool from CIRCL Luxembourg that records and visually maps the domains and redirects a page contacts, used for phishing and malicious-site analysis. 🇱🇺 `Luxembourg/CIRCL` `Tool` `[Open Source]`
-  <br><sub>Ships a licence file that GitHub does not map to an SPDX identifier; check the repository for exact terms.</sub>
+- [Lookyloo](https://github.com/Lookyloo/lookyloo) - Web capture tool from CIRCL Luxembourg that records and visually maps the domains and redirects a page contacts, used for phishing and malicious-site analysis. 🇱🇺 `Luxembourg/CIRCL` `Tool` `[Open Source]` `BSD-3-Clause`
 - [malduck](https://github.com/CERT-Polska/malduck) - Python library from CERT Polska providing cryptography, decompression and memory-model helpers for building malware configuration extractors. 🇵🇱 `Poland/CERT Polska` `Tool` `[Open Source]` `GPL-3.0`
-- [MWDB Core](https://github.com/CERT-Polska/mwdb-core) - Malware sample and configuration repository from CERT Polska with a REST API for storing, tracking and sharing analysis artefacts between CSIRTs. 🇵🇱 `Poland/CERT Polska` `Tool` `[Open Source]`
-  <br><sub>Ships a licence file that GitHub does not map to an SPDX identifier; check the repository for exact terms.</sub>
+- [MWDB Core](https://github.com/CERT-Polska/mwdb-core) - Malware sample and configuration repository from CERT Polska with a REST API for storing, tracking and sharing analysis artefacts between CSIRTs. 🇵🇱 `Poland/CERT Polska` `Tool` `[Open Source]` `AGPL-3.0-or-later`
+  <br><sub>The licence file adds a special exception to the AGPL terms.</sub>
 - [Pandora](https://github.com/pandora-analysis/pandora) - Analysis framework from CIRCL Luxembourg that inspects submitted files with multiple integrated tools to determine whether they are suspicious or malicious. 🇱🇺 `Luxembourg/CIRCL` `Tool` `[Open Source]` `AGPL-3.0`
 
 ### Vulnerability Intelligence
@@ -527,11 +558,16 @@ Platforms, sandboxes, vulnerability sources and advisory feeds run by European C
 
 ### Advisory Feeds and Reports
 
+- [CERT Polska Feed](https://cert.pl/en/rss.xml) - English RSS feed of CERT Polska posts, including vulnerability disclosures it coordinates as the Polish national CSIRT. 🇵🇱 `Poland/CERT Polska` `Feed`
+- [CERT-Bund CSAF Advisories](https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json) - CSAF provider metadata for the advisory feeds of Germany's BSI, the entry point for automated retrieval of its machine-readable security advisories. 🇩🇪 `Germany/BSI` `Feed`
 - [CERT-EU Security Advisories](https://cert.europa.eu/publications/security-advisories/2026) - CERT-EU publishes actionable security advisories for EU institutions and the wider European CSIRT community. 🇪🇺 `EU/CERT-EU` `Feed`
-- [CERT-FR Security Advisories](https://www.cert.ssi.gouv.fr/avis/) - Continuously updated advisory feed published by CERT-FR, the operational arm of France's national cybersecurity agency ANSSI. 🇫🇷 `France/CERT-FR` `Feed`
+- [CERT-FR Security Advisories](https://cert.cyber.gouv.fr/avis/) - Continuously updated advisory feed published by CERT-FR, the operational arm of France's national cybersecurity agency ANSSI. 🇫🇷 `France/CERT-FR` `Feed`
+- [CERT.at Feed](https://www.cert.at/cert-at.de.all.rss_2.0.xml) - Combined RSS feed of the German-language publications of CERT.at, the Austrian national CERT, including its daily reports. 🇦🇹 `Austria/CERT.at` `Feed`
+- [CSIRT Italia Feed](https://www.acn.gov.it/portale/feedrss/-/journal/rss/20119/723192) - RSS feed of vulnerability alerts from CSIRT Italia, the national CSIRT within Italy's National Cybersecurity Agency. 🇮🇹 `Italy/ACN` `Feed`
 - [ENISA NIS360](https://www.enisa.europa.eu/enisa-nis360-2026) - Annual ENISA report assessing the cybersecurity maturity and criticality of the sectors of high criticality listed in Annex I of the NIS2 Directive. 🇪🇺 `EU/ENISA` `Report`
 - [ENISA Threat Landscape](https://www.enisa.europa.eu/publications/enisa-threat-landscape-2025) - ENISA's annual analysis of cybersecurity incidents observed across the EU, summarising the prime threats and trends for the reporting period. 🇪🇺 `EU/ENISA` `Report`
 - [EU-CyCLONe](https://www.enisa.europa.eu/topics/eu-incident-response-and-cyber-crisis-management/eu-cyclone) - The EU Cyber Crisis Liaison Organisation Network formalised by NIS2 Article 16, through which ENISA supports Member State crisis authorities with shared situational awareness. 🇪🇺 `EU/ENISA` `Framework`
+- [INCIBE-CERT Advisory Feed](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed) - RSS feed of vulnerability advisories from INCIBE-CERT, run by Spain's National Cybersecurity Institute. 🇪🇸 `Spain/INCIBE` `Feed`
 - [NCSC-NL Security Advisories CSAF Feed](https://advisories.ncsc.nl/) - NCSC-NL publishes machine-readable CSAF security advisories. 🇳🇱 `Netherlands/NCSC-NL` `Feed`
 
 ### Incident Response and Forensics
@@ -569,7 +605,7 @@ Open-source range and CTF infrastructure from European universities, the Europea
 
 ### Skills and Competency Frameworks
 
-- [CyberHEAD](https://tools.enisa.europa.eu/topics/education/cyberhead) - ENISA-maintained database of cybersecurity higher-education programmes offered by academic institutions across EU and EFTA countries. 🇪🇺 `EU/ENISA` `Tool` `[EU-Hosted]` ⚠️
+- [CyberHEAD](https://www.enisa.europa.eu/tools/cyberhead-cybersecurity-higher-education-database) - ENISA-maintained database of cybersecurity higher-education programmes offered by academic institutions across EU and EFTA countries. 🇪🇺 `EU/ENISA` `Tool` `[EU-Hosted]`
 - [ECSF Role Profiles](https://www.enisa.europa.eu/publications/european-cybersecurity-skills-framework-role-profiles) - ENISA specifies twelve cybersecurity role profiles and associated competencies for the EU labour market. 🇪🇺 `EU/ENISA` `Framework`
 - [ECSF User Manual](https://www.enisa.europa.eu/publications/european-cybersecurity-skills-framework-ecsf) - The ENISA user manual provides implementation guidance for applying ECSF in organisations and education. 🇪🇺 `EU/ENISA` `Guideline`
 - [European Cybersecurity Skills Academy](https://digital-skills-jobs.europa.eu/en/cyber-skills-academy-knowledge-and-training) - European Commission initiative consolidating cybersecurity training, national academies and skills-framework guidance across Member States to close the workforce gap. 🇪🇺 `EU/European Commission` `Framework`
@@ -595,10 +631,28 @@ One section per national authority, listing its flagship standards, frameworks a
 
 - [Österreichisches Informationssicherheitshandbuch](https://www.onlinesicherheit.gv.at/Services/Publikationen/Sicherheitshandbuecher/Oesterreichisches-Informationssicherheitshandbuch-BKA-A-SIT.html) - Austria's national information security handbook, published jointly by A-SIT and the Federal Chancellery, supporting ISMS implementation in government and industry. 🇦🇹 `Austria/A-SIT` `Guideline`
 
-### Denmark/CFCS
+### Croatia/ZSIS
 
-- [Cyberforsvar der virker](https://samsik.dk/cyb-publikationer/cyberforsvar-der-virker/) - Denmark's basic cyber-defence guide from the Centre for Cyber Security, setting out six steps to build organisational cyber resilience. 🇩🇰 `Denmark/CFCS` `Guideline`
-  <br><sub>Hosting moved from CFCS to Styrelsen for Samfundssikkerhed following the Danish agency reorganisation.</sub>
+- [Smjernice za provedbu samoprocjene kibernetičke sigurnosti](https://www.zsis.hr/UserDocsImages/Samoprocjena/Smjernice%20za%20provedbu%20samoprocjene%20kiberneti%C4%8Dke%20sigurnosti.pdf) - Croatia's guidelines for the cybersecurity self-assessment of important entities, setting out how to score risk-management measures and maturity trends. 🇭🇷 `Croatia/ZSIS` `Guideline`
+  <br><sub>Version 1.0, issued under Article 57 of the Cybersecurity Regulation (NN 135/2024), with a calculator and evaluation framework as annexes.</sub>
+
+### Cyprus/DSA
+
+- [Synoptic Guide to the NIS2 Directive](https://dsa.cy/images/pdf-upload/nis2-guide.pdf) - Summary guide from Cyprus's Digital Security Authority to NIS2 scope, incident notification, risk-management measures, supervision and management liability. 🇨🇾 `Cyprus/DSA` `Guideline`
+  <br><sub>Published in 2024 in Greek, adapted with permission from the Irish NCSC reference guide.</sub>
+
+### Czechia/NÚKIB
+
+- [Kybernetická bezpečnost obcí](https://portal.nukib.gov.cz/storage/uploads/2026/01/05/podpurny-material-obce_v1-1_uid_695bc95eab8c0.pdf) - Czech guidance explaining how municipalities meet the national cybersecurity act and introduce the required security measures. 🇨🇿 `Czechia/NÚKIB` `Guideline`
+  <br><sub>Version 1.1, 5 January 2026; covers Act No. 264/2025 and Decree No. 410/2025.</sub>
+- [Průvodce řízením aktiv a rizik](https://portal.nukib.gov.cz/storage/uploads/2026/10/07/pruvodce-rizenim-aktiv-a-rizik-dle-vyhlasky_uid_6ac61aad4f322.pdf) - Czech guide to asset and risk management for regulated service providers in the higher-obligations regime of the national law implementing NIS2. 🇨🇿 `Czechia/NÚKIB` `Guideline`
+  <br><sub>Version 1.0, 1 October 2026; follows Decree No. 409/2025.</sub>
+
+### Denmark/SAMSIK
+
+- [Cyberforsvar der virker](https://samsik.dk/cyb-publikationer/cyberforsvar-der-virker/) - Denmark's basic cyber-defence guide from the Centre for Cyber Security, setting out six steps to build organisational cyber resilience. 🇩🇰 `Denmark/SAMSIK` `Guideline`
+  <br><sub>Written by the Centre for Cyber Security (CFCS), now published by Styrelsen for Samfundssikkerhed (SAMSIK) following the Danish agency reorganisation.</sub>
+- [NIS 2-vejledninger](https://samsik.dk/nis2/nis-2-vejledninger/) - Denmark's cross-sector guides to the national NIS2 act, covering scope, management duties and implementation of the security measures. 🇩🇰 `Denmark/SAMSIK` `Guideline`
 
 ### EU/CERT-EU
 
@@ -615,7 +669,7 @@ One section per national authority, listing its flagship standards, frameworks a
 ### Finland/NCSC-FI
 
 - [Cybermeter](https://www.kyberturvallisuuskeskus.fi/files/media/file/Kybermittari_Cybermeter_User_Guide_V1.pdf) - NCSC-FI's Cybermeter provides a national framework for assessing organisational cybersecurity maturity. 🇫🇮 `Finland/NCSC-FI` `Framework`
-- [Katakri](https://www.kyberturvallisuuskeskus.fi/en/our-activities/ncsa) - Finland's national security auditing criteria and accreditation tool, published by Traficom's NCSA-FI for assessing organisational information security. 🇫🇮 `Finland/NCSC-FI` `Certification Scheme`
+- [Katakri](https://www.kyberturvallisuuskeskus.fi/en/assessments-and-approvals/ncsa) - Finland's national security auditing criteria and accreditation tool, published by Traficom's NCSA-FI for assessing organisational information security. 🇫🇮 `Finland/NCSC-FI` `Certification Scheme`
 
 ### France/ANSSI
 
@@ -628,12 +682,14 @@ One section per national authority, listing its flagship standards, frameworks a
 ### Germany/BSI
 
 - [BSI C5:2020](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/C5_AktuelleVersion/C5_AktuelleVersion_node.html) - BSI C5:2020 defines cloud security criteria and audit requirements used in Germany. 🇩🇪 `Germany/BSI` `Standard`
+  <br><sub>Superseded by C5:2026, published in April 2026 and binding for assessment periods from 1 June 2027; earlier adoption is permitted.</sub>
 - [BSI IT-Grundschutz](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/it-grundschutz.html) - BSI IT-Grundschutz provides a modular information-security management framework for German organisations. 🇩🇪 `Germany/BSI` `Framework`
 - [IT-Grundschutz-Kompendium](https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/IT-Grundschutz-Kompendium/it-grundschutz-kompendium_node.html) - BSI's modular baseline-protection catalogue organising security building blocks with threats and requirements for systematic ISMS implementation in Germany. 🇩🇪 `Germany/BSI` `Standard`
 
 ### Greece/NCSA
 
-- [Greek National Cybersecurity Authority](https://cyber.gov.gr/en/) - Greece's national cybersecurity authority, responsible for NIS2 regulatory oversight, incident coordination and requirements for essential and important entities. 🇬🇷 `Greece/NCSA` `Organisation` ⚠️
+- [Greek National Cybersecurity Authority](https://cyber.gov.gr/) - Greece's national cybersecurity authority, responsible for NIS2 regulatory oversight, incident coordination and requirements for essential and important entities. 🇬🇷 `Greece/NCSA` `Organisation` ⚠️
+- [National Cybersecurity Requirements Framework](https://cyber.gov.gr/thespisi-ethnikoy-plaisioy-apaitiseon-kyvernoasfaleias-gia-vasikes-kai-simantikes-ontotites/) - Greece's framework of cybersecurity requirements that essential and important entities must apply under the national NIS2 law. 🇬🇷 `Greece/NCSA` `Framework`
 
 ### Hungary/NKI
 
@@ -648,6 +704,8 @@ One section per national authority, listing its flagship standards, frameworks a
 ### Italy/ACN
 
 - [Framework Nazionale per la Cybersecurity e la Data Protection](https://www.cybersecurityframework.it/) - Italy's national cybersecurity and data-protection framework from CIS-Sapienza and CINI with support from the National Cybersecurity Agency, mapping controls for Italian entities. 🇮🇹 `Italy/ACN` `Framework`
+- [Linee guida NIS: gestione degli incidenti](https://www.acn.gov.it/portale/documents/d/guest/definizione-del-processo-di-gestione-degli-incidenti-di-sicurezza-informatica) - Italian guidelines for defining a security incident management process consistent with the baseline specifications of the national NIS2 decree. 🇮🇹 `Italy/ACN` `Guideline`
+- [Linee guida NIS: specifiche di base](https://www.acn.gov.it/portale/documents/d/guest/guida-alla-lettura-specifiche-di-base) - Italian reading guide to the baseline security measures and significant-incident criteria that entities must meet under the national NIS2 decree. 🇮🇹 `Italy/ACN` `Guideline`
 
 ### Latvia/CERT.LV
 
@@ -679,13 +737,35 @@ One section per national authority, listing its flagship standards, frameworks a
 - [MWDB Service](https://mwdb.cert.pl/) - Hosted malware sample and threat-intelligence repository run by CERT Polska for vetted researchers and CSIRTs in the EU. 🇵🇱 `Poland/CERT Polska` `Feed` `[EU-Hosted]` ⚠️
   <br><sub>Access is granted on request; the underlying software is listed separately as MWDB Core.</sub>
 
+### Portugal/CNCS
+
+- [Regulamento do Regime Jurídico da Cibersegurança](https://files.diariodarepublica.pt/2s/2026/06/118000000/0003200120.pdf) - Portugal's implementing regulation for its NIS2 law, setting minimum measures and conformity levels and annexing the national reference framework (QNRCS). 🇵🇹 `Portugal/CNCS` `Framework`
+  <br><sub>Regulation No. 756/2026 of 22 June 2026. Listed as legal text because it carries the technical framework itself, in Annex I.</sub>
+
+### Slovakia/NBÚ
+
+- [Metodika analýzy rizík kybernetickej bezpečnosti](https://www.nbu.gov.sk/data/att/3446.pdf) - Slovakia's cybersecurity risk analysis methodology, covering assets, threats, vulnerabilities and qualitative and semi-quantitative assessment. 🇸🇰 `Slovakia/NBÚ` `Guideline`
+  <br><sub>Version 2.0, in force from 1 September 2025; supports Act No. 69/2018 on cybersecurity.</sub>
+
+### Slovenia/URSIV
+
+- [Priročnik kibernetske varnosti](https://www.gov.si/assets/vladne-sluzbe/URSIV/Datoteke/Prirocnik-kibernetske-varnosti.pdf) - Slovenia's cybersecurity handbook for obligated entities and other organisations, covering security documentation, incident response and crisis communication. 🇸🇮 `Slovenia/URSIV` `Guideline`
+  <br><sub>Second edition, December 2025, aligned with the national NIS2 law (ZInfV-1).</sub>
+- [ZInfV-1 Obligations and Support](https://www.gov.si/teme/obveznosti-in-podpora-zavezancem-po-zakonu-o-informacijski-varnosti-zinfv-1/) - Slovenian government page collecting instructions and materials for organisations with duties under the national information security act. 🇸🇮 `Slovenia/URSIV` `Guideline`
+
 ### Spain/CCN
 
 - [CCN-STIC Guides](https://www.ccn.cni.es/en/menu-guides-ccn-stic-en) - Series of security standards, instructions and guides published by Spain's Centro Criptológico Nacional for public administration and strategic organisations. 🇪🇸 `Spain/CCN` `Guideline`
 
-### Sweden/MSB
+### Sweden/MCF
 
-- [MSB Metodstöd för informationssäkerhet](https://metodstod-informationssakerhet.msb.se/) - Sweden's official methodology support site for systematic information security work, based on the ISO/IEC 27000 series and published by MSB. 🇸🇪 `Sweden/MSB` `Guideline`
+- [MCFFS 2026:11 Security Measures and Management Training](https://www.mcf.se/contentassets/5bf554ffb4404abc99467124edead886/mcffs-2026-11.pdf) - Sweden's regulations and general advice on security measures and management training for essential and important entities under the Cybersecurity Act. 🇸🇪 `Sweden/MCF` `Guideline`
+  <br><sub>Decided 15 June 2026 by Myndigheten för civilt försvar, formerly MSB. Listed as legal text because it carries the technical requirements.</sub>
+
+### Sweden/NCSC-SE
+
+- [Metodstöd för informationssäkerhetsarbete](https://www.ncsc.se/sv/radgivning-och-stod/arbeta-systematiskt-med-informationssakerhet-och-cybersakerhet/metodstod-for-informationssakerhetsarbete/) - Sweden's official method support for systematic information security work, with guidance, tools and templates based on the ISO/IEC 27000 series. 🇸🇪 `Sweden/NCSC-SE` `Guideline`
+  <br><sub>Created by MSB; moved to the National Cyber Security Centre at FRA on 1 July 2026 with the rest of the agency's cyber work.</sub>
 
 ### Switzerland/NCSC-CH
 
@@ -701,62 +781,66 @@ One section per national authority, listing its flagship standards, frameworks a
 
 ## Coverage
 
-282 verified entries spanning 25 countries and EU bodies, 83 of them open-source tooling. The uneven distribution is real: some sectors have a mature European toolchain, others have a regulation and not much else yet.
+315 verified entries spanning 29 countries and EU bodies, 83 of them open-source tooling. The uneven distribution is real: some sectors have a mature European toolchain, others have a regulation and not much else yet.
 
 | Category | Entries |
 | --- | ---: |
-| Governance, Risk & Policy Mapping | 16 |
-| Financial Sector Resilience (DORA) | 22 |
-| Software Supply Chain & Product Security (CRA) | 20 |
+| Governance, Risk & Policy Mapping | 21 |
+| Financial Sector Resilience (DORA) | 23 |
+| Software Supply Chain & Product Security (CRA) | 25 |
 | Sovereign Identity & Trust (eIDAS) | 26 |
 | Sovereign Cloud & DevSecOps | 25 |
-| Cyber-Physical Security | 36 |
+| Cyber-Physical Security | 38 |
 | Telecom, 5G & Network Infrastructure Security | 28 |
-| Cryptography, Certification & Post-Quantum Readiness | 19 |
-| Threat Intelligence | 29 |
+| Cryptography, Certification & Post-Quantum Readiness | 21 |
+| Threat Intelligence | 34 |
 | Training & Cyber Ranges | 28 |
-| National Cybersecurity Authorities & Standards | 33 |
+| National Cybersecurity Authorities & Standards | 46 |
 
 | Country or body | Entries |
 | --- | ---: |
-| 🇪🇺 EU | 130 |
-| 🇩🇪 Germany | 33 |
+| 🇪🇺 EU | 142 |
+| 🇩🇪 Germany | 34 |
 | 🇫🇷 France | 28 |
-| 🇱🇺 Luxembourg | 16 |
-| 🇳🇱 Netherlands | 13 |
-| 🇵🇱 Poland | 9 |
-| 🇮🇹 Italy | 8 |
-| 🇮🇪 Ireland | 7 |
-| 🇪🇸 Spain | 5 |
+| 🇱🇺 Luxembourg | 17 |
+| 🇳🇱 Netherlands | 14 |
+| 🇮🇹 Italy | 11 |
+| 🇵🇱 Poland | 10 |
+| 🇮🇪 Ireland | 8 |
+| 🇪🇸 Spain | 6 |
+| 🇨🇿 Czechia | 6 |
 | 🇧🇪 Belgium | 5 |
-| 🇨🇿 Czechia | 4 |
-| 🇦🇹 Austria | 3 |
+| 🇦🇹 Austria | 4 |
 | 🇪🇪 Estonia | 3 |
+| 🇩🇰 Denmark | 3 |
 | 🇨🇭 Switzerland | 2 |
 | 🇪🇺 International | 2 |
+| 🇵🇹 Portugal | 2 |
 | 🇪🇺 Europe | 2 |
-| 🇩🇰 Denmark | 2 |
 | 🇫🇮 Finland | 2 |
+| 🇬🇷 Greece | 2 |
+| 🇸🇪 Sweden | 2 |
 | 🇬🇧 United Kingdom | 2 |
-| 🇵🇹 Portugal | 1 |
-| 🇬🇷 Greece | 1 |
+| 🇸🇮 Slovenia | 2 |
 | 🇭🇺 Hungary | 1 |
 | 🇱🇻 Latvia | 1 |
 | 🇳🇴 Norway | 1 |
-| 🇸🇪 Sweden | 1 |
+| 🇭🇷 Croatia | 1 |
+| 🇨🇾 Cyprus | 1 |
+| 🇸🇰 Slovakia | 1 |
 
 | Resource type | Entries |
 | --- | ---: |
 | Tool | 93 |
-| Guideline | 60 |
-| Framework | 47 |
+| Guideline | 83 |
+| Framework | 50 |
 | Standard | 36 |
-| Report | 13 |
+| Report | 14 |
+| Feed | 12 |
 | Certification Scheme | 9 |
 | Organisation | 8 |
 | Training | 8 |
-| Feed | 7 |
-| Dataset | 1 |
+| Dataset | 2 |
 
 ## Contributing
 

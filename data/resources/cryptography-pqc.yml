@@ -121,7 +121,11 @@ entries:
   country_or_body: Netherlands/Radboud University
   hosting_note: '[Open Source]'
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
+  repo: https://github.com/pq-crystals/kyber
+  license: CC0-1.0 OR Apache-2.0
+  notes: Licence shown is for the Kyber repository; Dilithium is published separately and also offers
+    GPL-2.0.
 - name: eBACS
   url: https://bench.cr.yp.to/results-sign.html
   description: Benchmarking site originating in the EU ECRYPT and VAMPIRE projects and run from TU Eindhoven,
@@ -262,3 +266,31 @@ entries:
   country_or_body: EU/European Commission
   confidence: high
   last_verified: '2026-09-16'
+- name: EU Cybersecurity Certificates Database
+  url: https://certification.enisa.europa.eu/certificates_en
+  description: ENISA registry of certificates issued under EUCC, with certification reports and filters
+    for assurance level, certification body, ITSEF, product type and validity.
+  subcategory: Common Criteria and EUCC Certification
+  tags:
+  - eucc
+  - certificates
+  - registry
+  - enisa
+  entry_type: Dataset
+  country_or_body: EU/ENISA
+  confidence: high
+  last_verified: '2026-12-22'
+- name: The PQC Migration Handbook
+  url: https://ir.cwi.nl/pub/34604
+  description: Handbook from the Dutch AIVD, CWI and TNO with guidelines for organisations migrating to
+    post-quantum cryptography.
+  subcategory: Post-Quantum Transition Policy
+  tags:
+  - pqc
+  - migration
+  - handbook
+  entry_type: Guideline
+  country_or_body: Netherlands/AIVD, CWI and TNO
+  notes: Revised and extended second edition, December 2024.
+  confidence: high
+  last_verified: '2026-12-22'

@@ -19,15 +19,16 @@ entries:
   url: https://samsik.dk/cyb-publikationer/cyberforsvar-der-virker/
   description: Denmark's basic cyber-defence guide from the Centre for Cyber Security, setting out six
     steps to build organisational cyber resilience.
-  subcategory: Denmark/CFCS
+  subcategory: Denmark/SAMSIK
   tags:
   - baseline
   - danish-language
   entry_type: Guideline
-  country_or_body: Denmark/CFCS
-  notes: Hosting moved from CFCS to Styrelsen for Samfundssikkerhed following the Danish agency reorganisation.
+  country_or_body: Denmark/SAMSIK
+  notes: Written by the Centre for Cyber Security (CFCS), now published by Styrelsen for Samfundssikkerhed
+    (SAMSIK) following the Danish agency reorganisation.
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
 - name: CERT-EU
   url: https://cert.europa.eu/
   description: The Computer Emergency Response Team for the EU institutions, bodies and agencies, serving
@@ -81,7 +82,7 @@ entries:
   confidence: high
   last_verified: '2026-09-16'
 - name: Katakri
-  url: https://www.kyberturvallisuuskeskus.fi/en/our-activities/ncsa
+  url: https://www.kyberturvallisuuskeskus.fi/en/assessments-and-approvals/ncsa
   description: Finland's national security auditing criteria and accreditation tool, published by Traficom's
     NCSA-FI for assessing organisational information security.
   subcategory: Finland/NCSC-FI
@@ -92,7 +93,7 @@ entries:
   entry_type: Certification Scheme
   country_or_body: Finland/NCSC-FI
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
 - name: ANSSI General Security Framework (RGS)
   url: https://cyber.gouv.fr/reglementation/reglementation-identite-confiance-numerique/securite-echanges-voie-electronique/referentiel-general-de-securite/documents-referentiel-general-de-securite/
   description: The RGS defines security requirements for electronic exchanges with French public authorities.
@@ -158,6 +159,8 @@ entries:
   country_or_body: Germany/BSI
   confidence: high
   last_verified: '2026-09-16'
+  notes: Superseded by C5:2026, published in April 2026 and binding for assessment periods from 1 June
+    2027; earlier adoption is permitted.
 - name: BSI IT-Grundschutz
   url: https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/it-grundschutz.html
   description: BSI IT-Grundschutz provides a modular information-security management framework for German
@@ -185,7 +188,7 @@ entries:
   confidence: high
   last_verified: '2026-09-16'
 - name: Greek National Cybersecurity Authority
-  url: https://cyber.gov.gr/en/
+  url: https://cyber.gov.gr/
   description: Greece's national cybersecurity authority, responsible for NIS2 regulatory oversight, incident
     coordination and requirements for essential and important entities.
   subcategory: Greece/NCSA
@@ -196,7 +199,7 @@ entries:
   entry_type: Organisation
   country_or_body: Greece/NCSA
   confidence: medium
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
 - name: Hungarian National Cyber Security Center
   url: https://en.nki.gov.hu/
   description: Hungary's national CSIRT under the Special Service for National Security, providing incident
@@ -382,19 +385,21 @@ entries:
   country_or_body: Spain/CCN
   confidence: high
   last_verified: '2026-09-16'
-- name: MSB Metodstöd för informationssäkerhet
-  url: https://metodstod-informationssakerhet.msb.se/
-  description: Sweden's official methodology support site for systematic information security work, based
-    on the ISO/IEC 27000 series and published by MSB.
-  subcategory: Sweden/MSB
+- name: Metodstöd för informationssäkerhetsarbete
+  url: https://www.ncsc.se/sv/radgivning-och-stod/arbeta-systematiskt-med-informationssakerhet-och-cybersakerhet/metodstod-for-informationssakerhetsarbete/
+  description: Sweden's official method support for systematic information security work, with guidance,
+    tools and templates based on the ISO/IEC 27000 series.
+  subcategory: Sweden/NCSC-SE
   tags:
   - methodology
   - iso27000
   - swedish-language
   entry_type: Guideline
-  country_or_body: Sweden/MSB
+  country_or_body: Sweden/NCSC-SE
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
+  notes: Created by MSB; moved to the National Cyber Security Centre at FRA on 1 July 2026 with the rest
+    of the agency's cyber work.
 - name: Swiss ICT Minimum Standard
   url: https://www.bacs.admin.ch/en/ict-minimum-standard
   description: Switzerland's federal minimum standard for critical infrastructure ICT resilience, mandatory
@@ -437,3 +442,183 @@ entries:
   last_verified: '2026-09-16'
   notes: United Kingdom, not an EU member state; the CAF is widely used as a reference implementation
     of NIS-style outcome-based assessment.
+- name: Smjernice za provedbu samoprocjene kibernetičke sigurnosti
+  url: https://www.zsis.hr/UserDocsImages/Samoprocjena/Smjernice%20za%20provedbu%20samoprocjene%20kiberneti%C4%8Dke%20sigurnosti.pdf
+  description: Croatia's guidelines for the cybersecurity self-assessment of important entities, setting
+    out how to score risk-management measures and maturity trends.
+  subcategory: Croatia/ZSIS
+  tags:
+  - nis2
+  - self-assessment
+  - croatian-language
+  entry_type: Guideline
+  country_or_body: Croatia/ZSIS
+  notes: Version 1.0, issued under Article 57 of the Cybersecurity Regulation (NN 135/2024), with a calculator
+    and evaluation framework as annexes.
+  confidence: high
+  last_verified: '2026-12-22'
+- name: Synoptic Guide to the NIS2 Directive
+  url: https://dsa.cy/images/pdf-upload/nis2-guide.pdf
+  description: Summary guide from Cyprus's Digital Security Authority to NIS2 scope, incident notification,
+    risk-management measures, supervision and management liability.
+  subcategory: Cyprus/DSA
+  tags:
+  - nis2
+  - guide
+  - greek-language
+  entry_type: Guideline
+  country_or_body: Cyprus/DSA
+  notes: Published in 2024 in Greek, adapted with permission from the Irish NCSC reference guide.
+  confidence: high
+  last_verified: '2026-12-22'
+- name: Průvodce řízením aktiv a rizik
+  url: https://portal.nukib.gov.cz/storage/uploads/2026/10/07/pruvodce-rizenim-aktiv-a-rizik-dle-vyhlasky_uid_6ac61aad4f322.pdf
+  description: Czech guide to asset and risk management for regulated service providers in the higher-obligations
+    regime of the national law implementing NIS2.
+  subcategory: Czechia/NÚKIB
+  tags:
+  - nis2
+  - risk-management
+  - czech-language
+  entry_type: Guideline
+  country_or_body: Czechia/NÚKIB
+  notes: Version 1.0, 1 October 2026; follows Decree No. 409/2025.
+  confidence: high
+  last_verified: '2026-12-22'
+- name: Kybernetická bezpečnost obcí
+  url: https://portal.nukib.gov.cz/storage/uploads/2026/01/05/podpurny-material-obce_v1-1_uid_695bc95eab8c0.pdf
+  description: Czech guidance explaining how municipalities meet the national cybersecurity act and introduce
+    the required security measures.
+  subcategory: Czechia/NÚKIB
+  tags:
+  - nis2
+  - municipalities
+  - czech-language
+  entry_type: Guideline
+  country_or_body: Czechia/NÚKIB
+  notes: Version 1.1, 5 January 2026; covers Act No. 264/2025 and Decree No. 410/2025.
+  confidence: high
+  last_verified: '2026-12-22'
+- name: NIS 2-vejledninger
+  url: https://samsik.dk/nis2/nis-2-vejledninger/
+  description: Denmark's cross-sector guides to the national NIS2 act, covering scope, management duties
+    and implementation of the security measures.
+  subcategory: Denmark/SAMSIK
+  tags:
+  - nis2
+  - guide
+  - danish-language
+  entry_type: Guideline
+  country_or_body: Denmark/SAMSIK
+  confidence: high
+  last_verified: '2026-12-22'
+- name: National Cybersecurity Requirements Framework
+  url: https://cyber.gov.gr/thespisi-ethnikoy-plaisioy-apaitiseon-kyvernoasfaleias-gia-vasikes-kai-simantikes-ontotites/
+  description: Greece's framework of cybersecurity requirements that essential and important entities
+    must apply under the national NIS2 law.
+  subcategory: Greece/NCSA
+  tags:
+  - nis2
+  - requirements
+  - greek-language
+  entry_type: Framework
+  country_or_body: Greece/NCSA
+  confidence: high
+  last_verified: '2026-12-22'
+- name: 'Linee guida NIS: specifiche di base'
+  url: https://www.acn.gov.it/portale/documents/d/guest/guida-alla-lettura-specifiche-di-base
+  description: Italian reading guide to the baseline security measures and significant-incident criteria
+    that entities must meet under the national NIS2 decree.
+  subcategory: Italy/ACN
+  tags:
+  - nis2
+  - baseline
+  - italian-language
+  entry_type: Guideline
+  country_or_body: Italy/ACN
+  confidence: high
+  last_verified: '2026-12-22'
+- name: 'Linee guida NIS: gestione degli incidenti'
+  url: https://www.acn.gov.it/portale/documents/d/guest/definizione-del-processo-di-gestione-degli-incidenti-di-sicurezza-informatica
+  description: Italian guidelines for defining a security incident management process consistent with
+    the baseline specifications of the national NIS2 decree.
+  subcategory: Italy/ACN
+  tags:
+  - nis2
+  - incident-response
+  - italian-language
+  entry_type: Guideline
+  country_or_body: Italy/ACN
+  confidence: high
+  last_verified: '2026-12-22'
+- name: Regulamento do Regime Jurídico da Cibersegurança
+  url: https://files.diariodarepublica.pt/2s/2026/06/118000000/0003200120.pdf
+  description: Portugal's implementing regulation for its NIS2 law, setting minimum measures and conformity
+    levels and annexing the national reference framework (QNRCS).
+  subcategory: Portugal/CNCS
+  tags:
+  - nis2
+  - qnrcs
+  - portuguese-language
+  entry_type: Framework
+  country_or_body: Portugal/CNCS
+  notes: Regulation No. 756/2026 of 22 June 2026. Listed as legal text because it carries the technical
+    framework itself, in Annex I.
+  confidence: high
+  last_verified: '2026-12-22'
+- name: Metodika analýzy rizík kybernetickej bezpečnosti
+  url: https://www.nbu.gov.sk/data/att/3446.pdf
+  description: Slovakia's cybersecurity risk analysis methodology, covering assets, threats, vulnerabilities
+    and qualitative and semi-quantitative assessment.
+  subcategory: Slovakia/NBÚ
+  tags:
+  - risk-management
+  - methodology
+  - slovak-language
+  entry_type: Guideline
+  country_or_body: Slovakia/NBÚ
+  notes: Version 2.0, in force from 1 September 2025; supports Act No. 69/2018 on cybersecurity.
+  confidence: high
+  last_verified: '2026-12-22'
+- name: Priročnik kibernetske varnosti
+  url: https://www.gov.si/assets/vladne-sluzbe/URSIV/Datoteke/Prirocnik-kibernetske-varnosti.pdf
+  description: Slovenia's cybersecurity handbook for obligated entities and other organisations, covering
+    security documentation, incident response and crisis communication.
+  subcategory: Slovenia/URSIV
+  tags:
+  - nis2
+  - handbook
+  - slovenian-language
+  entry_type: Guideline
+  country_or_body: Slovenia/URSIV
+  notes: Second edition, December 2025, aligned with the national NIS2 law (ZInfV-1).
+  confidence: high
+  last_verified: '2026-12-22'
+- name: ZInfV-1 Obligations and Support
+  url: https://www.gov.si/teme/obveznosti-in-podpora-zavezancem-po-zakonu-o-informacijski-varnosti-zinfv-1/
+  description: Slovenian government page collecting instructions and materials for organisations with
+    duties under the national information security act.
+  subcategory: Slovenia/URSIV
+  tags:
+  - nis2
+  - guidance
+  - slovenian-language
+  entry_type: Guideline
+  country_or_body: Slovenia/URSIV
+  confidence: high
+  last_verified: '2026-12-22'
+- name: MCFFS 2026:11 Security Measures and Management Training
+  url: https://www.mcf.se/contentassets/5bf554ffb4404abc99467124edead886/mcffs-2026-11.pdf
+  description: Sweden's regulations and general advice on security measures and management training for
+    essential and important entities under the Cybersecurity Act.
+  subcategory: Sweden/MCF
+  tags:
+  - nis2
+  - regulation
+  - swedish-language
+  entry_type: Guideline
+  country_or_body: Sweden/MCF
+  notes: Decided 15 June 2026 by Myndigheten för civilt försvar, formerly MSB. Listed as legal text because
+    it carries the technical requirements.
+  confidence: high
+  last_verified: '2026-12-22'

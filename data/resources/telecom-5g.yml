@@ -289,10 +289,10 @@ entries:
   country_or_body: EU/SNS JU
   confidence: high
   last_verified: '2026-09-16'
-- name: srsRAN Project
-  url: https://github.com/srsran/srsRAN_Project
-  description: O-RAN-compliant 5G CU and DU software from Software Radio Systems in Ireland, widely used
-    in European Open RAN research testbeds.
+- name: OCUDU (formerly srsRAN Project)
+  url: https://gitlab.com/ocudu/ocudu
+  description: Open-source O-RAN 5G CU and DU software originally developed by Software Radio Systems
+    in Ireland as srsRAN Project, used in European Open RAN research testbeds.
   subcategory: Open RAN and 6G Security
   tags:
   - open-ran
@@ -301,9 +301,11 @@ entries:
   entry_type: Tool
   country_or_body: Ireland/Software Radio Systems
   hosting_note: '[Open Source]'
-  license: AGPL-3.0-only
+  license: BSD-3-Clause-Open-MPI
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
+  notes: The srsRAN Project repository is archived; development moved here in December 2025, under Linux
+    Foundation governance and a BSD licence instead of AGPL-3.0.
 - name: 5G Toolbox Second Progress Report
   url: https://digital-strategy.ec.europa.eu/en/library/second-report-member-states-progress-implementing-eu-toolbox-5g-cybersecurity
   description: NIS Cooperation Group assessment, prepared with the Commission and ENISA, of Member State
