@@ -60,9 +60,10 @@ entries:
   entry_type: Tool
   country_or_body: Germany/Sovereign Cloud Stack
   hosting_note: '[Open Source]'
-  license: AGPL-3.0-only
+  license: CC-BY-SA-4.0 AND AGPL-3.0-only
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
+  notes: The standards documents are CC-BY-SA-4.0; the bundled scripts and test cases are AGPL-3.0.
 - name: Sovereign Cloud Stack
   url: https://sovereigncloudstack.org/
   description: German-originated open-source cloud stack built on OpenStack and Kubernetes with certifiable

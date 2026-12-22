@@ -34,7 +34,8 @@ UA = (
     "Chrome/124.0.0.0 Safari/537.36"
 )
 # Not breakage: the resource is there, the crawler is being turned away.
-SOFT_STATUSES = {401, 403, 405, 406, 429}
+# 455 is not a registered code; ciras.enisa.europa.eu returns it to CI runners.
+SOFT_STATUSES = {401, 403, 405, 406, 429, 455}
 
 # Some national agencies serve certificates from their own state CA - Spain's
 # FNMT-RCM, for instance - whose root is absent from the default trust bundle

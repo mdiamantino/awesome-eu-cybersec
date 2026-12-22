@@ -363,3 +363,46 @@ entries:
   license: CC-BY-4.0
   confidence: high
   last_verified: '2026-09-16'
+- name: EU List of Trusted Lists
+  url: https://ec.europa.eu/tools/lotl/eu-lotl.xml
+  description: Machine-readable XML list published by the European Commission that points to every national
+    eIDAS Trusted List, the starting point for automated signature validation.
+  subcategory: Trusted Lists and Conformity
+  tags:
+  - trusted-list
+  - lotl
+  - xml
+  - eidas
+  entry_type: Dataset
+  country_or_body: EU/European Commission
+  confidence: high
+  last_verified: '2026-12-22'
+- name: ETSI EN 319 403-1 Trust Service Provider Conformity Assessment
+  url: https://www.etsi.org/deliver/etsi_en/319400_319499/31940301/02.03.01_60/en_31940301v020301p.pdf
+  description: ETSI standard setting requirements for the conformity assessment bodies that audit trust
+    service providers under eIDAS.
+  subcategory: Trusted Lists and Conformity
+  tags:
+  - etsi
+  - conformity
+  - eidas
+  - qtsp
+  entry_type: Standard
+  country_or_body: EU/ETSI
+  notes: Published version 2.3.1. A draft revision, V2.4.0, was issued in November 2026.
+  confidence: high
+  last_verified: '2026-12-22'
+- name: EUDI Wallet Certification Draft Candidate Scheme
+  url: https://certification.enisa.europa.eu/document/download/1ef8bf92-eaf4-42e1-8e9c-8ec5924db676_en?filename=Draft-Candidate-EUDIW-0.4.614-Clean.pdf
+  description: ENISA draft of a European cybersecurity certification scheme for European Digital Identity
+    Wallets, developed under the Cybersecurity Act.
+  subcategory: Trusted Lists and Conformity
+  tags:
+  - eudi-wallet
+  - certification
+  - enisa
+  entry_type: Certification Scheme
+  country_or_body: EU/ENISA
+  notes: Draft 0.4.614 of March 2026, opened for public consultation; not an adopted scheme.
+  confidence: high
+  last_verified: '2026-12-22'

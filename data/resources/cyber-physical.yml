@@ -231,10 +231,10 @@ entries:
   entry_type: Tool
   country_or_body: France/ANSSI and CEA
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
   hosting_note: '[Open Source]'
-  notes: Ships a licence file that GitHub does not map to an SPDX identifier; check the repository for
-    exact terms.
+  notes: The repository is archived and read-only.
+  license: BSD-2-Clause
 - name: FAIL*
   url: https://github.com/danceos/fail
   description: FAIL* is an open-source fault-injection framework originating at TU Dortmund for assessing
@@ -263,7 +263,8 @@ entries:
   country_or_body: France/Université Grenoble Alpes
   hosting_note: '[Open Source]'
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
+  license: LGPL-3.0-only
 - name: lascar
   url: https://github.com/Ledger-Donjon/lascar
   description: Python library from Ledger's Donjon security lab in Paris for running and visualising power
@@ -497,3 +498,30 @@ entries:
   country_or_body: EU/UNECE
   confidence: high
   last_verified: '2026-09-16'
+- name: ENISA Procurement Guidelines for Hospitals and Healthcare Providers
+  url: https://www.enisa.europa.eu/publications/procurement-guidelines-for-the-cybersecurity-of-hospitals-and-healthcare-providers
+  description: ENISA guidelines for building cybersecurity requirements into every phase of healthcare
+    procurement, aligned with NIS2, medical device, GDPR and EHDS rules.
+  subcategory: Health Sector
+  tags:
+  - health
+  - procurement
+  - nis2
+  - enisa
+  entry_type: Guideline
+  country_or_body: EU/ENISA
+  confidence: high
+  last_verified: '2026-12-22'
+- name: ENISA Cyber Hygiene in the Health Sector
+  url: https://www.enisa.europa.eu/publications/cyber-hygiene-in-the-health-sector
+  description: ENISA booklet of practical security steps for hospitals and for smaller providers such
+    as specialist clinics and general practitioners.
+  subcategory: Health Sector
+  tags:
+  - health
+  - cyber-hygiene
+  - enisa
+  entry_type: Guideline
+  country_or_body: EU/ENISA
+  confidence: high
+  last_verified: '2026-12-22'

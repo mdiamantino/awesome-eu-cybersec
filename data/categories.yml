@@ -69,13 +69,14 @@ categories:
     emoji: "⚙️"
     description: >-
       NIS2 Annex I and II operational technology: energy and ICS, transport and
-      automotive, maritime and ports, space, and the hardware auditing methods
-      that cut across all of them.
+      automotive, maritime and ports, space, and health, plus the hardware auditing
+      methods that cut across all of them.
     subcategories:
       - "Energy and Industrial Control Systems"
       - "Transport and Automotive"
       - "Maritime and Port Security"
       - "Aerospace and Space Telemetry"
+      - "Health Sector"
       - "Hardware and Embedded Security Auditing"
 
   - slug: telecom-5g

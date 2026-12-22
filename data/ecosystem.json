@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 282,
+  "count": 318,
   "entries": [
     {
       "category": "Governance, Risk & Policy Mapping",
@@ -74,7 +74,7 @@
     {
       "category": "Governance, Risk & Policy Mapping",
       "name": "Esquema Nacional de Seguridad",
-      "url": "https://ens.ccn.cni.es/es/",
+      "url": "https://ens.ccn.cni.es/",
       "description": "Spain's national security governance and certification scheme for public and private information systems, administered by the Centro Criptológico Nacional.",
       "subcategory": "EU Certification and Governance Schemes",
       "tags": [
@@ -85,7 +85,7 @@
       "entry_type": "Certification Scheme",
       "country_or_body": "Spain/CCN",
       "confidence": "high",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-12-22"
     },
     {
       "category": "Governance, Risk & Policy Mapping",
@@ -118,8 +118,8 @@
       "country_or_body": "Germany/SerNet",
       "hosting_note": "[Open Source]",
       "confidence": "high",
-      "last_verified": "2026-09-16",
-      "notes": "Ships a licence file that GitHub does not map to an SPDX identifier; check the repository for exact terms."
+      "last_verified": "2026-12-22",
+      "license": "Apache-2.0"
     },
     {
       "category": "Governance, Risk & Policy Mapping",
@@ -136,7 +136,9 @@
       "country_or_body": "Germany/Berlin Institute of Health",
       "hosting_note": "[Open Source]",
       "confidence": "high",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-12-22",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/arx-deidentifier/arx"
     },
     {
       "category": "Governance, Risk & Policy Mapping",
@@ -273,6 +275,90 @@
       "last_verified": "2026-09-16",
       "hosting_note": "[Open Source]",
       "license": "AGPL-3.0"
+    },
+    {
+      "category": "Governance, Risk & Policy Mapping",
+      "name": "Cybersecurity Roles and Skills for NIS2 Entities",
+      "url": "https://www.enisa.europa.eu/publications/cybersecurity-roles-and-skills-for-nis2-essential-and-important-entities",
+      "description": "ENISA guidance mapping the obligations of NIS2 essential and important entities to professional roles in the European Cybersecurity Skills Framework.",
+      "subcategory": "NIS2",
+      "tags": [
+        "nis2",
+        "ecsf",
+        "skills",
+        "enisa"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "EU/ENISA",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "Governance, Risk & Policy Mapping",
+      "name": "ENISA Handbook for Cyber Stress Tests",
+      "url": "https://www.enisa.europa.eu/publications/handbook-for-cyber-stress-tests",
+      "description": "ENISA handbook for national and sectoral authorities running cyber stress tests of critical sectors under NIS2, also usable under DORA and the CER Directive.",
+      "subcategory": "NIS2",
+      "tags": [
+        "nis2",
+        "stress-test",
+        "resilience",
+        "enisa"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "EU/ENISA",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "Governance, Risk & Policy Mapping",
+      "name": "CyberFundamentals (CyFun) in Ireland",
+      "url": "https://www.ncsc.gov.ie/CyFun/",
+      "description": "Irish NCSC page for the CyberFundamentals scheme, a tiered framework developed in Belgium that entities can use to organise and evidence NIS2 security measures.",
+      "subcategory": "NIS2",
+      "tags": [
+        "nis2",
+        "cyfun",
+        "framework"
+      ],
+      "entry_type": "Framework",
+      "country_or_body": "Ireland/NCSC",
+      "notes": "Voluntary and not a presumption of NIS2 compliance. Ireland is a co-owner of the scheme; the Belgian originals are published by the CCB.",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "Governance, Risk & Policy Mapping",
+      "name": "Standardisation of the AI Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-act-standardisation",
+      "description": "European Commission page explaining the role of harmonised standards in meeting the AI Act requirements for high-risk systems.",
+      "subcategory": "EU AI Act",
+      "tags": [
+        "ai-act",
+        "harmonised-standards",
+        "high-risk"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "EU/European Commission",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "Governance, Risk & Policy Mapping",
+      "name": "Draft Guidelines on High-Risk AI Classification",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/draft-commission-guidelines-classification-high-risk-ai-systems",
+      "description": "Draft Commission guidelines with practical examples for deciding whether an AI system is high-risk under Article 6 of the AI Act.",
+      "subcategory": "EU AI Act",
+      "tags": [
+        "ai-act",
+        "high-risk",
+        "classification"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "EU/European Commission",
+      "notes": "Draft issued for consultation in 2026; check for the adopted version before relying on it.",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
     },
     {
       "category": "Financial Sector Resilience (DORA)",
@@ -518,7 +604,7 @@
     {
       "category": "Financial Sector Resilience (DORA)",
       "name": "TIBER-BE",
-      "url": "https://www.nbb.be/en/financial-supervision-and-resolution/digital-resilience-and-cyber-risk/tiber-be-team",
+      "url": "https://www.nbb.be/en/financial-supervision/digital-resilience-and-cyber-risk/tiber-be-team",
       "description": "National Bank of Belgium's TIBER-EU implementation, coordinating controlled threat-led red-team tests for Belgian financial institutions under DORA.",
       "subcategory": "Threat-Led Penetration Testing",
       "tags": [
@@ -529,7 +615,7 @@
       "entry_type": "Framework",
       "country_or_body": "Belgium/NBB",
       "confidence": "high",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-12-22"
     },
     {
       "category": "Financial Sector Resilience (DORA)",
@@ -626,6 +712,23 @@
       "country_or_body": "Netherlands/DNB",
       "confidence": "high",
       "last_verified": "2026-09-16"
+    },
+    {
+      "category": "Financial Sector Resilience (DORA)",
+      "name": "CSSF Guidance on ESA Error Messages for the DORA Register",
+      "url": "https://www.cssf.lu/wp-content/uploads/Guidance-for-interpretation-and-resolution-of-ESA-error-messages-related-to-the-DORA-register.pdf",
+      "description": "Guidance from Luxembourg's financial supervisor explaining the ESAs' error and warning codes for DORA registers of information and how to resolve them.",
+      "subcategory": "ICT Third-Party Risk Registers",
+      "tags": [
+        "dora",
+        "register-of-information",
+        "validation"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "Luxembourg/CSSF",
+      "notes": "Version 1.0, dated 15 May 2025.",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
     },
     {
       "category": "Software Supply Chain & Product Security (CRA)",
@@ -840,9 +943,9 @@
       "entry_type": "Tool",
       "country_or_body": "Germany/BSI",
       "hosting_note": "[Open Source]",
-      "license": "MIT",
+      "license": "Apache-2.0",
       "confidence": "medium",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-12-22"
     },
     {
       "category": "Software Supply Chain & Product Security (CRA)",
@@ -863,7 +966,7 @@
     {
       "category": "Software Supply Chain & Product Security (CRA)",
       "name": "ENISA Single Reporting Platform",
-      "url": "https://www.enisa.europa.eu/topics/product-security/single-reporting-platform-srp",
+      "url": "https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp",
       "description": "ENISA-operated platform through which manufacturers and open-source stewards submit the Cyber Resilience Act Article 14 vulnerability and incident notifications to CSIRTs.",
       "subcategory": "Coordinated Vulnerability Disclosure",
       "tags": [
@@ -875,7 +978,8 @@
       "country_or_body": "EU/ENISA",
       "hosting_note": "[EU-Hosted]",
       "confidence": "high",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-12-22",
+      "notes": "In initial operation since 11 September 2026, when the CRA reporting obligations began to apply."
     },
     {
       "category": "Software Supply Chain & Product Security (CRA)",
@@ -891,9 +995,9 @@
       "entry_type": "Tool",
       "country_or_body": "Germany/BSI",
       "hosting_note": "[Open Source]",
-      "license": "MIT",
+      "license": "Apache-2.0",
       "confidence": "high",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-12-22"
     },
     {
       "category": "Software Supply Chain & Product Security (CRA)",
@@ -961,6 +1065,90 @@
       "country_or_body": "France/ANSSI",
       "confidence": "high",
       "last_verified": "2026-09-16"
+    },
+    {
+      "category": "Software Supply Chain & Product Security (CRA)",
+      "name": "ENISA Technical Advisory for Software Bill of Materials",
+      "url": "https://www.enisa.europa.eu/publications/enisa-technical-advisory-for-software-bill-of-materials",
+      "description": "ENISA guidance for SMEs and open-source stewards on adopting SBOMs, covering a lifecycle-based architecture, an indicative threat model and security measures.",
+      "subcategory": "SBOM and Vulnerability Handling",
+      "tags": [
+        "sbom",
+        "cra",
+        "enisa",
+        "sme"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "EU/ENISA",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "Software Supply Chain & Product Security (CRA)",
+      "name": "SBOM Adoption State of Play 2026",
+      "url": "https://www.enisa.europa.eu/publications/sbom-adoption-state-of-play-2026",
+      "description": "ENISA report on how organisations are adopting software bills of materials ahead of the Cyber Resilience Act obligations.",
+      "subcategory": "SBOM and Vulnerability Handling",
+      "tags": [
+        "sbom",
+        "cra",
+        "enisa",
+        "survey"
+      ],
+      "entry_type": "Report",
+      "country_or_body": "EU/ENISA",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "Software Supply Chain & Product Security (CRA)",
+      "name": "ENISA Technical Advisory for Secure Use of Package Managers",
+      "url": "https://www.enisa.europa.eu/publications/enisa-technical-advisory-for-secure-use-of-package-managers",
+      "description": "ENISA guidance for developers on selecting, integrating and monitoring third-party packages and on handling vulnerabilities found in dependencies.",
+      "subcategory": "SBOM and Vulnerability Handling",
+      "tags": [
+        "dependencies",
+        "package-managers",
+        "enisa"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "EU/ENISA",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "Software Supply Chain & Product Security (CRA)",
+      "name": "ENISA Technical Advisory on Secure Update Mechanisms",
+      "url": "https://www.enisa.europa.eu/publications/enisa-technical-advisory-on-secure-update-mechanisms",
+      "description": "ENISA guidance for manufacturers of products with digital elements on designing and operating update mechanisms, including threats and mitigating controls.",
+      "subcategory": "CRA Implementation Guidance",
+      "tags": [
+        "cra",
+        "updates",
+        "enisa",
+        "manufacturers"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "EU/ENISA",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "Software Supply Chain & Product Security (CRA)",
+      "name": "ENISA Secure by Design and Default Playbook",
+      "url": "https://www.enisa.europa.eu/publications/enisa-secure-by-design-and-default-playbook",
+      "description": "ENISA playbook turning secure by design and secure by default principles into repeatable actions for SMEs that make products with digital elements.",
+      "subcategory": "CRA Implementation Guidance",
+      "tags": [
+        "cra",
+        "secure-by-design",
+        "enisa",
+        "sme"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "EU/ENISA",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
     },
     {
       "category": "Sovereign Identity & Trust (eIDAS)",
@@ -1404,6 +1592,58 @@
       "last_verified": "2026-09-16"
     },
     {
+      "category": "Sovereign Identity & Trust (eIDAS)",
+      "name": "EU List of Trusted Lists",
+      "url": "https://ec.europa.eu/tools/lotl/eu-lotl.xml",
+      "description": "Machine-readable XML list published by the European Commission that points to every national eIDAS Trusted List, the starting point for automated signature validation.",
+      "subcategory": "Trusted Lists and Conformity",
+      "tags": [
+        "trusted-list",
+        "lotl",
+        "xml",
+        "eidas"
+      ],
+      "entry_type": "Dataset",
+      "country_or_body": "EU/European Commission",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "Sovereign Identity & Trust (eIDAS)",
+      "name": "ETSI EN 319 403-1 Trust Service Provider Conformity Assessment",
+      "url": "https://www.etsi.org/deliver/etsi_en/319400_319499/31940301/02.03.01_60/en_31940301v020301p.pdf",
+      "description": "ETSI standard setting requirements for the conformity assessment bodies that audit trust service providers under eIDAS.",
+      "subcategory": "Trusted Lists and Conformity",
+      "tags": [
+        "etsi",
+        "conformity",
+        "eidas",
+        "qtsp"
+      ],
+      "entry_type": "Standard",
+      "country_or_body": "EU/ETSI",
+      "notes": "Published version 2.3.1. A draft revision, V2.4.0, was issued in November 2026.",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "Sovereign Identity & Trust (eIDAS)",
+      "name": "EUDI Wallet Certification Draft Candidate Scheme",
+      "url": "https://certification.enisa.europa.eu/document/download/1ef8bf92-eaf4-42e1-8e9c-8ec5924db676_en?filename=Draft-Candidate-EUDIW-0.4.614-Clean.pdf",
+      "description": "ENISA draft of a European cybersecurity certification scheme for European Digital Identity Wallets, developed under the Cybersecurity Act.",
+      "subcategory": "Trusted Lists and Conformity",
+      "tags": [
+        "eudi-wallet",
+        "certification",
+        "enisa"
+      ],
+      "entry_type": "Certification Scheme",
+      "country_or_body": "EU/ENISA",
+      "notes": "Draft 0.4.614 of March 2026, opened for public consultation; not an adopted scheme.",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
       "category": "Sovereign Cloud & DevSecOps",
       "name": "ANSSI Docker Container Security Recommendations",
       "url": "https://messervices.cyber.gouv.fr/guides/recommandations-de-securite-relatives-au-deploiement-de-conteneurs-docker",
@@ -1471,9 +1711,10 @@
       "entry_type": "Tool",
       "country_or_body": "Germany/Sovereign Cloud Stack",
       "hosting_note": "[Open Source]",
-      "license": "AGPL-3.0-only",
+      "license": "CC-BY-SA-4.0 AND AGPL-3.0-only",
       "confidence": "high",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-12-22",
+      "notes": "The standards documents are CC-BY-SA-4.0; the bundled scripts and test cases are AGPL-3.0."
     },
     {
       "category": "Sovereign Cloud & DevSecOps",
@@ -2107,9 +2348,10 @@
       "entry_type": "Tool",
       "country_or_body": "France/ANSSI and CEA",
       "confidence": "high",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-22",
       "hosting_note": "[Open Source]",
-      "notes": "Ships a licence file that GitHub does not map to an SPDX identifier; check the repository for exact terms."
+      "notes": "The repository is archived and read-only.",
+      "license": "BSD-2-Clause"
     },
     {
       "category": "Cyber-Physical Security",
@@ -2144,7 +2386,8 @@
       "country_or_body": "France/Université Grenoble Alpes",
       "hosting_note": "[Open Source]",
       "confidence": "high",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-12-22",
+      "license": "LGPL-3.0-only"
     },
     {
       "category": "Cyber-Physical Security",
@@ -2432,6 +2675,39 @@
       "country_or_body": "EU/UNECE",
       "confidence": "high",
       "last_verified": "2026-09-16"
+    },
+    {
+      "category": "Cyber-Physical Security",
+      "name": "ENISA Procurement Guidelines for Hospitals and Healthcare Providers",
+      "url": "https://www.enisa.europa.eu/publications/procurement-guidelines-for-the-cybersecurity-of-hospitals-and-healthcare-providers",
+      "description": "ENISA guidelines for building cybersecurity requirements into every phase of healthcare procurement, aligned with NIS2, medical device, GDPR and EHDS rules.",
+      "subcategory": "Health Sector",
+      "tags": [
+        "health",
+        "procurement",
+        "nis2",
+        "enisa"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "EU/ENISA",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "Cyber-Physical Security",
+      "name": "ENISA Cyber Hygiene in the Health Sector",
+      "url": "https://www.enisa.europa.eu/publications/cyber-hygiene-in-the-health-sector",
+      "description": "ENISA booklet of practical security steps for hospitals and for smaller providers such as specialist clinics and general practitioners.",
+      "subcategory": "Health Sector",
+      "tags": [
+        "health",
+        "cyber-hygiene",
+        "enisa"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "EU/ENISA",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
     },
     {
       "category": "Telecom, 5G & Network Infrastructure Security",
@@ -2771,7 +3047,8 @@
       "country_or_body": "France/EURECOM",
       "hosting_note": "[Open Source]",
       "confidence": "high",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-12-22",
+      "notes": "The RAN code uses the Collaborative Standards Software License (CSSL), a licence of its own; check its terms before reuse."
     },
     {
       "category": "Telecom, 5G & Network Infrastructure Security",
@@ -2791,9 +3068,9 @@
     },
     {
       "category": "Telecom, 5G & Network Infrastructure Security",
-      "name": "srsRAN Project",
-      "url": "https://github.com/srsran/srsRAN_Project",
-      "description": "O-RAN-compliant 5G CU and DU software from Software Radio Systems in Ireland, widely used in European Open RAN research testbeds.",
+      "name": "OCUDU (formerly srsRAN Project)",
+      "url": "https://gitlab.com/ocudu/ocudu",
+      "description": "Open-source O-RAN 5G CU and DU software originally developed by Software Radio Systems in Ireland as srsRAN Project, used in European Open RAN research testbeds.",
       "subcategory": "Open RAN and 6G Security",
       "tags": [
         "open-ran",
@@ -2803,9 +3080,10 @@
       "entry_type": "Tool",
       "country_or_body": "Ireland/Software Radio Systems",
       "hosting_note": "[Open Source]",
-      "license": "AGPL-3.0-only",
+      "license": "BSD-3-Clause-Open-MPI",
       "confidence": "high",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-12-22",
+      "notes": "The srsRAN Project repository is archived; development moved here in December 2025, under Linux Foundation governance and a BSD licence instead of AGPL-3.0."
     },
     {
       "category": "Telecom, 5G & Network Infrastructure Security",
@@ -3015,7 +3293,10 @@
       "country_or_body": "Germany/Universität der Bundeswehr München",
       "hosting_note": "[Open Source]",
       "confidence": "high",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-12-22",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/CrypToolProject/CrypTool-2",
+      "notes": "Licence shown is for CrypTool 2; the other CrypTool applications are published separately."
     },
     {
       "category": "Cryptography, Certification & Post-Quantum Readiness",
@@ -3032,7 +3313,10 @@
       "country_or_body": "Netherlands/Radboud University",
       "hosting_note": "[Open Source]",
       "confidence": "high",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-12-22",
+      "repo": "https://github.com/pq-crystals/kyber",
+      "license": "CC0-1.0 OR Apache-2.0",
+      "notes": "Licence shown is for the Kyber repository; Dilithium is published separately and also offers GPL-2.0."
     },
     {
       "category": "Cryptography, Certification & Post-Quantum Readiness",
@@ -3120,7 +3404,9 @@
       "country_or_body": "Netherlands/TU Eindhoven",
       "hosting_note": "[Open Source]",
       "confidence": "high",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-12-22",
+      "repo": "https://github.com/sphincs/sphincsplus",
+      "license": "(CC0-1.0 OR 0BSD OR MIT-0) AND MIT"
     },
     {
       "category": "Cryptography, Certification & Post-Quantum Readiness",
@@ -3203,6 +3489,40 @@
       "last_verified": "2026-09-16"
     },
     {
+      "category": "Cryptography, Certification & Post-Quantum Readiness",
+      "name": "EU Cybersecurity Certificates Database",
+      "url": "https://certification.enisa.europa.eu/certificates_en",
+      "description": "ENISA registry of certificates issued under EUCC, with certification reports and filters for assurance level, certification body, ITSEF, product type and validity.",
+      "subcategory": "Common Criteria and EUCC Certification",
+      "tags": [
+        "eucc",
+        "certificates",
+        "registry",
+        "enisa"
+      ],
+      "entry_type": "Dataset",
+      "country_or_body": "EU/ENISA",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "Cryptography, Certification & Post-Quantum Readiness",
+      "name": "The PQC Migration Handbook",
+      "url": "https://ir.cwi.nl/pub/34604",
+      "description": "Handbook from the Dutch AIVD, CWI and TNO with guidelines for organisations migrating to post-quantum cryptography.",
+      "subcategory": "Post-Quantum Transition Policy",
+      "tags": [
+        "pqc",
+        "migration",
+        "handbook"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "Netherlands/AIVD, CWI and TNO",
+      "notes": "Revised and extended second edition, December 2024.",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
       "category": "Threat Intelligence",
       "name": "CERT-EU Security Advisories",
       "url": "https://cert.europa.eu/publications/security-advisories/2026",
@@ -3221,7 +3541,7 @@
     {
       "category": "Threat Intelligence",
       "name": "CERT-FR Security Advisories",
-      "url": "https://www.cert.ssi.gouv.fr/avis/",
+      "url": "https://cert.cyber.gouv.fr/avis/",
       "description": "Continuously updated advisory feed published by CERT-FR, the operational arm of France's national cybersecurity agency ANSSI.",
       "subcategory": "Advisory Feeds and Reports",
       "tags": [
@@ -3232,7 +3552,7 @@
       "entry_type": "Feed",
       "country_or_body": "France/CERT-FR",
       "confidence": "high",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-12-22"
     },
     {
       "category": "Threat Intelligence",
@@ -3454,8 +3774,8 @@
       "country_or_body": "Luxembourg/CIRCL",
       "hosting_note": "[Open Source]",
       "confidence": "high",
-      "last_verified": "2026-09-16",
-      "notes": "Ships a licence file that GitHub does not map to an SPDX identifier; check the repository for exact terms."
+      "last_verified": "2026-12-22",
+      "license": "BSD-3-Clause"
     },
     {
       "category": "Threat Intelligence",
@@ -3490,8 +3810,9 @@
       "country_or_body": "Poland/CERT Polska",
       "hosting_note": "[Open Source]",
       "confidence": "high",
-      "last_verified": "2026-09-16",
-      "notes": "Ships a licence file that GitHub does not map to an SPDX identifier; check the repository for exact terms."
+      "last_verified": "2026-12-22",
+      "notes": "The licence file adds a special exception to the AGPL terms.",
+      "license": "AGPL-3.0-or-later"
     },
     {
       "category": "Threat Intelligence",
@@ -3542,7 +3863,9 @@
       "country_or_body": "Luxembourg/CIRCL",
       "hosting_note": "[Open Source]",
       "confidence": "high",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-12-22",
+      "license": "AGPL-3.0",
+      "repo": "https://github.com/D4-project/d4-core"
     },
     {
       "category": "Threat Intelligence",
@@ -3611,8 +3934,8 @@
       "country_or_body": "Luxembourg/CIRCL",
       "hosting_note": "[Open Source]",
       "confidence": "high",
-      "last_verified": "2026-09-16",
-      "notes": "Ships a licence file that GitHub does not map to an SPDX identifier; check the repository for exact terms."
+      "last_verified": "2026-12-22",
+      "license": "CC0-1.0 OR BSD-2-Clause"
     },
     {
       "category": "Threat Intelligence",
@@ -3700,6 +4023,86 @@
       "confidence": "high",
       "last_verified": "2026-09-16",
       "license": "AGPL-3.0"
+    },
+    {
+      "category": "Threat Intelligence",
+      "name": "CERT-Bund CSAF Advisories",
+      "url": "https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json",
+      "description": "CSAF provider metadata for the advisory feeds of Germany's BSI, the entry point for automated retrieval of its machine-readable security advisories.",
+      "subcategory": "Advisory Feeds and Reports",
+      "tags": [
+        "csaf",
+        "advisories",
+        "bsi"
+      ],
+      "entry_type": "Feed",
+      "country_or_body": "Germany/BSI",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "Threat Intelligence",
+      "name": "INCIBE-CERT Advisory Feed",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed",
+      "description": "RSS feed of vulnerability advisories from INCIBE-CERT, run by Spain's National Cybersecurity Institute.",
+      "subcategory": "Advisory Feeds and Reports",
+      "tags": [
+        "rss",
+        "advisories",
+        "spanish-language"
+      ],
+      "entry_type": "Feed",
+      "country_or_body": "Spain/INCIBE",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "Threat Intelligence",
+      "name": "CSIRT Italia Feed",
+      "url": "https://www.acn.gov.it/portale/feedrss/-/journal/rss/20119/723192",
+      "description": "RSS feed of vulnerability alerts from CSIRT Italia, the national CSIRT within Italy's National Cybersecurity Agency.",
+      "subcategory": "Advisory Feeds and Reports",
+      "tags": [
+        "rss",
+        "advisories",
+        "italian-language"
+      ],
+      "entry_type": "Feed",
+      "country_or_body": "Italy/ACN",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "Threat Intelligence",
+      "name": "CERT.at Feed",
+      "url": "https://www.cert.at/cert-at.de.all.rss_2.0.xml",
+      "description": "Combined RSS feed of the German-language publications of CERT.at, the Austrian national CERT, including its daily reports.",
+      "subcategory": "Advisory Feeds and Reports",
+      "tags": [
+        "rss",
+        "daily-report",
+        "german-language"
+      ],
+      "entry_type": "Feed",
+      "country_or_body": "Austria/CERT.at",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "Threat Intelligence",
+      "name": "CERT Polska Feed",
+      "url": "https://cert.pl/en/rss.xml",
+      "description": "English RSS feed of CERT Polska posts, including vulnerability disclosures it coordinates as the Polish national CSIRT.",
+      "subcategory": "Advisory Feeds and Reports",
+      "tags": [
+        "rss",
+        "advisories",
+        "cvd"
+      ],
+      "entry_type": "Feed",
+      "country_or_body": "Poland/CERT Polska",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
     },
     {
       "category": "Training & Cyber Ranges",
@@ -4069,8 +4472,9 @@
       "entry_type": "Tool",
       "country_or_body": "Czechia/Masaryk University",
       "confidence": "high",
-      "last_verified": "2026-09-16",
-      "hosting_note": "[Open Source]"
+      "last_verified": "2026-12-22",
+      "hosting_note": "[Open Source]",
+      "notes": "Active development has ended; the maintained successor is the CyberRangeCZ Platform, listed separately."
     },
     {
       "category": "Training & Cyber Ranges",
@@ -4092,7 +4496,7 @@
     {
       "category": "Training & Cyber Ranges",
       "name": "CyberHEAD",
-      "url": "https://tools.enisa.europa.eu/topics/education/cyberhead",
+      "url": "https://www.enisa.europa.eu/tools/cyberhead-cybersecurity-higher-education-database",
       "description": "ENISA-maintained database of cybersecurity higher-education programmes offered by academic institutions across EU and EFTA countries.",
       "subcategory": "Skills and Competency Frameworks",
       "tags": [
@@ -4103,8 +4507,8 @@
       "entry_type": "Tool",
       "country_or_body": "EU/ENISA",
       "hosting_note": "[EU-Hosted]",
-      "confidence": "medium",
-      "last_verified": "2026-09-16"
+      "confidence": "high",
+      "last_verified": "2026-12-22"
     },
     {
       "category": "Training & Cyber Ranges",
@@ -4141,7 +4545,7 @@
     {
       "category": "Training & Cyber Ranges",
       "name": "European Cybersecurity Skills Academy",
-      "url": "https://digital-skills-jobs.europa.eu/en/cyber-skills-academy-knowledge-and-training",
+      "url": "https://digital-skills-jobs.europa.eu/en/cybersecurity-skills-academy",
       "description": "European Commission initiative consolidating cybersecurity training, national academies and skills-framework guidance across Member States to close the workforce gap.",
       "subcategory": "Skills and Competency Frameworks",
       "tags": [
@@ -4152,7 +4556,7 @@
       "entry_type": "Framework",
       "country_or_body": "EU/European Commission",
       "confidence": "high",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-12-22"
     },
     {
       "category": "Training & Cyber Ranges",
@@ -4191,16 +4595,16 @@
       "name": "Cyberforsvar der virker",
       "url": "https://samsik.dk/cyb-publikationer/cyberforsvar-der-virker/",
       "description": "Denmark's basic cyber-defence guide from the Centre for Cyber Security, setting out six steps to build organisational cyber resilience.",
-      "subcategory": "Denmark/CFCS",
+      "subcategory": "Denmark/SAMSIK",
       "tags": [
         "baseline",
         "danish-language"
       ],
       "entry_type": "Guideline",
-      "country_or_body": "Denmark/CFCS",
-      "notes": "Hosting moved from CFCS to Styrelsen for Samfundssikkerhed following the Danish agency reorganisation.",
+      "country_or_body": "Denmark/SAMSIK",
+      "notes": "Written by the Centre for Cyber Security (CFCS), now published by Styrelsen for Samfundssikkerhed (SAMSIK) following the Danish agency reorganisation.",
       "confidence": "high",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-12-22"
     },
     {
       "category": "National Cybersecurity Authorities & Standards",
@@ -4269,7 +4673,7 @@
     {
       "category": "National Cybersecurity Authorities & Standards",
       "name": "Katakri",
-      "url": "https://www.kyberturvallisuuskeskus.fi/en/our-activities/ncsa",
+      "url": "https://www.kyberturvallisuuskeskus.fi/en/assessments-and-approvals/ncsa",
       "description": "Finland's national security auditing criteria and accreditation tool, published by Traficom's NCSA-FI for assessing organisational information security.",
       "subcategory": "Finland/NCSC-FI",
       "tags": [
@@ -4280,7 +4684,7 @@
       "entry_type": "Certification Scheme",
       "country_or_body": "Finland/NCSC-FI",
       "confidence": "high",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-12-22"
     },
     {
       "category": "National Cybersecurity Authorities & Standards",
@@ -4362,7 +4766,8 @@
       "entry_type": "Standard",
       "country_or_body": "Germany/BSI",
       "confidence": "high",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-09-16",
+      "notes": "Superseded by C5:2026, published in April 2026 and binding for assessment periods from 1 June 2027; earlier adoption is permitted."
     },
     {
       "category": "National Cybersecurity Authorities & Standards",
@@ -4399,7 +4804,7 @@
     {
       "category": "National Cybersecurity Authorities & Standards",
       "name": "Greek National Cybersecurity Authority",
-      "url": "https://cyber.gov.gr/en/",
+      "url": "https://cyber.gov.gr/",
       "description": "Greece's national cybersecurity authority, responsible for NIS2 regulatory oversight, incident coordination and requirements for essential and important entities.",
       "subcategory": "Greece/NCSA",
       "tags": [
@@ -4410,7 +4815,7 @@
       "entry_type": "Organisation",
       "country_or_body": "Greece/NCSA",
       "confidence": "medium",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-12-22"
     },
     {
       "category": "National Cybersecurity Authorities & Standards",
@@ -4643,19 +5048,20 @@
     },
     {
       "category": "National Cybersecurity Authorities & Standards",
-      "name": "MSB Metodstöd för informationssäkerhet",
-      "url": "https://metodstod-informationssakerhet.msb.se/",
-      "description": "Sweden's official methodology support site for systematic information security work, based on the ISO/IEC 27000 series and published by MSB.",
-      "subcategory": "Sweden/MSB",
+      "name": "Metodstöd för informationssäkerhetsarbete",
+      "url": "https://www.ncsc.se/sv/radgivning-och-stod/arbeta-systematiskt-med-informationssakerhet-och-cybersakerhet/metodstod-for-informationssakerhetsarbete/",
+      "description": "Sweden's official method support for systematic information security work, with guidance, tools and templates based on the ISO/IEC 27000 series.",
+      "subcategory": "Sweden/NCSC-SE",
       "tags": [
         "methodology",
         "iso27000",
         "swedish-language"
       ],
       "entry_type": "Guideline",
-      "country_or_body": "Sweden/MSB",
+      "country_or_body": "Sweden/NCSC-SE",
       "confidence": "high",
-      "last_verified": "2026-09-16"
+      "last_verified": "2026-12-22",
+      "notes": "Created by MSB; moved to the National Cyber Security Centre at FRA on 1 July 2026 with the rest of the agency's cyber work."
     },
     {
       "category": "National Cybersecurity Authorities & Standards",
@@ -4706,6 +5112,222 @@
       "confidence": "high",
       "last_verified": "2026-09-16",
       "notes": "United Kingdom, not an EU member state; the CAF is widely used as a reference implementation of NIS-style outcome-based assessment."
+    },
+    {
+      "category": "National Cybersecurity Authorities & Standards",
+      "name": "Smjernice za provedbu samoprocjene kibernetičke sigurnosti",
+      "url": "https://www.zsis.hr/UserDocsImages/Samoprocjena/Smjernice%20za%20provedbu%20samoprocjene%20kiberneti%C4%8Dke%20sigurnosti.pdf",
+      "description": "Croatia's guidelines for the cybersecurity self-assessment of important entities, setting out how to score risk-management measures and maturity trends.",
+      "subcategory": "Croatia/ZSIS",
+      "tags": [
+        "nis2",
+        "self-assessment",
+        "croatian-language"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "Croatia/ZSIS",
+      "notes": "Version 1.0, issued under Article 57 of the Cybersecurity Regulation (NN 135/2024), with a calculator and evaluation framework as annexes.",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "National Cybersecurity Authorities & Standards",
+      "name": "Synoptic Guide to the NIS2 Directive",
+      "url": "https://dsa.cy/images/pdf-upload/nis2-guide.pdf",
+      "description": "Summary guide from Cyprus's Digital Security Authority to NIS2 scope, incident notification, risk-management measures, supervision and management liability.",
+      "subcategory": "Cyprus/DSA",
+      "tags": [
+        "nis2",
+        "guide",
+        "greek-language"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "Cyprus/DSA",
+      "notes": "Published in 2024 in Greek, adapted with permission from the Irish NCSC reference guide.",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "National Cybersecurity Authorities & Standards",
+      "name": "Průvodce řízením aktiv a rizik",
+      "url": "https://portal.nukib.gov.cz/storage/uploads/2026/10/07/pruvodce-rizenim-aktiv-a-rizik-dle-vyhlasky_uid_6ac61aad4f322.pdf",
+      "description": "Czech guide to asset and risk management for regulated service providers in the higher-obligations regime of the national law implementing NIS2.",
+      "subcategory": "Czechia/NÚKIB",
+      "tags": [
+        "nis2",
+        "risk-management",
+        "czech-language"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "Czechia/NÚKIB",
+      "notes": "Version 1.0, 1 October 2026; follows Decree No. 409/2025.",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "National Cybersecurity Authorities & Standards",
+      "name": "Kybernetická bezpečnost obcí",
+      "url": "https://portal.nukib.gov.cz/storage/uploads/2026/01/05/podpurny-material-obce_v1-1_uid_695bc95eab8c0.pdf",
+      "description": "Czech guidance explaining how municipalities meet the national cybersecurity act and introduce the required security measures.",
+      "subcategory": "Czechia/NÚKIB",
+      "tags": [
+        "nis2",
+        "municipalities",
+        "czech-language"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "Czechia/NÚKIB",
+      "notes": "Version 1.1, 5 January 2026; covers Act No. 264/2025 and Decree No. 410/2025.",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "National Cybersecurity Authorities & Standards",
+      "name": "NIS 2-vejledninger",
+      "url": "https://samsik.dk/nis2/nis-2-vejledninger/",
+      "description": "Denmark's cross-sector guides to the national NIS2 act, covering scope, management duties and implementation of the security measures.",
+      "subcategory": "Denmark/SAMSIK",
+      "tags": [
+        "nis2",
+        "guide",
+        "danish-language"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "Denmark/SAMSIK",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "National Cybersecurity Authorities & Standards",
+      "name": "National Cybersecurity Requirements Framework",
+      "url": "https://cyber.gov.gr/thespisi-ethnikoy-plaisioy-apaitiseon-kyvernoasfaleias-gia-vasikes-kai-simantikes-ontotites/",
+      "description": "Greece's framework of cybersecurity requirements that essential and important entities must apply under the national NIS2 law.",
+      "subcategory": "Greece/NCSA",
+      "tags": [
+        "nis2",
+        "requirements",
+        "greek-language"
+      ],
+      "entry_type": "Framework",
+      "country_or_body": "Greece/NCSA",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "National Cybersecurity Authorities & Standards",
+      "name": "Linee guida NIS: specifiche di base",
+      "url": "https://www.acn.gov.it/portale/documents/d/guest/guida-alla-lettura-specifiche-di-base",
+      "description": "Italian reading guide to the baseline security measures and significant-incident criteria that entities must meet under the national NIS2 decree.",
+      "subcategory": "Italy/ACN",
+      "tags": [
+        "nis2",
+        "baseline",
+        "italian-language"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "Italy/ACN",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "National Cybersecurity Authorities & Standards",
+      "name": "Linee guida NIS: gestione degli incidenti",
+      "url": "https://www.acn.gov.it/portale/documents/d/guest/definizione-del-processo-di-gestione-degli-incidenti-di-sicurezza-informatica",
+      "description": "Italian guidelines for defining a security incident management process consistent with the baseline specifications of the national NIS2 decree.",
+      "subcategory": "Italy/ACN",
+      "tags": [
+        "nis2",
+        "incident-response",
+        "italian-language"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "Italy/ACN",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "National Cybersecurity Authorities & Standards",
+      "name": "Regulamento do Regime Jurídico da Cibersegurança",
+      "url": "https://files.diariodarepublica.pt/2s/2026/06/118000000/0003200120.pdf",
+      "description": "Portugal's implementing regulation for its NIS2 law, setting minimum measures and conformity levels and annexing the national reference framework (QNRCS).",
+      "subcategory": "Portugal/CNCS",
+      "tags": [
+        "nis2",
+        "qnrcs",
+        "portuguese-language"
+      ],
+      "entry_type": "Framework",
+      "country_or_body": "Portugal/CNCS",
+      "notes": "Regulation No. 756/2026 of 22 June 2026. Listed as legal text because it carries the technical framework itself, in Annex I.",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "National Cybersecurity Authorities & Standards",
+      "name": "Metodika analýzy rizík kybernetickej bezpečnosti",
+      "url": "https://www.nbu.gov.sk/data/att/3446.pdf",
+      "description": "Slovakia's cybersecurity risk analysis methodology, covering assets, threats, vulnerabilities and qualitative and semi-quantitative assessment.",
+      "subcategory": "Slovakia/NBÚ",
+      "tags": [
+        "risk-management",
+        "methodology",
+        "slovak-language"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "Slovakia/NBÚ",
+      "notes": "Version 2.0, in force from 1 September 2025; supports Act No. 69/2018 on cybersecurity.",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "National Cybersecurity Authorities & Standards",
+      "name": "Priročnik kibernetske varnosti",
+      "url": "https://www.gov.si/assets/vladne-sluzbe/URSIV/Datoteke/Prirocnik-kibernetske-varnosti.pdf",
+      "description": "Slovenia's cybersecurity handbook for obligated entities and other organisations, covering security documentation, incident response and crisis communication.",
+      "subcategory": "Slovenia/URSIV",
+      "tags": [
+        "nis2",
+        "handbook",
+        "slovenian-language"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "Slovenia/URSIV",
+      "notes": "Second edition, December 2025, aligned with the national NIS2 law (ZInfV-1).",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "National Cybersecurity Authorities & Standards",
+      "name": "ZInfV-1 Obligations and Support",
+      "url": "https://www.gov.si/teme/obveznosti-in-podpora-zavezancem-po-zakonu-o-informacijski-varnosti-zinfv-1/",
+      "description": "Slovenian government page collecting instructions and materials for organisations with duties under the national information security act.",
+      "subcategory": "Slovenia/URSIV",
+      "tags": [
+        "nis2",
+        "guidance",
+        "slovenian-language"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "Slovenia/URSIV",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
+    },
+    {
+      "category": "National Cybersecurity Authorities & Standards",
+      "name": "MCFFS 2026:11 Security Measures and Management Training",
+      "url": "https://www.mcf.se/contentassets/5bf554ffb4404abc99467124edead886/mcffs-2026-11.pdf",
+      "description": "Sweden's regulations and general advice on security measures and management training for essential and important entities under the Cybersecurity Act.",
+      "subcategory": "Sweden/MCF",
+      "tags": [
+        "nis2",
+        "regulation",
+        "swedish-language"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "Sweden/MCF",
+      "notes": "Decided 15 June 2026 by Myndigheten för civilt försvar, formerly MSB. Listed as legal text because it carries the technical requirements.",
+      "confidence": "high",
+      "last_verified": "2026-12-22"
     }
   ]
 }
