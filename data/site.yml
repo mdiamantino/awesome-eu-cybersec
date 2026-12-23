@@ -6,6 +6,9 @@
 #   category        every entry of that data/categories.yml slug
 #   subcategories   only these subcategories of `category`
 #   regulation      also pull in matches from REGULATIONS in scripts/build.py
+#   hue             ink colour of the page, as an OKLCH hue angle
+#   act             the legal act; pages that have one lead the home page
+#   blurb           one line for the home page
 #
 # {n} in a description is replaced by the entry count. Aim for titles up to 60
 # characters and descriptions of 110 to 160; the build fails outside the limits.
@@ -17,6 +20,9 @@ home:
 pages:
   - slug: nis2
     nav: "NIS2"
+    hue: 20
+    act: "Directive (EU) 2022/2555"
+    blurb: "Risk management and incident reporting for essential and important entities, written into each Member State's own law."
     category: governance-risk-policy
     subcategories: ["NIS2"]
     regulation: "NIS2"
@@ -31,6 +37,9 @@ pages:
 
   - slug: dora
     nav: "DORA"
+    hue: 355
+    act: "Regulation (EU) 2022/2554"
+    blurb: "Digital resilience for banks, insurers and other financial entities. It has applied since 17 January 2025."
     category: dora
     regulation: "DORA"
     title: "DORA Compliance Resources: Register, TLPT, Reporting"
@@ -44,6 +53,9 @@ pages:
 
   - slug: cyber-resilience-act
     nav: "Cyber Resilience Act"
+    hue: 330
+    act: "Regulation (EU) 2024/2847"
+    blurb: "Security of products with digital elements. Reporting duties apply now, the main obligations from 11 December 2027."
     category: cra-supply-chain
     regulation: "Cyber Resilience Act"
     title: "Cyber Resilience Act (CRA) Tools and SBOM Guidance"
@@ -57,6 +69,9 @@ pages:
 
   - slug: gdpr
     nav: "GDPR and privacy tech"
+    hue: 300
+    act: "Regulation (EU) 2016/679"
+    blurb: "Impact assessments, anonymisation and security of processing."
     category: governance-risk-policy
     subcategories: ["GDPR and PETs"]
     regulation: "GDPR"
@@ -70,6 +85,9 @@ pages:
 
   - slug: ai-act
     nav: "EU AI Act"
+    hue: 272
+    act: "Regulation (EU) 2024/1689"
+    blurb: "Working out which obligations apply, and gathering evidence for them."
     category: governance-risk-policy
     subcategories: ["EU AI Act"]
     regulation: "EU AI Act"
@@ -83,6 +101,9 @@ pages:
 
   - slug: eidas
     nav: "eIDAS and EUDI Wallet"
+    hue: 245
+    act: "Regulation (EU) 910/2014"
+    blurb: "The European wallet, electronic signatures and trust services."
     category: eidas-identity
     regulation: "eIDAS"
     title: "eIDAS 2 and EUDI Wallet: Open-Source Tools, Standards"
@@ -95,6 +116,9 @@ pages:
 
   - slug: cybersecurity-certification
     nav: "EU certification"
+    hue: 215
+    act: "Regulation (EU) 2019/881"
+    blurb: "EUCC and the national schemes that sit alongside it."
     category: governance-risk-policy
     subcategories: ["EU Certification and Governance Schemes"]
     regulation: "Cybersecurity Act certification"
@@ -108,6 +132,8 @@ pages:
 
   - slug: post-quantum-cryptography
     nav: "Post-quantum cryptography"
+    hue: 190
+    blurb: "The EU roadmap, algorithm advice from BSI, ANSSI and SOG-IS, and working code."
     category: cryptography-pqc
     regulation: "Post-quantum transition"
     title: "Post-Quantum Cryptography in the EU: Roadmap and Tools"
@@ -120,6 +146,8 @@ pages:
 
   - slug: sovereign-cloud
     nav: "Sovereign cloud"
+    hue: 205
+    blurb: "SecNumCloud, C5, ENS and Gaia-X, plus tooling hosted in the EU."
     category: sovereign-cloud
     title: "European Sovereign Cloud: Gaia-X, SecNumCloud, BSI C5"
     description: "{n} verified sovereign cloud resources: Gaia-X specifications, SecNumCloud, BSI C5 and ENS schemes, plus EU-hosted DevSecOps tools."
@@ -131,6 +159,8 @@ pages:
 
   - slug: ot-ics-security
     nav: "OT, ICS and critical infrastructure"
+    hue: 228
+    blurb: "Energy, transport, space and health, down to the hardware."
     category: cyber-physical
     title: "OT and ICS Security Resources for EU Critical Sectors"
     description: "{n} verified OT and ICS security resources for Europe: energy, transport, automotive, maritime, space, health and hardware auditing."
@@ -142,6 +172,8 @@ pages:
 
   - slug: 5g-telecom-security
     nav: "5G and telecom"
+    hue: 258
+    blurb: "The 5G Toolbox, open mobile stacks and submarine cables."
     category: telecom-5g
     regulation: "EECC and the 5G Toolbox"
     title: "5G and Telecom Security in the EU: Toolbox, Open RAN"
@@ -154,6 +186,8 @@ pages:
 
   - slug: threat-intelligence
     nav: "Threat intelligence"
+    hue: 286
+    blurb: "Sharing platforms, malware analysis, vulnerability data and advisory feeds."
     category: threat-intelligence
     title: "European Threat Intelligence: Open-Source Tools, Feeds"
     description: "{n} verified threat intelligence resources from Europe: MISP and other sharing platforms, malware sandboxes and CSIRT advisory feeds."
@@ -165,6 +199,8 @@ pages:
 
   - slug: cyber-ranges-training
     nav: "Training and cyber ranges"
+    hue: 315
+    blurb: "Ranges and competition platforms you can run, courses and the skills framework."
     category: training-cyber-ranges
     title: "Cyber Ranges, CTF and Security Training from Europe"
     description: "{n} verified cybersecurity training resources from Europe: open-source cyber ranges, CTF platforms, the ENISA skills framework and courses."
@@ -175,6 +211,8 @@ pages:
 
   - slug: national-authorities
     nav: "National authorities"
+    hue: 342
+    blurb: "The agencies country by country, with their main standards and guides."
     category: national-authorities
     title: "National Cybersecurity Authorities in Europe by Country"
     description: "National cybersecurity authorities in Europe and their main standards, guides and tools: {n} verified entries covering BSI, ANSSI, ACN and others."
