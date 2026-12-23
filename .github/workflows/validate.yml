@@ -21,3 +21,6 @@ jobs:
 
       - name: Check generated files are in sync
         run: python scripts/build.py --check --repo "${{ github.repository }}"
+
+      - name: Check the website builds
+        run: python scripts/build_site.py --repo "${{ github.repository }}"
