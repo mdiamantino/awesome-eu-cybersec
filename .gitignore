@@ -6,3 +6,4 @@ venv/
 .env
 graft/
 link-report.json
+_site/

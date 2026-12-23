@@ -1,0 +1,198 @@
+# Page definitions for the static site built by scripts/build_site.py.
+#
+# Each page answers one search intent, so categories that coincide with a single
+# regulation (DORA, CRA, eIDAS) get one page rather than two competing ones.
+#
+#   category        every entry of that data/categories.yml slug
+#   subcategories   only these subcategories of `category`
+#   regulation      also pull in matches from REGULATIONS in scripts/build.py
+#
+# {n} in a description is replaced by the entry count. Aim for titles up to 60
+# characters and descriptions of 110 to 160; the build fails outside the limits.
+
+home:
+  title: "EU Cybersecurity Resources: NIS2, DORA, CRA, eIDAS"
+  description: "Free index of {n} verified EU cybersecurity resources: open-source tools, standards and official guidance for NIS2, DORA, the CRA, GDPR and eIDAS."
+
+pages:
+  - slug: nis2
+    nav: "NIS2"
+    category: governance-risk-policy
+    subcategories: ["NIS2"]
+    regulation: "NIS2"
+    title: "NIS2 Tools, Guidance and National Resources"
+    description: "{n} verified NIS2 resources: ENISA technical guidance, national authority guides from across the EU, and open-source compliance tools. Free, no sign-up."
+    intro: >-
+      NIS2, Directive (EU) 2022/2555, sets cybersecurity risk-management and
+      incident-reporting duties for essential and important entities. It is a
+      directive, so the binding detail sits in each Member State's own law. That is
+      why the national guides below matter as much as ENISA's EU-wide material:
+      start with the authority of the country you are established in.
+
+  - slug: dora
+    nav: "DORA"
+    category: dora
+    regulation: "DORA"
+    title: "DORA Compliance Resources: Register, TLPT, Reporting"
+    description: "{n} verified DORA resources: register of information templates, TLPT and TIBER-EU guidance, incident reporting standards and supervisor FAQs."
+    intro: >-
+      DORA, Regulation (EU) 2022/2554, has applied to financial entities in the EU
+      since 17 January 2025. These are the working materials: templates and
+      validation rules for the register of information, threat-led penetration
+      testing standards, major-incident classification and reporting, and the
+      guidance published by the European and national supervisors.
+
+  - slug: cyber-resilience-act
+    nav: "Cyber Resilience Act"
+    category: cra-supply-chain
+    regulation: "Cyber Resilience Act"
+    title: "Cyber Resilience Act (CRA) Tools and SBOM Guidance"
+    description: "{n} verified Cyber Resilience Act resources: CRA implementation guidance, conformity assessment, SBOM tooling and vulnerability disclosure."
+    intro: >-
+      The Cyber Resilience Act, Regulation (EU) 2024/2847, covers products with
+      digital elements placed on the EU market. Manufacturers' reporting duties have
+      applied since 11 September 2026, and the main obligations follow on 11 December
+      2027. This page collects implementation guidance, conformity assessment
+      material, SBOM tooling and coordinated vulnerability disclosure resources.
+
+  - slug: gdpr
+    nav: "GDPR and privacy tech"
+    category: governance-risk-policy
+    subcategories: ["GDPR and PETs"]
+    regulation: "GDPR"
+    title: "GDPR Tools and Privacy-Enhancing Technologies"
+    description: "{n} verified resources for the security side of GDPR: impact assessment software, anonymisation tools and guidance from European bodies."
+    intro: >-
+      The GDPR, Regulation (EU) 2016/679, asks for security appropriate to the risk
+      and for impact assessments where processing is high-risk. This page is limited
+      to material that helps with that technical work: assessment software,
+      anonymisation and other privacy-enhancing technologies.
+
+  - slug: ai-act
+    nav: "EU AI Act"
+    category: governance-risk-policy
+    subcategories: ["EU AI Act"]
+    regulation: "EU AI Act"
+    title: "EU AI Act Compliance Tools and Assessment Resources"
+    description: "{n} verified EU AI Act resources: the Commission's compliance checker, conformity assessment procedures and open-source evaluation tools."
+    intro: >-
+      The EU AI Act, Regulation (EU) 2024/1689, applies in stages according to the
+      risk an AI system presents. These resources help establish which obligations
+      apply and gather the evidence for them, from the European Commission's own
+      service desk to open-source evaluation frameworks.
+
+  - slug: eidas
+    nav: "eIDAS and EUDI Wallet"
+    category: eidas-identity
+    regulation: "eIDAS"
+    title: "eIDAS 2 and EUDI Wallet: Open-Source Tools, Standards"
+    description: "{n} verified eIDAS resources: EU Digital Identity Wallet code and test suites, e-signature libraries, ETSI standards and trusted lists."
+    intro: >-
+      eIDAS, Regulation (EU) 910/2014 as amended by Regulation (EU) 2024/1183,
+      governs trust services and introduces the European Digital Identity Wallet.
+      Listed here are wallet implementations and test suites, signature validation
+      tooling, the ETSI and CEN standards behind them, and the EU trusted lists.
+
+  - slug: cybersecurity-certification
+    nav: "EU certification"
+    category: governance-risk-policy
+    subcategories: ["EU Certification and Governance Schemes"]
+    regulation: "Cybersecurity Act certification"
+    title: "EU Cybersecurity Certification: EUCC, EUCS, SecNumCloud"
+    description: "{n} verified resources on European cybersecurity certification: EUCC, the EUCS cloud scheme, SecNumCloud and Common Criteria."
+    intro: >-
+      The Cybersecurity Act, Regulation (EU) 2019/881, created the framework for
+      EU-wide certification schemes. EUCC, built on Common Criteria, was the first to
+      be adopted. National schemes such as SecNumCloud remain important alongside it,
+      so both levels are listed here.
+
+  - slug: post-quantum-cryptography
+    nav: "Post-quantum cryptography"
+    category: cryptography-pqc
+    regulation: "Post-quantum transition"
+    title: "Post-Quantum Cryptography in the EU: Roadmap and Tools"
+    description: "{n} verified resources on European cryptography: the EU post-quantum roadmap, BSI, ANSSI and SOG-IS recommendations, and open-source code."
+    intro: >-
+      The Commission's Recommendation (EU) 2024/1101 asked Member States to coordinate
+      their move to post-quantum cryptography. This page gathers the resulting policy,
+      the algorithm recommendations of BSI, ANSSI and SOG-IS, Common Criteria and EUCC
+      material, and open-source implementations with European roots.
+
+  - slug: sovereign-cloud
+    nav: "Sovereign cloud"
+    category: sovereign-cloud
+    title: "European Sovereign Cloud: Gaia-X, SecNumCloud, BSI C5"
+    description: "{n} verified sovereign cloud resources: Gaia-X specifications, SecNumCloud, BSI C5 and ENS schemes, plus EU-hosted DevSecOps tools."
+    intro: >-
+      There is no single definition of a sovereign cloud in Europe. In practice it is
+      settled by national qualification schemes such as SecNumCloud, C5 and ENS, and
+      by architecture work such as Gaia-X. This page lists both, together with
+      EU-hosted development tooling and public code from European administrations.
+
+  - slug: ot-ics-security
+    nav: "OT, ICS and critical infrastructure"
+    category: cyber-physical
+    title: "OT and ICS Security Resources for EU Critical Sectors"
+    description: "{n} verified OT and ICS security resources for Europe: energy, transport, automotive, maritime, space, health and hardware auditing."
+    intro: >-
+      Energy, transport, space and health are among the critical sectors named in the
+      NIS2 annexes, and each has sector rules and tools of its own. This page covers
+      industrial control systems, vehicles, ports, satellites and hospitals, plus the
+      hardware and embedded auditing methods they share.
+
+  - slug: 5g-telecom-security
+    nav: "5G and telecom"
+    category: telecom-5g
+    regulation: "EECC and the 5G Toolbox"
+    title: "5G and Telecom Security in the EU: Toolbox, Open RAN"
+    description: "{n} verified telecom security resources: the EU 5G Toolbox, Open RAN and 6G research, submarine cable resilience and incident reporting."
+    intro: >-
+      The EU 5G Toolbox sets out common measures for reducing the risks of 5G networks.
+      Around it sit ENISA's technical guidance, telecom incident reporting, open-source
+      mobile network stacks used for research, and a growing body of work on
+      protecting submarine cables.
+
+  - slug: threat-intelligence
+    nav: "Threat intelligence"
+    category: threat-intelligence
+    title: "European Threat Intelligence: Open-Source Tools, Feeds"
+    description: "{n} verified threat intelligence resources from Europe: MISP and other sharing platforms, malware sandboxes and CSIRT advisory feeds."
+    intro: >-
+      Much of the open-source tooling used for threat intelligence was built by
+      European CSIRTs, CIRCL and CERT Polska above all. This page lists sharing
+      platforms, malware analysis tools, vulnerability databases, national advisory
+      feeds and incident-response software.
+
+  - slug: cyber-ranges-training
+    nav: "Training and cyber ranges"
+    category: training-cyber-ranges
+    title: "Cyber Ranges, CTF and Security Training from Europe"
+    description: "{n} verified cybersecurity training resources from Europe: open-source cyber ranges, CTF platforms, the ENISA skills framework and courses."
+    intro: >-
+      European universities and agencies publish cyber range platforms and competition
+      infrastructure that anyone can run. They are listed here with the European
+      Cybersecurity Skills Framework and official awareness programmes.
+
+  - slug: national-authorities
+    nav: "National authorities"
+    category: national-authorities
+    title: "National Cybersecurity Authorities in Europe by Country"
+    description: "National cybersecurity authorities in Europe and their main standards, guides and tools: {n} verified entries covering BSI, ANSSI, ACN and others."
+    intro: >-
+      Each EU Member State has its own cybersecurity authority, with its own standards
+      and often its own language. This page has one section per authority, limited to
+      flagship frameworks, guides and tools rather than everything they publish.
+
+# One page for each country with at least this many entries.
+country_minimum: 5
+country_agencies:
+  Germany: "BSI"
+  France: "ANSSI"
+  Luxembourg: "CIRCL"
+  Netherlands: "NCSC-NL"
+  Italy: "ACN"
+  Poland: "CERT Polska"
+  Ireland: "NCSC"
+  Spain: "CCN-CERT"
+  Czechia: "NÚKIB"
+  Belgium: "CCB"

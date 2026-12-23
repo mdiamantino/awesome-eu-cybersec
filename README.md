@@ -1,7 +1,17 @@
 # Awesome EU Cybersecurity [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 
-> The regulations, certification schemes, agency standards and open-source tools
-> that the European cybersecurity ecosystem actually runs on.
+> A curated list of EU cybersecurity regulations, standards, official guidance and
+> open-source tools for NIS2, DORA, the Cyber Resilience Act (CRA), GDPR, the AI Act
+> and eIDAS.
+
+**[Browse the website](https://mdiamantino.github.io/awesome-eu-cybersec/)** by regulation or country:
+[NIS2](https://mdiamantino.github.io/awesome-eu-cybersec/nis2/) ·
+[DORA](https://mdiamantino.github.io/awesome-eu-cybersec/dora/) ·
+[Cyber Resilience Act](https://mdiamantino.github.io/awesome-eu-cybersec/cyber-resilience-act/) ·
+[EU AI Act](https://mdiamantino.github.io/awesome-eu-cybersec/ai-act/) ·
+[eIDAS and EUDI Wallet](https://mdiamantino.github.io/awesome-eu-cybersec/eidas/) ·
+[Post-quantum cryptography](https://mdiamantino.github.io/awesome-eu-cybersec/post-quantum-cryptography/) ·
+[National authorities](https://mdiamantino.github.io/awesome-eu-cybersec/national-authorities/)
 
 [![Validate](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/validate.yml/badge.svg)](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/validate.yml)
 [![Link check](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/link-check.yml/badge.svg)](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/link-check.yml)
