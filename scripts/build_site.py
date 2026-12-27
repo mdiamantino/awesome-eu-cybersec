@@ -54,7 +54,7 @@ COUNTRY_HUES = (245, 272, 20, 215, 190, 342, 205, 355, 300, 330)
 # Europe as a tile grid: (code, name, column, row). Tiles sit roughly where the
 # country does. EU members without an entry still get a tile, so gaps are visible.
 TILES = (
-    ("NO", "Norway", 5, 1), ("SE", "Sweden", 6, 1), ("FI", "Finland", 7, 1),
+    ("IS", "Iceland", 1, 1), ("NO", "Norway", 5, 1), ("SE", "Sweden", 6, 1), ("FI", "Finland", 7, 1),
     ("IE", "Ireland", 1, 2), ("UK", "United Kingdom", 2, 2), ("DK", "Denmark", 5, 2),
     ("EE", "Estonia", 7, 2),
     ("NL", "Netherlands", 4, 3), ("DE", "Germany", 5, 3), ("PL", "Poland", 6, 3),
