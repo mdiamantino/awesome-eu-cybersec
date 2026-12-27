@@ -622,3 +622,29 @@ entries:
     it carries the technical requirements.
   confidence: high
   last_verified: '2026-12-22'
+- name: CERT Bulgaria
+  url: https://www.govcert.bg/en/
+  description: Bulgaria's national CSIRT, publishing vulnerability warnings and security advice and receiving
+    incident reports under the national Cybersecurity Act.
+  subcategory: Bulgaria/CERT Bulgaria
+  tags:
+  - csirt
+  - incident-reporting
+  - advisories
+  entry_type: Organisation
+  country_or_body: Bulgaria/CERT Bulgaria
+  confidence: high
+  last_verified: '2026-12-27'
+- name: Leiðbeiningar í atvikum
+  url: https://cert.is/leidbeiningar-i-atvikum/
+  description: Guidance from Iceland's national CERT on responding to and reporting cyber incidents, organised
+    by incident type for individuals, companies and institutions.
+  subcategory: Iceland/CERT-IS
+  tags:
+  - incident-response
+  - incident-reporting
+  - icelandic-language
+  entry_type: Guideline
+  country_or_body: Iceland/CERT-IS
+  confidence: high
+  last_verified: '2026-12-27'

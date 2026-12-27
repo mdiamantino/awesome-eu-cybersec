@@ -62,8 +62,9 @@ bounces through Radware bot protection rather than having moved, and the Dutch
 telecom decree redirects from its stable `BWBR` permalink to a dated
 consolidation that will itself age out.
 
-The link check also runs weekly on a schedule, so rot surfaces as an issue rather
-than as a reader's dead end.
+On a pull request the link check covers only the URLs that change adds or edits.
+The whole list is checked weekly on a schedule, so rot surfaces there rather than
+as a reader's dead end or as a failure on someone else's contribution.
 
 ## Known limitations
 

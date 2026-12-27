@@ -3,16 +3,22 @@
 
 Run:  python scripts/check_links.py [--only <category-slug>] [--concurrency 8]
       python scripts/check_links.py --json report.json
+      python scripts/check_links.py --changed-since origin/main
 
 A HEAD request is tried first; hosts that reject HEAD are retried with a ranged
 GET. Agency sites frequently sit behind bot protection, so 403 and 405 are
-reported separately from genuine breakage and do not fail the run.
+reported separately from genuine breakage and do not fail the run. A host that
+does not answer at all is tried a second time before it counts as broken.
+
+Pull requests use --changed-since, so a contributor is only asked about the URLs
+they added or changed. The weekly run covers the whole list.
 """
 from __future__ import annotations
 
 import argparse
 import asyncio
 import json
+import subprocess
 import sys
 from pathlib import Path
 from dataclasses import asdict, dataclass
@@ -23,8 +29,9 @@ from dataclasses import asdict, dataclass
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import httpx
+import yaml
 
-from common import load_all
+from common import ROOT, load_all
 
 # Several agency sites (bsi.bund.de, ccn-cert.cni.es) answer a bare HEAD with a
 # 400 or 500 and serve the same URL over GET, so a browser UA plus a GET retry is
@@ -42,6 +49,8 @@ SOFT_STATUSES = {401, 403, 405, 406, 429, 455}
 # even though the chain is valid for anyone who trusts that CA. Worth reporting,
 # not worth failing a build over.
 TLS_MARKERS = ("certificate", "ssl", "tls")
+
+RETRY_DELAY = 5.0  # seconds before giving an unresponsive host its second chance
 
 
 @dataclass
@@ -73,7 +82,30 @@ class Result:
         return "broken"
 
 
+def urls_at(ref: str) -> set[str]:
+    """Every URL listed in data/resources/ at a git revision."""
+
+    def git(*args: str) -> str:
+        return subprocess.run(
+            ["git", *args], cwd=ROOT, check=True, capture_output=True, text=True, encoding="utf-8"
+        ).stdout
+
+    urls: set[str] = set()
+    for path in git("ls-tree", "--name-only", ref, "data/resources/").splitlines():
+        doc = yaml.safe_load(git("show", f"{ref}:{path}")) or {}
+        urls.update(entry["url"] for entry in doc.get("entries") or [])
+    return urls
+
+
 async def check(client: httpx.AsyncClient, entry: dict, category: str, sem: asyncio.Semaphore) -> Result:
+    result = await attempt(client, entry, category, sem)
+    if result.status is None and result.state == "broken":
+        await asyncio.sleep(RETRY_DELAY)
+        result = await attempt(client, entry, category, sem)
+    return result
+
+
+async def attempt(client: httpx.AsyncClient, entry: dict, category: str, sem: asyncio.Semaphore) -> Result:
     url = entry["url"]
     async with sem:
         for method in ("HEAD", "GET"):
@@ -93,18 +125,23 @@ async def check(client: httpx.AsyncClient, entry: dict, category: str, sem: asyn
     return Result(entry["name"], url, category, None, "unreachable")
 
 
-async def run(only: str | None, concurrency: int) -> list[Result]:
+async def run(only: str | None, concurrency: int, known: set[str]) -> list[Result]:
     categories, entries_by_slug = load_all()
     targets = [
         (entry, c.name)
         for c in categories
         if only in (None, c.slug)
         for entry in entries_by_slug[c.slug]
+        if entry["url"] not in known
     ]
     sem = asyncio.Semaphore(concurrency)
     limits = httpx.Limits(max_connections=concurrency)
     async with httpx.AsyncClient(
-        follow_redirects=True, timeout=30.0, headers={"User-Agent": UA}, limits=limits, verify=True
+        follow_redirects=True,
+        timeout=httpx.Timeout(30.0, connect=15.0),
+        headers={"User-Agent": UA},
+        limits=limits,
+        verify=True,
     ) as client:
         return await asyncio.gather(*(check(client, e, c, sem) for e, c in targets))
 
@@ -112,6 +149,9 @@ async def run(only: str | None, concurrency: int) -> list[Result]:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--only", help="limit to one category slug")
+    parser.add_argument(
+        "--changed-since", metavar="REF", help="only check URLs that are not in the list at this git revision"
+    )
     parser.add_argument("--concurrency", type=int, default=8)
     parser.add_argument("--json", dest="json_out", help="write the full report here")
     parser.add_argument(
@@ -119,7 +159,8 @@ def main() -> int:
     )
     args = parser.parse_args()
 
-    results = asyncio.run(run(args.only, args.concurrency))
+    known = urls_at(args.changed_since) if args.changed_since else set()
+    results = asyncio.run(run(args.only, args.concurrency, known))
     broken = [r for r in results if r.state == "broken"]
     blocked = [r for r in results if r.state == "blocked"]
     untrusted = [r for r in results if r.state == "untrusted-tls"]

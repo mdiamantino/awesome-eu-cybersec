@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 319,
+  "count": 324,
   "entries": [
     {
       "category": "Governance, Risk & Policy Mapping",
@@ -731,6 +731,40 @@
       "last_verified": "2026-12-22"
     },
     {
+      "category": "Financial Sector Resilience (DORA)",
+      "name": "Central Bank of Ireland DORA Registers of Information",
+      "url": "https://www.centralbank.ie/regulation/digital-operational-resilience-act-dora/reporting-registers-of-information",
+      "description": "Instructions from Ireland's financial supervisor for submitting DORA registers of information through its portal, covering the file format, naming, submission window and common upload errors.",
+      "subcategory": "ICT Third-Party Risk Registers",
+      "tags": [
+        "dora",
+        "register-of-information",
+        "xbrl"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "Ireland/Central Bank of Ireland",
+      "notes": "Last updated 29 January 2026, for the March 2026 submission; check the page for the next window.",
+      "confidence": "high",
+      "last_verified": "2026-12-27"
+    },
+    {
+      "category": "Financial Sector Resilience (DORA)",
+      "name": "CSSF Guide to Submitting the DORA Register of Information",
+      "url": "https://www.cssf.lu/wp-content/uploads/CSSF-guide-for-submission-of-RoI.pdf",
+      "description": "Guide from Luxembourg's financial supervisor to the package structure, file naming, field formats and validation rules of DORA registers of information.",
+      "subcategory": "ICT Third-Party Risk Registers",
+      "tags": [
+        "dora",
+        "register-of-information",
+        "xbrl"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "Luxembourg/CSSF",
+      "notes": "Version 1.0, dated 23 April 2025.",
+      "confidence": "high",
+      "last_verified": "2026-12-27"
+    },
+    {
       "category": "Software Supply Chain & Product Security (CRA)",
       "name": "BSI Cyber Resilience Act Guidance",
       "url": "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Cyber_Resilience_Act/cyber_resilience_act.html",
@@ -1149,6 +1183,25 @@
       "country_or_body": "EU/ENISA",
       "confidence": "high",
       "last_verified": "2026-12-22"
+    },
+    {
+      "category": "Software Supply Chain & Product Security (CRA)",
+      "name": "CRA-Akte Muster",
+      "url": "https://github.com/WestLabsAI/cra-akte-muster",
+      "description": "German-language templates for manufacturers under the EU Cyber Resilience Act, covering a security.txt file, a coordinated vulnerability disclosure policy and an Article 14 reporting checklist.",
+      "subcategory": "Coordinated Vulnerability Disclosure",
+      "tags": [
+        "cra",
+        "cvd",
+        "vulnerability-reporting",
+        "german-language"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "Germany/WestLabs AI",
+      "license": "CC-BY-4.0",
+      "notes": "Published by WestLabs AI, a brand of WS West Solar UG, which also sells a paid CRA documentation pack; everything in this repository is free to use on its own.",
+      "confidence": "medium",
+      "last_verified": "2026-12-27"
     },
     {
       "category": "Sovereign Identity & Trust (eIDAS)",
@@ -5346,6 +5399,38 @@
       "notes": "Decided 15 June 2026 by Myndigheten för civilt försvar, formerly MSB. Listed as legal text because it carries the technical requirements.",
       "confidence": "high",
       "last_verified": "2026-12-22"
+    },
+    {
+      "category": "National Cybersecurity Authorities & Standards",
+      "name": "CERT Bulgaria",
+      "url": "https://www.govcert.bg/en/",
+      "description": "Bulgaria's national CSIRT, publishing vulnerability warnings and security advice and receiving incident reports under the national Cybersecurity Act.",
+      "subcategory": "Bulgaria/CERT Bulgaria",
+      "tags": [
+        "csirt",
+        "incident-reporting",
+        "advisories"
+      ],
+      "entry_type": "Organisation",
+      "country_or_body": "Bulgaria/CERT Bulgaria",
+      "confidence": "high",
+      "last_verified": "2026-12-27"
+    },
+    {
+      "category": "National Cybersecurity Authorities & Standards",
+      "name": "Leiðbeiningar í atvikum",
+      "url": "https://cert.is/leidbeiningar-i-atvikum/",
+      "description": "Guidance from Iceland's national CERT on responding to and reporting cyber incidents, organised by incident type for individuals, companies and institutions.",
+      "subcategory": "Iceland/CERT-IS",
+      "tags": [
+        "incident-response",
+        "incident-reporting",
+        "icelandic-language"
+      ],
+      "entry_type": "Guideline",
+      "country_or_body": "Iceland/CERT-IS",
+      "confidence": "high",
+      "last_verified": "2026-12-27"
     }
   ]
 }

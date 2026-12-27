@@ -15,8 +15,8 @@
 
 [![Validate](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/validate.yml/badge.svg)](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/validate.yml)
 [![Link check](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/link-check.yml/badge.svg)](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/link-check.yml)
-[![Entries](https://img.shields.io/badge/entries-319-0B5FFF)](#contents)
-[![Countries](https://img.shields.io/badge/countries%20%26%20bodies-29-0B5FFF)](#coverage)
+[![Entries](https://img.shields.io/badge/entries-324-0B5FFF)](#contents)
+[![Countries](https://img.shields.io/badge/countries%20%26%20bodies-31-0B5FFF)](#coverage)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE)
 
 Europe has spent the last few years turning cybersecurity into law. NIS2 for
@@ -87,16 +87,16 @@ Worth a second look before you rely on it.
   - [GDPR and PETs](#gdpr-and-pets) (5)
   - [EU AI Act](#eu-ai-act) (6)
   - [EU Certification and Governance Schemes](#eu-certification-and-governance-schemes) (3)
-- [🏦 Financial Sector Resilience (DORA)](#-financial-sector-resilience-dora) (23)
-  - [ICT Third-Party Risk Registers](#ict-third-party-risk-registers) (6)
+- [🏦 Financial Sector Resilience (DORA)](#-financial-sector-resilience-dora) (25)
+  - [ICT Third-Party Risk Registers](#ict-third-party-risk-registers) (8)
   - [Threat-Led Penetration Testing](#threat-led-penetration-testing) (8)
   - [Incident Classification and Reporting](#incident-classification-and-reporting) (5)
   - [DORA Implementation Guidance](#dora-implementation-guidance) (4)
-- [📦 Software Supply Chain & Product Security (CRA)](#-software-supply-chain--product-security-cra) (25)
+- [📦 Software Supply Chain & Product Security (CRA)](#-software-supply-chain--product-security-cra) (26)
   - [CRA Implementation Guidance](#cra-implementation-guidance) (8)
   - [Conformity Assessment](#conformity-assessment) (3)
   - [SBOM and Vulnerability Handling](#sbom-and-vulnerability-handling) (8)
-  - [Coordinated Vulnerability Disclosure](#coordinated-vulnerability-disclosure) (6)
+  - [Coordinated Vulnerability Disclosure](#coordinated-vulnerability-disclosure) (7)
 - [🪪 Sovereign Identity & Trust (eIDAS)](#-sovereign-identity--trust-eidas) (29)
   - [Signature and Trust-Service Tooling](#signature-and-trust-service-tooling) (8)
   - [EUDI Wallet Implementations and Testing](#eudi-wallet-implementations-and-testing) (10)
@@ -135,8 +135,9 @@ Worth a second look before you rely on it.
   - [Competitions and CTF Infrastructure](#competitions-and-ctf-infrastructure) (9)
   - [Skills and Competency Frameworks](#skills-and-competency-frameworks) (5)
   - [Awareness and Workforce Training](#awareness-and-workforce-training) (9)
-- [🇪🇺 National Cybersecurity Authorities & Standards](#-national-cybersecurity-authorities--standards) (46)
+- [🇪🇺 National Cybersecurity Authorities & Standards](#-national-cybersecurity-authorities--standards) (48)
   - [Austria/A-SIT](#austriaa-sit) (1)
+  - [Bulgaria/CERT Bulgaria](#bulgariacert-bulgaria) (1)
   - [Croatia/ZSIS](#croatiazsis) (1)
   - [Cyprus/DSA](#cyprusdsa) (1)
   - [Czechia/NÚKIB](#czechianúkib) (2)
@@ -149,6 +150,7 @@ Worth a second look before you rely on it.
   - [Germany/BSI](#germanybsi) (3)
   - [Greece/NCSA](#greecencsa) (2)
   - [Hungary/NKI](#hungarynki) (1)
+  - [Iceland/CERT-IS](#icelandcert-is) (1)
   - [Ireland/NCSC](#irelandncsc) (3)
   - [Italy/ACN](#italyacn) (3)
   - [Latvia/CERT.LV](#latviacertlv) (1)
@@ -216,8 +218,12 @@ Regulation (EU) 2022/2554 implementation: registers of information for ICT third
 
 ### ICT Third-Party Risk Registers
 
+- [Central Bank of Ireland DORA Registers of Information](https://www.centralbank.ie/regulation/digital-operational-resilience-act-dora/reporting-registers-of-information) - Instructions from Ireland's financial supervisor for submitting DORA registers of information through its portal, covering the file format, naming, submission window and common upload errors. 🇮🇪 `Ireland/Central Bank of Ireland` `Guideline`
+  <br><sub>Last updated 29 January 2026, for the March 2026 submission; check the page for the next window.</sub>
 - [CSSF Guidance on ESA Error Messages for the DORA Register](https://www.cssf.lu/wp-content/uploads/Guidance-for-interpretation-and-resolution-of-ESA-error-messages-related-to-the-DORA-register.pdf) - Guidance from Luxembourg's financial supervisor explaining the ESAs' error and warning codes for DORA registers of information and how to resolve them. 🇱🇺 `Luxembourg/CSSF` `Guideline`
   <br><sub>Version 1.0, dated 15 May 2025.</sub>
+- [CSSF Guide to Submitting the DORA Register of Information](https://www.cssf.lu/wp-content/uploads/CSSF-guide-for-submission-of-RoI.pdf) - Guide from Luxembourg's financial supervisor to the package structure, file naming, field formats and validation rules of DORA registers of information. 🇱🇺 `Luxembourg/CSSF` `Guideline`
+  <br><sub>Version 1.0, dated 23 April 2025.</sub>
 - [DORA Register of Information ITS](https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/operational-resilience/implementing-technical-standards-establish-templates-register-information) - The EBA page publishes implementing technical standards for DORA registers of contractual ICT arrangements. 🇪🇺 `EU/EBA` `Standard`
 - [DORA Registers of Information Templates](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act/preparation-dora-application) - The European Supervisory Authorities provide templates for DORA ICT third-party registers of information. 🇪🇺 `EU/ESAs` `Standard`
 - [EBA Reporting Framework 3.5](https://www.eba.europa.eu/risk-and-data-analysis/reporting/reporting-frameworks/reporting-framework-35) - EBA technical package of data point model, XBRL taxonomy and validation rules implementing the cross-sectoral DORA register-of-information reporting requirements. 🇪🇺 `EU/EBA` `Standard`
@@ -288,6 +294,8 @@ Regulation (EU) 2024/2847 implementation: conformity assessment, SBOM and vulner
 ### Coordinated Vulnerability Disclosure
 
 - [CERT-EU Coordinated Vulnerability Disclosure Policy](https://cert.europa.eu/coordinated-vulnerability-disclosure-policy) - CERT-EU's published disclosure timeline and process for vulnerabilities found in software used by EU institutions, bodies and agencies. 🇪🇺 `EU/CERT-EU` `Guideline`
+- [CRA-Akte Muster](https://github.com/WestLabsAI/cra-akte-muster) - German-language templates for manufacturers under the EU Cyber Resilience Act, covering a security.txt file, a coordinated vulnerability disclosure policy and an Article 14 reporting checklist. 🇩🇪 `Germany/WestLabs AI` `Guideline` `CC-BY-4.0` ⚠️
+  <br><sub>Published by WestLabs AI, a brand of WS West Solar UG, which also sells a paid CRA documentation pack; everything in this repository is free to use on its own.</sub>
 - [CSAF Distribution Toolset](https://github.com/gocsaf/csaf) - Go toolset originally built for Germany's BSI implementing a CSAF trusted provider, downloader, validator and aggregator for publishing vulnerability advisories. 🇩🇪 `Germany/BSI` `Tool` `[Open Source]` `Apache-2.0`
   <br><sub>Moved from the csaf-poc organisation; powers BSI's ISDuBA and the Online CSAF Provider Check.</sub>
 - [CSAF Validator Service](https://github.com/secvisogram/csaf-validator-service) - REST validation service built alongside BSI's Secvisogram that checks CSAF 2.0 documents against the schema used for EU vulnerability advisory publication. 🇩🇪 `Germany/BSI` `Tool` `[Open Source]` `Apache-2.0` ⚠️
@@ -651,6 +659,10 @@ One section per national authority, listing its flagship standards, frameworks a
 
 - [Österreichisches Informationssicherheitshandbuch](https://www.onlinesicherheit.gv.at/Services/Publikationen/Sicherheitshandbuecher/Oesterreichisches-Informationssicherheitshandbuch-BKA-A-SIT.html) - Austria's national information security handbook, published jointly by A-SIT and the Federal Chancellery, supporting ISMS implementation in government and industry. 🇦🇹 `Austria/A-SIT` `Guideline`
 
+### Bulgaria/CERT Bulgaria
+
+- [CERT Bulgaria](https://www.govcert.bg/en/) - Bulgaria's national CSIRT, publishing vulnerability warnings and security advice and receiving incident reports under the national Cybersecurity Act. 🇧🇬 `Bulgaria/CERT Bulgaria` `Organisation`
+
 ### Croatia/ZSIS
 
 - [Smjernice za provedbu samoprocjene kibernetičke sigurnosti](https://www.zsis.hr/UserDocsImages/Samoprocjena/Smjernice%20za%20provedbu%20samoprocjene%20kiberneti%C4%8Dke%20sigurnosti.pdf) - Croatia's guidelines for the cybersecurity self-assessment of important entities, setting out how to score risk-management measures and maturity trends. 🇭🇷 `Croatia/ZSIS` `Guideline`
@@ -714,6 +726,10 @@ One section per national authority, listing its flagship standards, frameworks a
 ### Hungary/NKI
 
 - [Hungarian National Cyber Security Center](https://en.nki.gov.hu/) - Hungary's national CSIRT under the Special Service for National Security, providing incident response, vulnerability testing and SOC services for government and critical infrastructure. 🇭🇺 `Hungary/NKI` `Organisation` ⚠️
+
+### Iceland/CERT-IS
+
+- [Leiðbeiningar í atvikum](https://cert.is/leidbeiningar-i-atvikum/) - Guidance from Iceland's national CERT on responding to and reporting cyber incidents, organised by incident type for individuals, companies and institutions. 🇮🇸 `Iceland/CERT-IS` `Guideline`
 
 ### Ireland/NCSC
 
@@ -801,13 +817,13 @@ One section per national authority, listing its flagship standards, frameworks a
 
 ## Coverage
 
-319 verified entries spanning 29 countries and EU bodies, 83 of them open-source tooling. The uneven distribution is real: some sectors have a mature European toolchain, others have a regulation and not much else yet.
+324 verified entries spanning 31 countries and EU bodies, 83 of them open-source tooling. The uneven distribution is real: some sectors have a mature European toolchain, others have a regulation and not much else yet.
 
 | Category | Entries |
 | --- | ---: |
 | Governance, Risk & Policy Mapping | 21 |
-| Financial Sector Resilience (DORA) | 23 |
-| Software Supply Chain & Product Security (CRA) | 25 |
+| Financial Sector Resilience (DORA) | 25 |
+| Software Supply Chain & Product Security (CRA) | 26 |
 | Sovereign Identity & Trust (eIDAS) | 29 |
 | Sovereign Cloud & DevSecOps | 25 |
 | Cyber-Physical Security | 38 |
@@ -815,18 +831,18 @@ One section per national authority, listing its flagship standards, frameworks a
 | Cryptography, Certification & Post-Quantum Readiness | 22 |
 | Threat Intelligence | 34 |
 | Training & Cyber Ranges | 28 |
-| National Cybersecurity Authorities & Standards | 46 |
+| National Cybersecurity Authorities & Standards | 48 |
 
 | Country or body | Entries |
 | --- | ---: |
 | 🇪🇺 EU | 145 |
-| 🇩🇪 Germany | 34 |
+| 🇩🇪 Germany | 35 |
 | 🇫🇷 France | 28 |
-| 🇱🇺 Luxembourg | 17 |
+| 🇱🇺 Luxembourg | 18 |
 | 🇳🇱 Netherlands | 14 |
 | 🇮🇹 Italy | 11 |
 | 🇵🇱 Poland | 10 |
-| 🇮🇪 Ireland | 8 |
+| 🇮🇪 Ireland | 9 |
 | 🇪🇸 Spain | 7 |
 | 🇨🇿 Czechia | 6 |
 | 🇧🇪 Belgium | 5 |
@@ -848,17 +864,19 @@ One section per national authority, listing its flagship standards, frameworks a
 | 🇭🇷 Croatia | 1 |
 | 🇨🇾 Cyprus | 1 |
 | 🇸🇰 Slovakia | 1 |
+| 🇧🇬 Bulgaria | 1 |
+| 🇮🇸 Iceland | 1 |
 
 | Resource type | Entries |
 | --- | ---: |
 | Tool | 93 |
-| Guideline | 83 |
+| Guideline | 87 |
 | Framework | 51 |
 | Standard | 37 |
 | Report | 14 |
 | Feed | 12 |
 | Certification Scheme | 10 |
-| Organisation | 8 |
+| Organisation | 9 |
 | Training | 8 |
 | Dataset | 3 |
 

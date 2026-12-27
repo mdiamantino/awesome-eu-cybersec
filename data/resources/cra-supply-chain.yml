@@ -350,3 +350,20 @@ entries:
   country_or_body: EU/ENISA
   confidence: high
   last_verified: '2026-12-22'
+- name: CRA-Akte Muster
+  url: https://github.com/WestLabsAI/cra-akte-muster
+  description: German-language templates for manufacturers under the EU Cyber Resilience Act, covering a
+    security.txt file, a coordinated vulnerability disclosure policy and an Article 14 reporting checklist.
+  subcategory: Coordinated Vulnerability Disclosure
+  tags:
+  - cra
+  - cvd
+  - vulnerability-reporting
+  - german-language
+  entry_type: Guideline
+  country_or_body: Germany/WestLabs AI
+  license: CC-BY-4.0
+  notes: Published by WestLabs AI, a brand of WS West Solar UG, which also sells a paid CRA documentation
+    pack; everything in this repository is free to use on its own.
+  confidence: medium
+  last_verified: '2026-12-27'

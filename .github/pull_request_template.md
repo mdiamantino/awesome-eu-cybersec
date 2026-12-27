@@ -1,3 +1,8 @@
+<!-- First pull request here? CI validates the schema, the scope rules and whether
+     the generated files are in sync; if the last one fails, run `make build` and
+     commit the result. If anything in the review is unclear, ask in a comment.
+     Once this is merged you will be added to CONTRIBUTORS.md. -->
+
 ## What this changes
 
 <!-- One or two lines. New entry, correction, removal, or tooling. -->
