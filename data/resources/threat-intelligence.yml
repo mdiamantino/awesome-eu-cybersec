@@ -16,7 +16,7 @@ entries:
   confidence: high
   last_verified: '2026-09-16'
 - name: CERT-FR Security Advisories
-  url: https://www.cert.ssi.gouv.fr/avis/
+  url: https://cert.cyber.gouv.fr/avis/
   description: Continuously updated advisory feed published by CERT-FR, the operational arm of France's
     national cybersecurity agency ANSSI.
   subcategory: Advisory Feeds and Reports
@@ -27,7 +27,7 @@ entries:
   entry_type: Feed
   country_or_body: France/CERT-FR
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
 - name: ENISA NIS360
   url: https://www.enisa.europa.eu/enisa-nis360-2026
   description: Annual ENISA report assessing the cybersecurity maturity and criticality of the sectors
@@ -210,9 +210,8 @@ entries:
   country_or_body: Luxembourg/CIRCL
   hosting_note: '[Open Source]'
   confidence: high
-  last_verified: '2026-09-16'
-  notes: Ships a licence file that GitHub does not map to an SPDX identifier; check the repository for
-    exact terms.
+  last_verified: '2026-12-22'
+  license: BSD-3-Clause
 - name: malduck
   url: https://github.com/CERT-Polska/malduck
   description: Python library from CERT Polska providing cryptography, decompression and memory-model
@@ -241,9 +240,9 @@ entries:
   country_or_body: Poland/CERT Polska
   hosting_note: '[Open Source]'
   confidence: high
-  last_verified: '2026-09-16'
-  notes: Ships a licence file that GitHub does not map to an SPDX identifier; check the repository for
-    exact terms.
+  last_verified: '2026-12-22'
+  notes: The licence file adds a special exception to the AGPL terms.
+  license: AGPL-3.0-or-later
 - name: Pandora
   url: https://github.com/pandora-analysis/pandora
   description: Analysis framework from CIRCL Luxembourg that inspects submitted files with multiple integrated
@@ -284,7 +283,9 @@ entries:
   country_or_body: Luxembourg/CIRCL
   hosting_note: '[Open Source]'
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
+  license: AGPL-3.0
+  repo: https://github.com/D4-project/d4-core
 - name: IntelMQ
   url: https://github.com/certtools/intelmq
   description: Message-queue-based system maintained by CERT.at for CSIRTs across Europe to collect, normalise
@@ -341,9 +342,8 @@ entries:
   country_or_body: Luxembourg/CIRCL
   hosting_note: '[Open Source]'
   confidence: high
-  last_verified: '2026-09-16'
-  notes: Ships a licence file that GitHub does not map to an SPDX identifier; check the repository for
-    exact terms.
+  last_verified: '2026-12-22'
+  license: CC0-1.0 OR BSD-2-Clause
 - name: n6
   url: https://github.com/CERT-Polska/n6
   description: System from CERT Polska with a REST API and web portal for collecting, managing and distributing
@@ -415,3 +415,68 @@ entries:
   confidence: high
   last_verified: '2026-09-16'
   license: AGPL-3.0
+- name: CERT-Bund CSAF Advisories
+  url: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  description: CSAF provider metadata for the advisory feeds of Germany's BSI, the entry point for automated
+    retrieval of its machine-readable security advisories.
+  subcategory: Advisory Feeds and Reports
+  tags:
+  - csaf
+  - advisories
+  - bsi
+  entry_type: Feed
+  country_or_body: Germany/BSI
+  confidence: high
+  last_verified: '2026-12-22'
+- name: INCIBE-CERT Advisory Feed
+  url: https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed
+  description: RSS feed of vulnerability advisories from INCIBE-CERT, run by Spain's National Cybersecurity
+    Institute.
+  subcategory: Advisory Feeds and Reports
+  tags:
+  - rss
+  - advisories
+  - spanish-language
+  entry_type: Feed
+  country_or_body: Spain/INCIBE
+  confidence: high
+  last_verified: '2026-12-22'
+- name: CSIRT Italia Feed
+  url: https://www.acn.gov.it/portale/feedrss/-/journal/rss/20119/723192
+  description: RSS feed of vulnerability alerts from CSIRT Italia, the national CSIRT within Italy's National
+    Cybersecurity Agency.
+  subcategory: Advisory Feeds and Reports
+  tags:
+  - rss
+  - advisories
+  - italian-language
+  entry_type: Feed
+  country_or_body: Italy/ACN
+  confidence: high
+  last_verified: '2026-12-22'
+- name: CERT.at Feed
+  url: https://www.cert.at/cert-at.de.all.rss_2.0.xml
+  description: Combined RSS feed of the German-language publications of CERT.at, the Austrian national
+    CERT, including its daily reports.
+  subcategory: Advisory Feeds and Reports
+  tags:
+  - rss
+  - daily-report
+  - german-language
+  entry_type: Feed
+  country_or_body: Austria/CERT.at
+  confidence: high
+  last_verified: '2026-12-22'
+- name: CERT Polska Feed
+  url: https://cert.pl/en/rss.xml
+  description: English RSS feed of CERT Polska posts, including vulnerability disclosures it coordinates
+    as the Polish national CSIRT.
+  subcategory: Advisory Feeds and Reports
+  tags:
+  - rss
+  - advisories
+  - cvd
+  entry_type: Feed
+  country_or_body: Poland/CERT Polska
+  confidence: high
+  last_verified: '2026-12-22'

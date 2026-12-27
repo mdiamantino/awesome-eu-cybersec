@@ -34,8 +34,18 @@ GENERATED = (
 
 HEADER = """# Awesome EU Cybersecurity [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 
-> The regulations, certification schemes, agency standards and open-source tools
-> that the European cybersecurity ecosystem actually runs on.
+> A curated list of EU cybersecurity regulations, standards, official guidance and
+> open-source tools for NIS2, DORA, the Cyber Resilience Act (CRA), GDPR, the AI Act
+> and eIDAS.
+
+**[Browse the website]({site})** by regulation or country:
+[NIS2]({site}nis2/) ·
+[DORA]({site}dora/) ·
+[Cyber Resilience Act]({site}cyber-resilience-act/) ·
+[EU AI Act]({site}ai-act/) ·
+[eIDAS and EUDI Wallet]({site}eidas/) ·
+[Post-quantum cryptography]({site}post-quantum-cryptography/) ·
+[National authorities]({site}national-authorities/)
 
 [![Validate](https://github.com/{repo}/actions/workflows/validate.yml/badge.svg)](https://github.com/{repo}/actions/workflows/validate.yml)
 [![Link check](https://github.com/{repo}/actions/workflows/link-check.yml/badge.svg)](https://github.com/{repo}/actions/workflows/link-check.yml)
@@ -149,6 +159,11 @@ resources remain under their own licences.
 """
 
 
+def pages_url(repo: str) -> str:
+    owner, _, name = repo.partition("/")
+    return f"https://{owner.lower()}.github.io/{name}/"
+
+
 def render_entry(entry: dict) -> str:
     badges = [f"{flag(entry['country_or_body'])} `{entry['country_or_body']}`", f"`{entry['entry_type']}`"]
     if entry.get("hosting_note"):
@@ -177,7 +192,7 @@ def render_readme(categories, entries_by_slug, repo: str) -> str:
     }
 
     parts = [
-        HEADER.format(repo=repo, count=total, countries=len(bodies)),
+        HEADER.format(repo=repo, site=pages_url(repo), count=total, countries=len(bodies)),
         GENERATED,
         "",
         LEGEND,
@@ -286,7 +301,7 @@ def render_by_regulation(categories, entries_by_slug) -> str:
         {"category": c.name, **e} for c in categories for e in entries_by_slug[c.slug]
     ]
     parts = [
-        "# By regulation",
+        "# EU cybersecurity resources by regulation: NIS2, DORA, CRA, GDPR, AI Act, eIDAS",
         "",
         GENERATED,
         "",

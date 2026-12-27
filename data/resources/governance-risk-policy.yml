@@ -61,7 +61,7 @@ entries:
   hosting_note: '[Open Source]'
   license: MIT
 - name: Esquema Nacional de Seguridad
-  url: https://ens.ccn.cni.es/es/
+  url: https://ens.ccn.cni.es/
   description: Spain's national security governance and certification scheme for public and private information
     systems, administered by the Centro Criptológico Nacional.
   subcategory: EU Certification and Governance Schemes
@@ -72,7 +72,7 @@ entries:
   entry_type: Certification Scheme
   country_or_body: Spain/CCN
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
 - name: EUCC Certification Scheme
   url: https://certification.enisa.europa.eu/certification-library/eucc-certification-scheme_en
   description: EU-wide Common Criteria-based cybersecurity certification scheme for ICT products, established
@@ -99,9 +99,8 @@ entries:
   country_or_body: Germany/SerNet
   hosting_note: '[Open Source]'
   confidence: high
-  last_verified: '2026-09-16'
-  notes: Ships a licence file that GitHub does not map to an SPDX identifier; check the repository for
-    exact terms.
+  last_verified: '2026-12-22'
+  license: Apache-2.0
 - name: ARX Data Anonymization Tool
   url: https://arx.deidentifier.org/
   description: Open-source anonymisation tool from the Berlin Institute of Health implementing statistical
@@ -115,7 +114,9 @@ entries:
   country_or_body: Germany/Berlin Institute of Health
   hosting_note: '[Open Source]'
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
+  license: Apache-2.0
+  repo: https://github.com/arx-deidentifier/arx
 - name: LINDDUN
   url: https://linddun.org/
   description: Privacy threat modelling framework from KU Leuven that operationalises GDPR privacy-by-design
@@ -228,3 +229,73 @@ entries:
   last_verified: '2026-09-16'
   hosting_note: '[Open Source]'
   license: AGPL-3.0
+- name: Cybersecurity Roles and Skills for NIS2 Entities
+  url: https://www.enisa.europa.eu/publications/cybersecurity-roles-and-skills-for-nis2-essential-and-important-entities
+  description: ENISA guidance mapping the obligations of NIS2 essential and important entities to professional
+    roles in the European Cybersecurity Skills Framework.
+  subcategory: NIS2
+  tags:
+  - nis2
+  - ecsf
+  - skills
+  - enisa
+  entry_type: Guideline
+  country_or_body: EU/ENISA
+  confidence: high
+  last_verified: '2026-12-22'
+- name: ENISA Handbook for Cyber Stress Tests
+  url: https://www.enisa.europa.eu/publications/handbook-for-cyber-stress-tests
+  description: ENISA handbook for national and sectoral authorities running cyber stress tests of critical
+    sectors under NIS2, also usable under DORA and the CER Directive.
+  subcategory: NIS2
+  tags:
+  - nis2
+  - stress-test
+  - resilience
+  - enisa
+  entry_type: Guideline
+  country_or_body: EU/ENISA
+  confidence: high
+  last_verified: '2026-12-22'
+- name: CyberFundamentals (CyFun) in Ireland
+  url: https://www.ncsc.gov.ie/CyFun/
+  description: Irish NCSC page for the CyberFundamentals scheme, a tiered framework developed in Belgium
+    that entities can use to organise and evidence NIS2 security measures.
+  subcategory: NIS2
+  tags:
+  - nis2
+  - cyfun
+  - framework
+  entry_type: Framework
+  country_or_body: Ireland/NCSC
+  notes: Voluntary and not a presumption of NIS2 compliance. Ireland is a co-owner of the scheme; the
+    Belgian originals are published by the CCB.
+  confidence: high
+  last_verified: '2026-12-22'
+- name: Standardisation of the AI Act
+  url: https://digital-strategy.ec.europa.eu/en/policies/ai-act-standardisation
+  description: European Commission page explaining the role of harmonised standards in meeting the AI
+    Act requirements for high-risk systems.
+  subcategory: EU AI Act
+  tags:
+  - ai-act
+  - harmonised-standards
+  - high-risk
+  entry_type: Guideline
+  country_or_body: EU/European Commission
+  confidence: high
+  last_verified: '2026-12-22'
+- name: Draft Guidelines on High-Risk AI Classification
+  url: https://digital-strategy.ec.europa.eu/en/library/draft-commission-guidelines-classification-high-risk-ai-systems
+  description: Draft Commission guidelines with practical examples for deciding whether an AI system is
+    high-risk under Article 6 of the AI Act.
+  subcategory: EU AI Act
+  tags:
+  - ai-act
+  - high-risk
+  - classification
+  entry_type: Guideline
+  country_or_body: EU/European Commission
+  notes: Draft issued for consultation in 2026; check for the adopted version before relying on it.
+  confidence: high
+  last_verified: '2026-12-22'

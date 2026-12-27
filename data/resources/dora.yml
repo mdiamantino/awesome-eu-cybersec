@@ -198,7 +198,7 @@ entries:
   confidence: high
   last_verified: '2026-09-16'
 - name: TIBER-BE
-  url: https://www.nbb.be/en/financial-supervision-and-resolution/digital-resilience-and-cyber-risk/tiber-be-team
+  url: https://www.nbb.be/en/financial-supervision/digital-resilience-and-cyber-risk/tiber-be-team
   description: National Bank of Belgium's TIBER-EU implementation, coordinating controlled threat-led
     red-team tests for Belgian financial institutions under DORA.
   subcategory: Threat-Led Penetration Testing
@@ -209,7 +209,7 @@ entries:
   entry_type: Framework
   country_or_body: Belgium/NBB
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
 - name: TIBER-DE
   url: https://www.bundesbank.de/en/tasks/payment-systems/tiber-de/tiber-de-817014
   description: Deutsche Bundesbank's national TIBER-EU implementation, run with BaFin, used by German
@@ -287,3 +287,17 @@ entries:
   country_or_body: Netherlands/DNB
   confidence: high
   last_verified: '2026-09-16'
+- name: CSSF Guidance on ESA Error Messages for the DORA Register
+  url: https://www.cssf.lu/wp-content/uploads/Guidance-for-interpretation-and-resolution-of-ESA-error-messages-related-to-the-DORA-register.pdf
+  description: Guidance from Luxembourg's financial supervisor explaining the ESAs' error and warning
+    codes for DORA registers of information and how to resolve them.
+  subcategory: ICT Third-Party Risk Registers
+  tags:
+  - dora
+  - register-of-information
+  - validation
+  entry_type: Guideline
+  country_or_body: Luxembourg/CSSF
+  notes: Version 1.0, dated 15 May 2025.
+  confidence: high
+  last_verified: '2026-12-22'

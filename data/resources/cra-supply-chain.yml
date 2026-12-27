@@ -179,9 +179,9 @@ entries:
   entry_type: Tool
   country_or_body: Germany/BSI
   hosting_note: '[Open Source]'
-  license: MIT
+  license: Apache-2.0
   confidence: medium
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
 - name: ENISA Coordinated Vulnerability Disclosure Policies in the EU
   url: https://www.enisa.europa.eu/publications/coordinated-vulnerability-disclosure-policies-in-the-eu
   description: ENISA study mapping national coordinated vulnerability disclosure policies across Member
@@ -196,7 +196,7 @@ entries:
   confidence: high
   last_verified: '2026-09-16'
 - name: ENISA Single Reporting Platform
-  url: https://www.enisa.europa.eu/topics/product-security/single-reporting-platform-srp
+  url: https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp
   description: ENISA-operated platform through which manufacturers and open-source stewards submit the
     Cyber Resilience Act Article 14 vulnerability and incident notifications to CSIRTs.
   subcategory: Coordinated Vulnerability Disclosure
@@ -208,7 +208,8 @@ entries:
   country_or_body: EU/ENISA
   hosting_note: '[EU-Hosted]'
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
+  notes: In initial operation since 11 September 2026, when the CRA reporting obligations began to apply.
 - name: Secvisogram
   url: https://github.com/BSI-Bund/secvisogram
   description: BSI-maintained web editor for creating and validating CSAF 2.0 and 2.1 security advisories
@@ -221,9 +222,9 @@ entries:
   entry_type: Tool
   country_or_body: Germany/BSI
   hosting_note: '[Open Source]'
-  license: MIT
+  license: Apache-2.0
   confidence: high
-  last_verified: '2026-09-16'
+  last_verified: '2026-12-22'
 - name: European Commission CRA Open Source Guidance
   url: https://digital-strategy.ec.europa.eu/en/policies/cra-open-source
   description: The Commission guidance explains how the CRA applies to free and open-source software and
@@ -280,3 +281,72 @@ entries:
   country_or_body: France/ANSSI
   confidence: high
   last_verified: '2026-09-16'
+- name: ENISA Technical Advisory for Software Bill of Materials
+  url: https://www.enisa.europa.eu/publications/enisa-technical-advisory-for-software-bill-of-materials
+  description: ENISA guidance for SMEs and open-source stewards on adopting SBOMs, covering a lifecycle-based
+    architecture, an indicative threat model and security measures.
+  subcategory: SBOM and Vulnerability Handling
+  tags:
+  - sbom
+  - cra
+  - enisa
+  - sme
+  entry_type: Guideline
+  country_or_body: EU/ENISA
+  confidence: high
+  last_verified: '2026-12-22'
+- name: SBOM Adoption State of Play 2026
+  url: https://www.enisa.europa.eu/publications/sbom-adoption-state-of-play-2026
+  description: ENISA report on how organisations are adopting software bills of materials ahead of the
+    Cyber Resilience Act obligations.
+  subcategory: SBOM and Vulnerability Handling
+  tags:
+  - sbom
+  - cra
+  - enisa
+  - survey
+  entry_type: Report
+  country_or_body: EU/ENISA
+  confidence: high
+  last_verified: '2026-12-22'
+- name: ENISA Technical Advisory for Secure Use of Package Managers
+  url: https://www.enisa.europa.eu/publications/enisa-technical-advisory-for-secure-use-of-package-managers
+  description: ENISA guidance for developers on selecting, integrating and monitoring third-party packages
+    and on handling vulnerabilities found in dependencies.
+  subcategory: SBOM and Vulnerability Handling
+  tags:
+  - dependencies
+  - package-managers
+  - enisa
+  entry_type: Guideline
+  country_or_body: EU/ENISA
+  confidence: high
+  last_verified: '2026-12-22'
+- name: ENISA Technical Advisory on Secure Update Mechanisms
+  url: https://www.enisa.europa.eu/publications/enisa-technical-advisory-on-secure-update-mechanisms
+  description: ENISA guidance for manufacturers of products with digital elements on designing and operating
+    update mechanisms, including threats and mitigating controls.
+  subcategory: CRA Implementation Guidance
+  tags:
+  - cra
+  - updates
+  - enisa
+  - manufacturers
+  entry_type: Guideline
+  country_or_body: EU/ENISA
+  confidence: high
+  last_verified: '2026-12-22'
+- name: ENISA Secure by Design and Default Playbook
+  url: https://www.enisa.europa.eu/publications/enisa-secure-by-design-and-default-playbook
+  description: ENISA playbook turning secure by design and secure by default principles into repeatable
+    actions for SMEs that make products with digital elements.
+  subcategory: CRA Implementation Guidance
+  tags:
+  - cra
+  - secure-by-design
+  - enisa
+  - sme
+  entry_type: Guideline
+  country_or_body: EU/ENISA
+  confidence: high
+  last_verified: '2026-12-22'

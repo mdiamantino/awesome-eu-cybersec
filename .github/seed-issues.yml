@@ -37,13 +37,13 @@ countries:
     have: 0
   - country: Croatia
     agency: ZSIS and the national CERT
-    have: 0
+    have: 1
   - country: Cyprus
     agency: the Digital Security Authority
-    have: 0
+    have: 1
   - country: Czechia
     agency: NUKIB, publisher of the national cybersecurity requirements
-    have: 0
+    have: 2
   - country: Lithuania
     agency: NKSC, the National Cyber Security Centre
     have: 0
@@ -52,16 +52,16 @@ countries:
     have: 0
   - country: Portugal
     agency: CNCS, the Centro Nacional de Cibersegurança
-    have: 0
+    have: 1
   - country: Romania
     agency: DNSC, the Directoratul Național de Securitate Cibernetică
     have: 0
   - country: Slovakia
     agency: NBU and SK-CERT
-    have: 0
+    have: 1
   - country: Slovenia
     agency: SI-CERT and the national information security authority
-    have: 0
+    have: 2
   - country: Iceland
     agency: the national CERT
     have: 0
@@ -70,19 +70,19 @@ countries:
     have: 1
   - country: Denmark
     agency: CFCS, the Centre for Cyber Security
-    have: 1
+    have: 2
   - country: Estonia
     agency: RIA, the Information System Authority
     have: 1
   - country: Greece
     agency: the National Cybersecurity Authority
-    have: 1
+    have: 2
   - country: Hungary
     agency: NKI, the National Cyber Security Center
     have: 1
   - country: Italy
     agency: ACN, the Agenzia per la Cybersicurezza Nazionale
-    have: 1
+    have: 3
   - country: Latvia
     agency: CERT.LV
     have: 1
@@ -91,7 +91,7 @@ countries:
     have: 1
   - country: Sweden
     agency: MSB and the national cybersecurity centre
-    have: 1
+    have: 2
 
 # Gaps that are about a subject rather than a jurisdiction.
 topics:
