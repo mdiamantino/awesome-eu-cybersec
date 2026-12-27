@@ -4802,3 +4802,49 @@
   country_or_body: Iceland/CERT-IS
   confidence: high
   last_verified: '2026-12-27'
+- category: National Cybersecurity Authorities & Standards
+  name: CyberFundamentals Framework (CyFun 2025)
+  url: https://atwork.safeonweb.be/tools-resources/cyberfundamentals-framework
+  description: Belgium's tiered cybersecurity framework, aligned with NIST CSF 2.0 and the NIS2 Directive,
+    with requirement booklets per assurance level, a level selection tool and self-assessment sheets.
+  subcategory: Belgium/CCB
+  tags:
+  - nis2
+  - cyfun
+  - baseline
+  - self-assessment
+  entry_type: Framework
+  country_or_body: Belgium/CCB
+  notes: The 2023 and 2025 versions coexist until 18 April 2027, and entities may apply either until then.
+  confidence: high
+  last_verified: '2026-12-27'
+- category: National Cybersecurity Authorities & Standards
+  name: CCB NIS2 Quickstart Guide
+  url: https://atwork.safeonweb.be/tools-resources/nis-2-quickstart-guide
+  description: Step-by-step guide to the Belgian NIS2 law, covering the scope test, registration, incident
+    notification, choice of CyberFundamentals level and conformity assessment.
+  subcategory: Belgium/CCB
+  tags:
+  - nis2
+  - incident-reporting
+  - registration
+  entry_type: Guideline
+  country_or_body: Belgium/CCB
+  confidence: high
+  last_verified: '2026-12-27'
+- category: National Cybersecurity Authorities & Standards
+  name: Malta Critical Infrastructure Protection Directorate
+  url: https://maltacip.gov.mt/en/
+  description: Malta's directorate for critical infrastructure protection, listed by the European Commission
+    as the national single point of contact and competent authority for network and information security.
+  subcategory: Malta/CIPD
+  tags:
+  - authority
+  - critical-infrastructure
+  - nis
+  entry_type: Organisation
+  country_or_body: Malta/CIPD
+  notes: The site still describes the 2018 order that transposed the first NIS Directive and has little
+    guidance for operators.
+  confidence: medium
+  last_verified: '2026-12-27'
