@@ -9,10 +9,12 @@ maintainer rather than through a specific regulation.
 
 ## NIS2
 
-*Directive (EU) 2022/2555* - 27 entries
+*Directive (EU) 2022/2555* - 29 entries
 
 - [anssi-nis2](https://github.com/betagouv/anssi-nis2) - Source code behind ANSSI's public platform guiding French entities through NIS2 Directive applicability and their resulting obligations. 🇫🇷 `France/ANSSI` <sub>Governance, Risk & Policy Mapping</sub>
+- [CCB NIS2 Quickstart Guide](https://atwork.safeonweb.be/tools-resources/nis-2-quickstart-guide) - Step-by-step guide to the Belgian NIS2 law, covering the scope test, registration, incident notification, choice of CyberFundamentals level and conformity assessment. 🇧🇪 `Belgium/CCB` <sub>National Cybersecurity Authorities & Standards</sub>
 - [CyberFundamentals (CyFun) in Ireland](https://www.ncsc.gov.ie/CyFun/) - Irish NCSC page for the CyberFundamentals scheme, a tiered framework developed in Belgium that entities can use to organise and evidence NIS2 security measures. 🇮🇪 `Ireland/NCSC` <sub>Governance, Risk & Policy Mapping</sub>
+- [CyberFundamentals Framework (CyFun 2025)](https://atwork.safeonweb.be/tools-resources/cyberfundamentals-framework) - Belgium's tiered cybersecurity framework, aligned with NIST CSF 2.0 and the NIS2 Directive, with requirement booklets per assurance level, a level selection tool and self-assessment sheets. 🇧🇪 `Belgium/CCB` <sub>National Cybersecurity Authorities & Standards</sub>
 - [Cybersecurity Roles and Skills for NIS2 Entities](https://www.enisa.europa.eu/publications/cybersecurity-roles-and-skills-for-nis2-essential-and-important-entities) - ENISA guidance mapping the obligations of NIS2 essential and important entities to professional roles in the European Cybersecurity Skills Framework. 🇪🇺 `EU/ENISA` <sub>Governance, Risk & Policy Mapping</sub>
 - [ENISA Coordinated Vulnerability Disclosure Policies in the EU](https://www.enisa.europa.eu/publications/coordinated-vulnerability-disclosure-policies-in-the-eu) - ENISA study mapping national coordinated vulnerability disclosure policies across Member States, with recommendations later reflected in NIS2 and CRA disclosure duties. 🇪🇺 `EU/ENISA` <sub>Software Supply Chain & Product Security (CRA)</sub>
 - [ENISA Handbook for Cyber Stress Tests](https://www.enisa.europa.eu/publications/handbook-for-cyber-stress-tests) - ENISA handbook for national and sectoral authorities running cyber stress tests of critical sectors under NIS2, also usable under DORA and the CER Directive. 🇪🇺 `EU/ENISA` <sub>Governance, Risk & Policy Mapping</sub>

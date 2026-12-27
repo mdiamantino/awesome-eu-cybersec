@@ -15,8 +15,8 @@
 
 [![Validate](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/validate.yml/badge.svg)](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/validate.yml)
 [![Link check](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/link-check.yml/badge.svg)](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/link-check.yml)
-[![Entries](https://img.shields.io/badge/entries-325-0B5FFF)](#contents)
-[![Countries](https://img.shields.io/badge/countries%20%26%20bodies-31-0B5FFF)](#coverage)
+[![Entries](https://img.shields.io/badge/entries-328-0B5FFF)](#contents)
+[![Countries](https://img.shields.io/badge/countries%20%26%20bodies-32-0B5FFF)](#coverage)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE)
 
 Europe has spent the last few years turning cybersecurity into law. NIS2 for
@@ -135,8 +135,9 @@ Worth a second look before you rely on it.
   - [Competitions and CTF Infrastructure](#competitions-and-ctf-infrastructure) (9)
   - [Skills and Competency Frameworks](#skills-and-competency-frameworks) (5)
   - [Awareness and Workforce Training](#awareness-and-workforce-training) (9)
-- [🇪🇺 National Cybersecurity Authorities & Standards](#-national-cybersecurity-authorities--standards) (48)
+- [🇪🇺 National Cybersecurity Authorities & Standards](#-national-cybersecurity-authorities--standards) (51)
   - [Austria/A-SIT](#austriaa-sit) (1)
+  - [Belgium/CCB](#belgiumccb) (2)
   - [Bulgaria/CERT Bulgaria](#bulgariacert-bulgaria) (1)
   - [Croatia/ZSIS](#croatiazsis) (1)
   - [Cyprus/DSA](#cyprusdsa) (1)
@@ -156,6 +157,7 @@ Worth a second look before you rely on it.
   - [Latvia/CERT.LV](#latviacertlv) (1)
   - [Luxembourg/CIRCL](#luxembourgcircl) (1)
   - [Luxembourg/NC3](#luxembourgnc3) (1)
+  - [Malta/CIPD](#maltacipd) (1)
   - [Netherlands/Digitale Overheid](#netherlandsdigitale-overheid) (1)
   - [Netherlands/NCSC-NL](#netherlandsncsc-nl) (1)
   - [Norway/NSM](#norwaynsm) (1)
@@ -661,6 +663,12 @@ One section per national authority, listing its flagship standards, frameworks a
 
 - [Österreichisches Informationssicherheitshandbuch](https://www.onlinesicherheit.gv.at/Services/Publikationen/Sicherheitshandbuecher/Oesterreichisches-Informationssicherheitshandbuch-BKA-A-SIT.html) - Austria's national information security handbook, published jointly by A-SIT and the Federal Chancellery, supporting ISMS implementation in government and industry. 🇦🇹 `Austria/A-SIT` `Guideline`
 
+### Belgium/CCB
+
+- [CCB NIS2 Quickstart Guide](https://atwork.safeonweb.be/tools-resources/nis-2-quickstart-guide) - Step-by-step guide to the Belgian NIS2 law, covering the scope test, registration, incident notification, choice of CyberFundamentals level and conformity assessment. 🇧🇪 `Belgium/CCB` `Guideline`
+- [CyberFundamentals Framework (CyFun 2025)](https://atwork.safeonweb.be/tools-resources/cyberfundamentals-framework) - Belgium's tiered cybersecurity framework, aligned with NIST CSF 2.0 and the NIS2 Directive, with requirement booklets per assurance level, a level selection tool and self-assessment sheets. 🇧🇪 `Belgium/CCB` `Framework`
+  <br><sub>The 2023 and 2025 versions coexist until 18 April 2027, and entities may apply either until then.</sub>
+
 ### Bulgaria/CERT Bulgaria
 
 - [CERT Bulgaria](https://www.govcert.bg/en/) - Bulgaria's national CSIRT, publishing vulnerability warnings and security advice and receiving incident reports under the national Cybersecurity Act. 🇧🇬 `Bulgaria/CERT Bulgaria` `Organisation`
@@ -757,6 +765,11 @@ One section per national authority, listing its flagship standards, frameworks a
 
 - [MONARC](https://www.monarc.lu/) - Open-source risk assessment method and tool developed by Luxembourg's national cybersecurity agency and used by EU public bodies and SMEs. 🇱🇺 `Luxembourg/NC3` `Tool` `[Open Source]` `AGPL-3.0-only`
 
+### Malta/CIPD
+
+- [Malta Critical Infrastructure Protection Directorate](https://maltacip.gov.mt/en/) - Malta's directorate for critical infrastructure protection, listed by the European Commission as the national single point of contact and competent authority for network and information security. 🇲🇹 `Malta/CIPD` `Organisation` ⚠️
+  <br><sub>The site still describes the 2018 order that transposed the first NIS Directive and has little guidance for operators.</sub>
+
 ### Netherlands/Digitale Overheid
 
 - [BIO2](https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/cybersecurity/bio-en-ensia/baseline-informatiebeveiliging-overheid/) - The Dutch government's unified information security baseline for national, municipal, provincial and water-authority bodies, aligned to ISO/IEC 27001 and legally mandatory. 🇳🇱 `Netherlands/Digitale Overheid` `Standard`
@@ -819,7 +832,7 @@ One section per national authority, listing its flagship standards, frameworks a
 
 ## Coverage
 
-325 verified entries spanning 31 countries and EU bodies, 84 of them open-source tooling. The uneven distribution is real: some sectors have a mature European toolchain, others have a regulation and not much else yet.
+328 verified entries spanning 32 countries and EU bodies, 84 of them open-source tooling. The uneven distribution is real: some sectors have a mature European toolchain, others have a regulation and not much else yet.
 
 | Category | Entries |
 | --- | ---: |
@@ -833,7 +846,7 @@ One section per national authority, listing its flagship standards, frameworks a
 | Cryptography, Certification & Post-Quantum Readiness | 22 |
 | Threat Intelligence | 34 |
 | Training & Cyber Ranges | 28 |
-| National Cybersecurity Authorities & Standards | 48 |
+| National Cybersecurity Authorities & Standards | 51 |
 
 | Country or body | Entries |
 | --- | ---: |
@@ -846,8 +859,8 @@ One section per national authority, listing its flagship standards, frameworks a
 | 🇵🇱 Poland | 10 |
 | 🇮🇪 Ireland | 9 |
 | 🇪🇸 Spain | 7 |
+| 🇧🇪 Belgium | 7 |
 | 🇨🇿 Czechia | 6 |
-| 🇧🇪 Belgium | 5 |
 | 🇦🇹 Austria | 4 |
 | 🇬🇧 United Kingdom | 3 |
 | 🇪🇪 Estonia | 3 |
@@ -868,17 +881,18 @@ One section per national authority, listing its flagship standards, frameworks a
 | 🇸🇰 Slovakia | 1 |
 | 🇧🇬 Bulgaria | 1 |
 | 🇮🇸 Iceland | 1 |
+| 🇲🇹 Malta | 1 |
 
 | Resource type | Entries |
 | --- | ---: |
 | Tool | 94 |
-| Guideline | 87 |
-| Framework | 51 |
+| Guideline | 88 |
+| Framework | 52 |
 | Standard | 37 |
 | Report | 14 |
 | Feed | 12 |
 | Certification Scheme | 10 |
-| Organisation | 9 |
+| Organisation | 10 |
 | Training | 8 |
 | Dataset | 3 |
 
