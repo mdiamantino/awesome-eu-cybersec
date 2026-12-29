@@ -15,7 +15,7 @@
 
 [![Validate](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/validate.yml/badge.svg)](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/validate.yml)
 [![Link check](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/link-check.yml/badge.svg)](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/link-check.yml)
-[![Entries](https://img.shields.io/badge/entries-325-0B5FFF)](#contents)
+[![Entries](https://img.shields.io/badge/entries-326-0B5FFF)](#contents)
 [![Countries](https://img.shields.io/badge/countries%20%26%20bodies-31-0B5FFF)](#coverage)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE)
 
@@ -92,10 +92,10 @@ Worth a second look before you rely on it.
   - [Threat-Led Penetration Testing](#threat-led-penetration-testing) (8)
   - [Incident Classification and Reporting](#incident-classification-and-reporting) (5)
   - [DORA Implementation Guidance](#dora-implementation-guidance) (4)
-- [📦 Software Supply Chain & Product Security (CRA)](#-software-supply-chain--product-security-cra) (26)
+- [📦 Software Supply Chain & Product Security (CRA)](#-software-supply-chain--product-security-cra) (27)
   - [CRA Implementation Guidance](#cra-implementation-guidance) (8)
   - [Conformity Assessment](#conformity-assessment) (3)
-  - [SBOM and Vulnerability Handling](#sbom-and-vulnerability-handling) (8)
+  - [SBOM and Vulnerability Handling](#sbom-and-vulnerability-handling) (9)
   - [Coordinated Vulnerability Disclosure](#coordinated-vulnerability-disclosure) (7)
 - [🪪 Sovereign Identity & Trust (eIDAS)](#-sovereign-identity--trust-eidas) (29)
   - [Signature and Trust-Service Tooling](#signature-and-trust-service-tooling) (8)
@@ -284,6 +284,8 @@ Regulation (EU) 2024/2847 implementation: conformity assessment, SBOM and vulner
 
 - [CRA Article 14 Reporting Kit](https://github.com/stavenor-hq/cra-article-14-reporting-kit) - Openly licensed reference files for the EU Cyber Resilience Act reporting obligations of Article 14, covering the filing deadlines, the fields of ENISA's Single Reporting Platform and a coordinated vulnerability disclosure policy template. 🇮🇹 `Italy/Stavenor` `Guideline` `CC-BY-4.0` ⚠️
   <br><sub>Published by Stavenor, which also sells a paid CRA documentation pack; everything in this repository is free to use on its own.</sub>
+- [cra-watch](https://github.com/ntoledo319/cra-watch) - MIT-licensed stdlib-only Python CLI and GitHub Action that screens lockfiles and CycloneDX or SPDX SBOMs against OSV.dev and CISA KEV for EU Cyber Resilience Act Article 14 active-exploitation triage. 🇪🇺 `International/Toledo Technologies` `Tool` `[Open Source]` `MIT`
+  <br><sub>Published by Toledo Technologies LLC, which also sells paid CRA Article 14 reporting templates; cra-watch and its companion browser checker are free and MIT-licensed.</sub>
 - [ENISA Technical Advisory for Secure Use of Package Managers](https://www.enisa.europa.eu/publications/enisa-technical-advisory-for-secure-use-of-package-managers) - ENISA guidance for developers on selecting, integrating and monitoring third-party packages and on handling vulnerabilities found in dependencies. 🇪🇺 `EU/ENISA` `Guideline`
 - [ENISA Technical Advisory for Software Bill of Materials](https://www.enisa.europa.eu/publications/enisa-technical-advisory-for-software-bill-of-materials) - ENISA guidance for SMEs and open-source stewards on adopting SBOMs, covering a lifecycle-based architecture, an indicative threat model and security measures. 🇪🇺 `EU/ENISA` `Guideline`
 - [European Commission CRA Open Source Guidance](https://digital-strategy.ec.europa.eu/en/policies/cra-open-source) - The Commission guidance explains how the CRA applies to free and open-source software and software stewards. 🇪🇺 `EU/European Commission` `Guideline`
@@ -819,13 +821,13 @@ One section per national authority, listing its flagship standards, frameworks a
 
 ## Coverage
 
-325 verified entries spanning 31 countries and EU bodies, 84 of them open-source tooling. The uneven distribution is real: some sectors have a mature European toolchain, others have a regulation and not much else yet.
+326 verified entries spanning 31 countries and EU bodies, 85 of them open-source tooling. The uneven distribution is real: some sectors have a mature European toolchain, others have a regulation and not much else yet.
 
 | Category | Entries |
 | --- | ---: |
 | Governance, Risk & Policy Mapping | 22 |
 | Financial Sector Resilience (DORA) | 25 |
-| Software Supply Chain & Product Security (CRA) | 26 |
+| Software Supply Chain & Product Security (CRA) | 27 |
 | Sovereign Identity & Trust (eIDAS) | 29 |
 | Sovereign Cloud & DevSecOps | 25 |
 | Cyber-Physical Security | 38 |
@@ -850,10 +852,10 @@ One section per national authority, listing its flagship standards, frameworks a
 | 🇧🇪 Belgium | 5 |
 | 🇦🇹 Austria | 4 |
 | 🇬🇧 United Kingdom | 3 |
+| 🇪🇺 International | 3 |
 | 🇪🇪 Estonia | 3 |
 | 🇩🇰 Denmark | 3 |
 | 🇨🇭 Switzerland | 2 |
-| 🇪🇺 International | 2 |
 | 🇵🇹 Portugal | 2 |
 | 🇪🇺 Europe | 2 |
 | 🇫🇮 Finland | 2 |
@@ -871,7 +873,7 @@ One section per national authority, listing its flagship standards, frameworks a
 
 | Resource type | Entries |
 | --- | ---: |
-| Tool | 94 |
+| Tool | 95 |
 | Guideline | 87 |
 | Framework | 51 |
 | Standard | 37 |
