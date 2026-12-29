@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 325,
+  "count": 326,
   "entries": [
     {
       "category": "Governance, Risk & Policy Mapping",
@@ -1222,6 +1222,26 @@
       "notes": "Published by WestLabs AI, a brand of WS West Solar UG, which also sells a paid CRA documentation pack; everything in this repository is free to use on its own.",
       "confidence": "medium",
       "last_verified": "2026-12-27"
+    },
+    {
+      "category": "Software Supply Chain & Product Security (CRA)",
+      "name": "cra-watch",
+      "url": "https://github.com/ntoledo319/cra-watch",
+      "description": "MIT-licensed stdlib-only Python CLI and GitHub Action that screens lockfiles and CycloneDX or SPDX SBOMs against OSV.dev and CISA KEV for EU Cyber Resilience Act Article 14 active-exploitation triage.",
+      "subcategory": "SBOM and Vulnerability Handling",
+      "tags": [
+        "cra",
+        "sbom",
+        "kev",
+        "vulnerability-reporting"
+      ],
+      "entry_type": "Tool",
+      "country_or_body": "International/Toledo Technologies",
+      "hosting_note": "[Open Source]",
+      "license": "MIT",
+      "notes": "Published by Toledo Technologies LLC, which also sells paid CRA Article 14 reporting templates; cra-watch and its companion browser checker are free and MIT-licensed.",
+      "confidence": "high",
+      "last_verified": "2026-12-29"
     },
     {
       "category": "Sovereign Identity & Trust (eIDAS)",
