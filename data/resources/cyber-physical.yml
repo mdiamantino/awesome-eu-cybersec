@@ -419,6 +419,22 @@ entries:
   country_or_body: EU/ENISA
   confidence: high
   last_verified: '2026-09-16'
+- name: IAPH Cybersecurity Guidelines for Ports and Port Facilities
+  url: https://sustainableworldports.org/wp-content/uploads/IAPH-Cybersecurity-Guidelines-version-1_0.pdf
+  description: IAPH guidance on cyber risk management, IT and OT security, incident response
+    and recovery for port authorities and operators, including those in the EU.
+  subcategory: Maritime and Port Security
+  tags:
+  - maritime
+  - ports
+  - risk-management
+  - ot
+  entry_type: Guideline
+  country_or_body: International/IAPH
+  confidence: high
+  last_verified: '2026-12-30'
+  notes: The 2021 first edition supplements IMO maritime cyber risk management guidance with
+    port-specific practices relevant to EU operators; it is not EU regulatory implementation guidance.
 - name: CLC/TS 50701 Railway Cybersecurity
   url: https://www.cencenelec.eu/news-events/news/2021/eninthespotlight/2021-06-10-new-clc-ts-50701-railways-cybersecurity/
   description: CENELEC technical specification defining cybersecurity risk assessment, security design

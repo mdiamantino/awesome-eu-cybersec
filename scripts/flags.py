@@ -5,6 +5,7 @@ Unknown names fall back to the EU flag, which is also the correct symbol for
 """
 
 FLAGS = {
+    "International": "🌐",
     "EU": "🇪🇺", "Europe": "🇪🇺",
     "Austria": "🇦🇹", "Belgium": "🇧🇪", "Bulgaria": "🇧🇬", "Croatia": "🇭🇷",
     "Cyprus": "🇨🇾", "Czechia": "🇨🇿", "Czech Republic": "🇨🇿", "Denmark": "🇩🇰",
